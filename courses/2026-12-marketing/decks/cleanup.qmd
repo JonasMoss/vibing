@@ -17,11 +17,27 @@ An exam export, the way it comes out of WISEflow:
 
 Synthetic, so safe. You'd normally spend half an hour clicking through it.
 
+## Save points: git {#git}
+
+```{=html}
+{{< include images/git-undo-40.svg >}}
+```
+
+**Not Dropbox or OneDrive.** They sync your latest files. Git keeps save points
+of the whole folder, and goes back to any of them in one step.
+
+## Git: for the agent, and for you {#git-why}
+
+- **For the agent:** it changes 40 files in 30 seconds. *"What changed?"* and
+  *"Undo that"* only work with git.
+- **For your sanity:** no more `paper_v3_FINAL_jm.docx`. And **you never type git.
+  You ask.**
+
 ## Get it, and save a point
 
-1. In your `practice` folder, paste the **download prompt from the handout,
-   section 2**. It fetches `decrap-me.zip` and unzips it.
-2. Then, **before it changes anything**:
+1. **A new session** (Ctrl+N) in `practice\decrap-me`. It came with the course
+   files.
+2. **Before it changes anything**:
 
 ::: {.prompt}
 Set up git here and commit everything.
@@ -33,34 +49,27 @@ First time? *"Set up git with my name, …, and my email, …"*
 
 ## Clean it up
 
-1. *"What's in decrap-me, by file and folder names only? What would annoy a
-   teacher about it? Don't open any files, and don't change anything."*
-2. ***"Reorganise it so I can grade quickly: one folder per group, files named
-   by group and what they are, and the grade sheet sorted by group. Work from
-   the names only; don't open the submissions. Show me the plan first."***
-3. **Argue with the plan.** Change at least one thing. You're the boss.
-4. *"Go ahead."*
-5. *"Make a grading table: group, participant ID, report file, dashboard file, and an empty column for the mark."*
+::: {.prompt}
+clean this up so i can grade fast. evrything flat in one folder, no subfolders, files named by group nr. grade sheet sorted by group, and a grading tabel with an empty column for the mark. dont open the files plz
+:::
+
+- **Short and sloppy is fine.** Typos too. It takes ten seconds to write.
+- **Then look at the result.** Something wrong? Say so: *"put the group number
+  first in every file name."*
+- **Shorter prompt, then fix** is usually faster than a perfect prompt.
 
 ## What changed, and the undo
 
 - *"What changed since the last commit?"* Every move and rename, listed.
 - *"Commit."*
-- Now be bold: *"Delete the Marking guidance folder."* Gone?
+- *"Delete all the files for group 3."* Gone?
 - *"Revert to the last commit."* It's back.
-
-> Save point first, then courage.
 
 ## You decide what it reads {#reads}
 
 - **Here, the names were enough:** group and ID are in every folder name.
-- **Reading is sending.** What it opens goes to the model (the last deck).
-- **Say so in the prompt:** *"Work from the names only."* *"Don't open
-  interviews/."*
-
-**Done early?** In `founders-study`: *"Rename the papers in literature/ as
-'Author Year - Title.pdf', and make a references.bib. Don't open anything in
-interviews/."* Here it *has* to read: they're papers.
+- **What it opens goes to the model.** *"dont open the files"* was enough to keep
+  the submissions at home.
 
 ## Your own tedious thing {#own-tedious .your-turn background-color="#f1c84b"}
 
@@ -68,7 +77,7 @@ A real folder of yours: downloads, an old course, a project from 2019.
 
 1. **Work on a copy,** outside OneDrive. Then *"Set up git here and commit
    everything."*
-2. *"What's in here? What would you tidy, and why? Don't change anything yet."*
-3. Argue with the plan. Then *"Go ahead."* Then *"What changed?"*
+2. A short prompt: *"tidy this up, dont delete anything"*.
+3. *"What changed?"* Fix what you don't like.
 
-[Don't like it? *"Revert to the last commit."* That's what the save point is for.]{.small}
+[Don't like it? *"Revert to the last commit."*]{.small}

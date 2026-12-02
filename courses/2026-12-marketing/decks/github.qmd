@@ -22,6 +22,24 @@ A safe copy of your project in the cloud, if you want one.
   repository, archived on Zenodo, gets a DOI you can cite.
 - **Course pages.** Plain text in, a web page out, updated with every push.
 
+## A free web page: GitHub Pages {#pages}
+
+:::: {.columns}
+::: {.column width="47%"}
+- **A folder becomes a web page.** Free.
+- **This course's page is one.**
+- **Public is fine** for teaching pages. Private? Free academic plan.
+- **Needs a free GitHub account.** The agent does the rest.
+
+::: {.prompt}
+Publish this folder as a web page with GitHub Pages.
+:::
+:::
+::: {.column width="53%" .shot}
+![](images/vibing-page.png)
+:::
+::::
+
 ## Set up, once
 
 1. Make a free account at **github.com**. Private repositories are free.

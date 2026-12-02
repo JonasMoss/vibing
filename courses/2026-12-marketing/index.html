@@ -31,6 +31,10 @@
              border-radius: 9px; background: var(--white); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 15px; }
   nav .zip span { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
   nav .zip:hover { background: #fde9e4; }
+  @keyframes zip-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(240, 103, 77, 0.55); }
+                         50% { box-shadow: 0 0 0 9px rgba(240, 103, 77, 0); background: #fde9e4; } }
+  nav .zip.pulse { animation: zip-pulse 1.8s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { nav .zip.pulse { animation: none; } }
   nav .wip { margin: 0 0 14px; padding: 8px 10px; border-radius: 9px; background: #f1c84b; font-size: 13px; line-height: 1.35; }
   nav a.item .new { color: var(--coral); font-weight: 800; }
   main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
@@ -61,29 +65,29 @@
   <h2>The afternoon</h2>
   <a class="item" href="decks/setup.html">Get it running</a>
   <a class="item" href="decks/power.html">What these things can do</a>
+  <a class="item" href="decks/touch.html">What it can touch <small class="new">· new</small></a>
   <a class="item" href="decks/cleanup.html">Do something tedious</a>
-  <a class="item" href="decks/yourpaper.html">Your paper <small class="new">· new</small></a>
   <a class="item" href="decks/paper.html">Take it apart</a>
-  <a class="item" href="decks/sycophancy.html">It wants to please you <small class="new">· new</small></a>
+  <a class="item" href="decks/knows.html">What it knows about you</a>
+  <a class="item" href="decks/yourpaper.html">Your paper <small class="new">· new</small></a>
   <a class="item" href="decks/review.html">Blind referee panel <small class="new">· new</small></a>
-  <a class="item" href="decks/access.html">What it can touch</a>
+  <a class="item" href="decks/pages.html">GitHub and a free web page <small class="new">· new</small></a>
 
   <h2>Any time</h2>
-  <a class="item" href="decks/git.html">Git: save points</a>
-  <a class="item" href="decks/how.html">How it works</a>
-  <a class="item" href="decks/knows.html">What it knows about you</a>
   <a class="item" href="decks/refs.html">References</a>
+  <a class="item" href="decks/github.html">GitHub and a free web page</a>
+  <a class="item" href="decks/git.html">Git: save points</a>
+  <a class="item" href="decks/access.html">What it can touch, in depth</a>
+  <a class="item" href="decks/sycophancy.html">It wants to please you</a>
   <a class="item" href="decks/words.html">Words you've heard</a>
-  <a class="item" href="decks/interviews.html">Interviews</a>
   <a class="item" href="decks/own.html">Your own work</a>
+  <a class="item" href="decks/more.html">More capability</a>
+  <a class="item" href="decks/agents.html">The project file</a>
+  <a class="item" href="decks/mcp.html">Connectors</a>
   <a class="item" href="decks/trail.html">Leave a trail</a>
   <a class="item" href="decks/notes.html">Notes and structure</a>
-  <a class="item" href="decks/more.html">More capability</a>
-
-  <h2>Words, in depth</h2>
-  <a class="item" href="decks/agents.html">The project file</a>
-  <a class="item" href="decks/github.html">GitHub</a>
-  <a class="item" href="decks/mcp.html">Connectors</a>
+  <a class="item" href="decks/how.html">How it works</a>
+  <a class="item" href="decks/interviews.html">Interviews</a>
 </nav>
 <main>
   <div class="bar">
@@ -98,12 +102,15 @@
   const pane = document.getElementById("pane");
   const title = document.getElementById("title");
   const newtab = document.getElementById("newtab");
+  const zip = document.querySelector("nav a.zip");
+  const PULSE = ["decks/menu.html", "decks/setup.html"];  // the decks where people download it
   function show(href, push, navigate = true) {
     const item = items.find(a => a.getAttribute("href") === href) || items.find(a => a.getAttribute("href") === "decks/menu.html");
     href = item.getAttribute("href");
     items.forEach(a => a.classList.toggle("active", a === item));
     title.textContent = item.firstChild.textContent.trim();
     newtab.href = href;
+    zip.classList.toggle("pulse", PULSE.includes(href));
     if (navigate) pane.src = href;
     if (push) history.replaceState(null, "", "#" + href.replace(/^decks\//, "").replace(/\.html$/, ""));
   }

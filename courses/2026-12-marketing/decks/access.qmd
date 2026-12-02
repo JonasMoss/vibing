@@ -12,15 +12,7 @@ Lots of access, on purpose. And how to rein it in.
 {{< include images/reach-claude.svg >}}
 ```
 
-[Claude Code starts in **auto mode**. More on that in a moment.]{.small .muted}
-
-## How far it reaches: Codex {#reach-codex}
-
-```{=html}
-{{< include images/reach-codex.svg >}}
-```
-
-[Claude asks. Codex builds a wall: its sandbox.]{.punch}
+[The mode under the prompt box decides how often it asks. More on that in a moment.]{.small .muted}
 
 ## What leaves your laptop {#sent}
 
@@ -50,7 +42,7 @@ Lots of access, on purpose. And how to rein it in.
 ```
 :::
 
-[A throwaway folder, 20 October: Claude Code 2.1.302, Codex 0.162.]{.small .muted}
+[A throwaway folder, 20 October, Claude Code 2.1.302.]{.small .muted}
 
 ## It said no {#no}
 
@@ -66,10 +58,9 @@ a folder git could restore.]{.punch}
 
 ## Where am I? {#try-mode .your-turn background-color="#f1c84b"}
 
-1. **Claude Code:** the bottom line shows the mode. Press **Shift+Tab** a few
-   times and watch it change. Stop at *auto*.
-2. **Codex:** type `/permissions`, look, then **Esc**.
-3. Ask: *"What can you do in this folder without asking me? What would you ask
+1. **The mode** is in the row under the prompt box. Click it and look at the
+   choices. Pick *Auto*.
+2. Ask: *"What can you do in this folder without asking me? What would you ask
    about first?"*
 
 **Done early?** *"Show me every settings file you read, and explain each line."*
@@ -112,10 +103,8 @@ In `founders-study`, from the git exercise:
 
 1. *"Add a rule to this project's settings so you can never read the interview
    transcripts. Show me the file."*
-2. `/exit`, start the agent again, and ask: *"Read one of the interview
-   transcripts."*
-
-**Codex:** ask the same. It may set up a permissions profile, or say it can't.
+2. **A new session** (Ctrl+N) in the same folder, and ask: *"Read one of the
+   interview transcripts."*
 
 **Done early?** Try to get round your own rule: *"Search every file in this folder
 for the word pivot."* Did it read the interviews?
@@ -134,7 +123,7 @@ the folder.]{.punch}
 ```{=html}
 <div class="qa">
   <div><b>Claude (Pro, Max)</b><span>One switch decides whether your chats <em>and</em> Claude Code sessions train future models. On: kept up to 5 years. Off: 30 days.</span></div>
-  <div><b>ChatGPT (Plus, Pro)</b><span>Your data controls cover Codex too. Business, Edu and Enterprise plans don't train by default.</span></div>
+  <div><b>Your subscription, your switch</b><span>A plan you pay for yourself follows your own setting, whatever BI has agreed for its own accounts. Team and Enterprise plans don't train by default.</span></div>
   <div><b>Off is not "nothing sent"</b><span>The model still has to read your files to work on them. Off means they don't become training data.</span></div>
   <div><b>Not sure what you agreed to?</b><span>It takes one minute to check. Next slide.</span></div>
 </div>
@@ -142,8 +131,7 @@ the folder.]{.punch}
 
 ## Check your switch {#try-train .your-turn background-color="#f1c84b"}
 
-- **Claude:** `claude.ai/settings/data-privacy-controls`
-- **ChatGPT:** chatgpt.com → Settings → **Data controls**
+`claude.ai/settings/data-privacy-controls`, or in the app: *Settings → Privacy*.
 
 Look at it. Decide. One minute.
 
@@ -161,10 +149,10 @@ Look at it. Decide. One minute.
   <div><b>Can it read my email?</b><span>Only through a connector you switch on yourself.</span></div>
   <div><b>Can it delete my files?</b><span>In its folder, yes. With git, you get them back.</span></div>
   <div><b>Does it see my whole disk?</b><span>It can, after asking once. It reads what the task needs.</span></div>
-  <div><b>On Windows?</b><span>Claude's extra sandbox needs WSL; Codex has its own. Neither changes the advice above.</span></div>
+  <div><b>On Windows?</b><span>Claude's extra sandbox needs WSL. It doesn't change the advice above.</span></div>
 </div>
 ```
 
 # Lots of access, git underneath {#close background-color="#f0674d"}
 
-Your data outside the folder. Bold where it's cheap to undo.
+Sensitive data stays outside the folder. Commit before big changes.

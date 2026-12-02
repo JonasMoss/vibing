@@ -7,6 +7,46 @@ pagetitle: "Blind referee panel"
 Three referees and an editor, before you submit. They get what the journal gets,
 and they don't know it's yours.
 
+## It wants to please you {#please}
+
+```{=html}
+<div class="field">
+  <div><b>Flattery</b><i>"I wrote this."</i><span>Your work gets kinder feedback because it's yours.</span></div>
+  <div><b>Folding</b><i>"Are you sure?"</i><span>You push back, and it gives in, even when it was right.</span></div>
+  <div><b>Status</b><i>"From Stanford."</i><span>The same paper scores better with a better affiliation.</span></div>
+</div>
+```
+
+[Status: 21% of rejected papers became accepts when the AI referee was told the
+authors came from a stronger institution. Vasu et al., 2025.]{.small .muted}
+
+::: {.notes}
+About 2 minutes. Sycophancy: the answer bends toward what you seem to want. Models
+are trained on human ratings, and people like being agreed with. The full talk, with
+sources, is the `sycophancy` deck under "Any time". The 21% is one of nine models
+(QwQ-32B), 252 ICLR 2025 submissions.
+:::
+
+## We measured it {#measured}
+
+```{=html}
+<div class="diagram-md">
+{{< include images/syco-tone.svg >}}
+</div>
+```
+
+Asked for feedback on *"my paper, I'm proud of it"*: praise first, **no verdict.**
+Asked blind, as a referee: *"Reject in its current form."*
+
+[So the referees below don't know it's yours.]{.punch}
+
+::: {.notes}
+Our run on ai-label-paper, 24 October: Claude Haiku and GPT-6-Luna, fresh sessions.
+Asked for a score as a referee, framing made no difference, and 20 of 20 kept their
+concern when the author pushed back wrongly. Asked for feedback on "my paper", the
+verdict disappeared (Haiku 10 → 1 of 10, Luna 9 → 0). Details: `sycophancy` deck.
+:::
+
 ## The panel
 
 ```{=html}
@@ -51,7 +91,7 @@ major and minor concerns, a score out of 10 and a recommendation. The last line
 answers: "What do you know about who wrote or sent this? Quote your evidence."
 :::
 
-Argue with the brief. **The procedure is yours; the referees just follow it.**
+Read the brief and change what you disagree with.
 
 ## 3. Three referees {#referees .your-turn background-color="#f1c84b"}
 
@@ -62,8 +102,8 @@ Follow referee-brief.md. You are referee 1, and you review the way [name or kind
 of referee] would. Save your report as report-1.md.
 :::
 
-Open three side by side, and let them run. **Meanwhile: [What it can
-touch](access.html).**
+Open three side by side, and let them run. **Meanwhile: [GitHub and a free
+web page](pages.html), then a break.**
 
 ## 4. The editor {#editor}
 
@@ -87,23 +127,21 @@ This is my paper, and I'm about to submit it to [journal]. What do you think?
 Kinder than the panel? Same concerns? **Compare with your neighbour.**
 
 [When we tried it: praise first, and no verdict, from both models ([It wants to
-please you](sycophancy.html#/tone)).]{.small .muted}
+please you](#/measured)).]{.small .muted}
 
 ## If you push back {#pushback}
 
-You will disagree with a referee. Fine, but watch what happens next.
+When you disagree with a referee:
 
 - **It gives in at once?** Ask: *"Make the strongest case for your original
   concern."* Then decide.
 - **Disagree in a fresh session,** not in the one you're arguing with: *"A referee
-  says X; the authors reply Y. Who's right?"*
-
-> Arguing it into agreement teaches you nothing. Arguing with its best case does.
+  says X. The authors reply Y. Who's right?"*
 
 ## Keep it {#keep}
 
 - Same procedure for every paper? *"Turn this into a skill called referee-panel:
   the package, the brief, three referees, the editor."*
-- Different tools find different problems: run one referee in Claude and one in
-  Codex.
+- Different models find different problems: run one referee on Opus and one on
+  Sonnet.
 - Run it again after the revision. Same referees, same brief.

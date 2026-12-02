@@ -51,40 +51,50 @@ format:
     transition: none
 ---
 
-## Two kinds of contest {#contests}
+## The Riemann Hypothesis: proved {#riemann}
 
-:::: {.columns}
-::: {.column width="48%"}
-### Algorithm
-
-- Several exact puzzles.
-- Each has a right answer. Hidden tests check it.
-- **Solved, or not.**
-
-*Like: the shortest route through a network.*
+::: {.pw-lead}
+The most famous open problem in mathematics, open since 1859.
 :::
-::: {.column width="4%"}
+
+::: {.pw-quote}
+> I believe I have, working with Claude, discovered a proof of the Riemann
+> Hypothesis. […] This time Claude far outpaced me near the finish line.
 :::
-::: {.column width="48%"}
-### Heuristic
 
-- One big problem. Nobody knows the best answer.
-- Ten hours to do as well as you can.
-- **The score is how good it is.**
+**Levent Alpöge**, mathematician at Anthropic, November 2026
 
-*Like: routes for 1,000 delivery trucks, as cheap as possible.*
+[Checked by computer, line by line, in the proof language Lean.]{.pw-punch}
+
+::: {.fragment}
+Terence Tao, five weeks earlier: it needs "something beyond current AI… maybe 2050".
 :::
-::::
 
-[Heuristic is closer to real planning: no "solved", only better.]{.punch}
+::: {.pw-src}
+Alpöge's announcement and Tao's quote, as collected by Zvi Mowshowitz, "Claude and
+Levent Alpöge Prove the Riemann Hypothesis", *Don't Worry About the Vase*,
+25 November 2026
+:::
 
 ::: {.notes}
-About 30 seconds, to pre-empt the question Finance asked. Algorithm problems are
-the classic kind: exact, each with a correct answer that the judges' hidden tests
-check, points per problem solved. Heuristic problems are open-ended optimisation
-(scheduling, routing, packing) where no one knows the optimum, so the score is the
-quality of the solution under the problem's scoring rule, over ten hours. That's
-why the next slide compares scores, and why humans held out longest in heuristic.
+About 2 minutes; the opener. Say what it is in one sentence: a precise statement
+about where the prime numbers thin out, open for 160 years, the problem most often
+named in advance as the sign that AI had arrived in mathematics. Forecasters had it
+around 2035 a week before.
+
+Alpöge works at Anthropic and did it with Claude, on internal models with a lot of
+compute. The same method gives the Generalized Riemann Hypothesis. The Lean and
+Mathlib communities verified the formal proof (Lean FRO certification). The Lean is
+huge and messy; the "250,000 pages" figure was Alpöge's joke, and estimates of the
+real length are 1,000–2,000 pages before simplification.
+
+If asked how much is Alpöge and how much is Claude: open, and argued about. Boaz
+Barak (OpenAI): his skill "got it a month or two ahead of schedule". Alpöge: near
+the end, "Claude flew, and danced, and sparkled".
+
+It builds on OpenAI's 6 October results (later in this deck), where the internal
+model got a zero-free strip, "quasi-Riemann". Not checked by us against the primary
+sources: the details come from Zvi's round-up.
 :::
 
 ## Competitive programming: the world finals
@@ -132,8 +142,8 @@ ICPC World Finals 2025: AI solves **12 of 12** problems, best human team **11**.
 The whole deck takes about 10 minutes. One message: these models are very strong,
 said as plainly and soberly as possible. Mostly charts and numbers; two quotes in
 all (Psyho's five words on the chart, and Duminil-Copin). The big maths results come from
-OpenAI's internal model; the Astra slide (fourth) shows that a released model is
-strong too, on the same kind of open problems.
+OpenAI's internal model, and GPT-6.2 Astra (the line on the 6 October slide) is
+its released counterpart.
 
 About 2 minutes. These are the world finals of competitive programming: brand-new
 problems, a fixed number of hours, no internet, a live scoreboard. For years this was
@@ -191,60 +201,6 @@ Show the chart alone first and talk it through; press next for the overlay. Its 
 line paraphrases OpenAI's own explanation: "We expanded these evaluations after
 performance on our existing mathematical evaluations saturated." It leads into the open-problems
 slides that follow.
-:::
-
-## A released model on open problems
-
-::: {.pw-lead}
-OpenAI, September: a curated set of **open** maths problems, ones nobody had solved.
-:::
-
-:::: {.columns}
-::: {.column width="62%"}
-![](images/openai-astra-vs-internal-open-problems.png){height=390 fig-alt="OpenAI chart: pass rate on a curated set of open maths problems against test-time compute on a log scale. The internal model rises from about 0.26 to about 0.47; GPT-6 Astra rises from about 0.08 to about 0.17."}
-:::
-::: {.column width="38%" .pw-side}
-**GPT-6 Astra**, released 3 September:
-up to about **1 in 6**
-
-**Internal model**, unreleased:
-nearly **1 in 2**
-
-The same Astra on FrontierMath Tier 4, the research-level test on the previous slide:
-**97.6%**
-:::
-::::
-
-::: {.small}
-Claude users: on Epoch's capability index, Claude Fable 5.1 scores within two points
-of GPT-6 Astra (164.5 against 166.3).
-:::
-
-::: {.pw-src}
-[OpenAI, 8 September 2026](https://openai.com/index/navier-stokes-solution/) ·
-Capability index: [Epoch AI](https://epoch.ai/eci), 20 September 2026 ·
-Tier 4: [Epoch AI](https://epoch.ai/benchmarks/frontiermath-tier-4-v2), Astra at
-medium reasoning, run data 20 September 2026
-:::
-
-::: {.notes}
-About 1–2 minutes. This is the bridge from tests to open problems, and it answers the
-question the next slides raise: the big maths results come from OpenAI's internal
-model, which nobody outside OpenAI can use. What about the models you can buy?
-
-On the same kind of open problems, the released GPT-6 Astra solves roughly 8% to 17%,
-depending on how long it thinks (the x-axis is compute, on a log scale). The internal
-model gets 26% to 47%. The internal model is far ahead, but a model you can buy
-already solves some open research problems. On Epoch's FrontierMath Tier 4 (the
-orange line on the previous chart), Astra at medium reasoning scores 97.6%.
-
-For Claude users: Epoch's capability index combines many benchmarks into one scale.
-In the 20 September snapshot, GPT-6 Astra scores 166.3 and Claude Fable 5.1 scores
-164.5; the uncertainty intervals overlap. The two are in the same class.
-
-What we don't know: OpenAI chose the problems, and the set is not public. Treat the
-levels as OpenAI's own numbers. Epoch's 97.6% is independent; Epoch allows written
-working and Python, and its June update fixed errors in many Tier 4 problems.
 :::
 
 ## Navier–Stokes
@@ -306,6 +262,11 @@ OpenAI posed about 4,000 **open** problems to it, as a test: problems nobody had
 By one count, **90 of the 500** best-known open problems in mathematics.
 :::
 
+::: {.pw-punch .fragment style="text-align: center; font-size: 0.75em;"}
+Now on sale: **GPT-6.2 Astra**, the released counterpart of this internal model.
+The models you can buy are superhuman at maths.
+:::
+
 ::: {.pw-note style="text-align: center;"}
 OpenAI: "Some of the unformalized results could have issues." Three papers were
 withdrawn in the first two days.
@@ -326,6 +287,11 @@ About 42% of the main results are checked by computer (Lean). OpenAI: "Some of t
 unformalized results could have issues." Three papers were withdrawn within two
 days, all from one sign error, all in the unchecked part (722 at release, 719 now).
 
+GPT-6.2 Astra is the released equivalent of the internal model behind
+Navier–Stokes and this dump (Jonas, 2 December; add a source). Claude users: Claude
+Fable 5.1 was within two points of GPT-6 Astra on Epoch's capability index in
+September (164.5 against 166.3).
+
 The "90 of 500" is one online tally (Lech Mazur via Proof of Atlas, quoted by Zvi
 Mowshowitz), not checked by us; hence "by one count".
 
@@ -336,54 +302,6 @@ performance on our existing mathematical evaluations saturated." (repository REA
 Scott Aaronson's wife, the complexity theorist Dana Moshkovitz, had worked for
 decades towards the Unique Games Conjecture (2002). It is in the dump, Lean-checked.
 Their nine-year-old: "Mommy, I heard you got cooked!"
-:::
-
-## The biggest day in history?
-
-::: {.pw-quote}
-> It isn't an overstatement to say that this is probably the biggest day of
-> scientific advancement in history.
-:::
-
-**Joshua Gans**, economist, Rotman School of Management, Toronto
-
-::: {.pw-quote}
-> Big, big, big, big props for quasiriemann and no Siegel zeroes […] It's obviously
-> the most significant moment in mathematical history.
-:::
-
-**Levent Alpöge**, mathematician at Anthropic, on OpenAI's results
-
-::: {.fragment .small}
-The New York Times front page that day had no mathematics.
-:::
-
-::: {.pw-src}
-[Joshua Gans, 7 October 2026](https://joshuagans.substack.com/p/openai-drops-a-bomb-on-maths) ·
-[Alpöge on X, 7 October 2026](https://x.com/__alpoge__/status/2107616859595981117)
-:::
-
-::: {.notes}
-About 2 minutes. Gans's claim is very large, so pair it with a mathematician. Gans is
-an economist at a business school, not an AI insider; he has written around 40
-papers in two years with these tools. Alpöge works at Anthropic, OpenAI's direct
-competitor, and still calls OpenAI's day the most significant in mathematical
-history. His post goes on: there are "sad stories" of people getting scooped, but
-"we should put that aside for today though."
-
-What he is praising, if asked:
-
-- Quasi-Riemann: a zero-free strip for the zeta function (Re(s) > 11/12). Not the
-  full Riemann Hypothesis, the most famous open problem in mathematics, but a big
-  step towards it; checked by computer. Alex Kontorovich: "If a human did this, it
-  would be an instant Fields Medal."
-- No Siegel zeros: a second long-standing obstacle in number theory, settled in a
-  sibling paper.
-- Other Millennium Prize Problems with partial results in the dump: Hodge (special
-  cases) and Birch–Swinnerton-Dyer (an exact formula in a special case).
-
-The fragment: Gans opens his post with that day's New York Times front page; the
-news was elsewhere.
 :::
 
 ## A Fields medallist's reaction

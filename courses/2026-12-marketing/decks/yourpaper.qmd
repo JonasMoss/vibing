@@ -4,31 +4,30 @@ pagetitle: "Your paper"
 
 # Your paper {#yourpaper background-color="#f0674d"}
 
-The rest of the afternoon runs on one paper: yours, or ours.
+While *Take it apart* runs: a second session, on the paper the referees will get.
 
 ## Which paper? {#which}
 
-- **A paper in progress,** as close to submission as you have. The draft (Word,
-  LaTeX or PDF), and the data and code if you can share them.
-- **No paper with you?** Use ours: `ai-label-paper` in the course files. A
-  fictional experiment on "written by AI" labels, with its data, a script, a
-  preregistration, and a few problems.
-- **Only a PDF?** Fine for the referee panel. *Take it apart* wants the data.
+- **Ours, by default:** `ai-label-paper` in the course files. A fictional
+  experiment on "written by AI" labels, with its data, a script, a
+  preregistration, and a few problems. Find them.
+- **Feel free to use your own** paper in progress instead: the draft (Word, LaTeX
+  or PDF), and the data and code if you can share them.
 
 ## Before you open it {#private}
 
-What it reads goes to the model. Three things, then forget about it:
+What it reads goes to the model. Three things:
 
-1. **Training off.** Claude: *Settings → Privacy → Help improve Claude*.
-   ChatGPT: *Settings → Data controls → Improve the model for everyone*.
+1. **Check your training switch:** *Settings → Privacy → Help improve Claude*.
+   Your own subscription is your own setting. Off, and it isn't used for training.
 2. **Leave out what you can't share:** personal data, data under an agreement.
    The draft alone carries most of the afternoon.
 3. **Co-authors:** tell them, the way you'd tell them you sent it to a friend.
 
 ## Open it {#open .your-turn background-color="#f1c84b"}
 
-1. **Copy the folder** somewhere outside OneDrive, for example
-   `Documents\paper-practice`.
+1. **Ours** is already in `practice\ai-label-paper`. **Yours:** copy the folder
+   somewhere outside OneDrive, for example `Documents\paper-practice`.
 2. In the app: **a new session, in that folder.**
 3. Ask:
 
@@ -37,7 +36,7 @@ What is in this folder? What is the paper about, where are the data and the code
 and what state is it in? Don't change anything.
 :::
 
-Wrong about something? Correct it. It's your paper.
+Wrong about something? Correct it.
 
 ## A save point {#save}
 
@@ -48,10 +47,19 @@ Set up git here and commit everything, so we can undo anything.
 Same move as the cleanup. From now on, *"What changed?"* and *"Undo that"* always
 work.
 
-## Then let it work {#launch}
+## Interview me {#interview .your-turn background-color="#f1c84b"}
 
-Next, the agent takes the paper apart on its own, for 15–20 minutes.
+Not sure what the hole is? Let it find out. **An example:**
 
-**You don't wait for it.** Start it, and we move on: a talk, then the referees.
+::: {.prompt}
+i want to get this paper published. before you do anything, interview me, one question at a time. such as what its for, who its for, what worries me. then tell me what to look at first
+:::
 
-**Next: [Take it apart](paper.html).**
+[Use it, change it, or write your own. On `ai-label-paper`, you're Kari, the first
+author. Five minutes, then stop it.]{.small}
+
+## Two at once {#two}
+
+*Take it apart* is still running in the other session. This one is yours.
+
+**Next: back to [Take it apart](paper.html#/back).**

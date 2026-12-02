@@ -1,0 +1,54 @@
+---
+pagetitle: "GitHub and a free web page"
+---
+
+# GitHub and a free web page {#pages background-color="#f0674d"}
+
+Live, while the referees work.
+
+## git and GitHub {#github}
+
+```{=html}
+{{< include images/git-branches.svg >}}
+```
+
+**git** is the save points on your laptop. **GitHub** is a copy of the folder, with
+all its save points, online.
+
+## Why a researcher might want it {#why}
+
+- **Backup with history.** Every version, and who changed what.
+- **Co-authors on one folder.** No more emailing files back and forth.
+- **Replication packages.** A GitHub repository archived on Zenodo gets a DOI.
+- **Web pages.** A course page or your own, free. Next slide.
+
+## A folder becomes a web page {#web}
+
+:::: {.columns}
+::: {.column width="47%"}
+- **GitHub Pages:** free, and the address is yours.
+- **This course's page is one.** Plain text in, a web page out.
+- **Needs a free GitHub account.** The agent does the rest.
+
+::: {.prompt}
+make a small website for my marketing course, two pages with a menu on top. page 1: the product life cycle as an interactive chart, hover over a stage to see what marketers do there. page 2: a demand curve with a price slider that shows units sold and revenue. plain html, no installs. then open it in my browser
+:::
+
+Like it? *"publish it with github pages"*
+:::
+::: {.column width="53%" .shot}
+![](images/vibing-page.png)
+:::
+::::
+
+[More: co-authors, private repositories, the details. **[GitHub](github.html)**, under "Any time".]{.small .muted}
+
+::: {.notes}
+About 10 minutes, a live demo on Jonas's laptop while the three referees run. Talk
+while it works: what a repository is (a folder on GitHub, with its history), that
+public is fine for a teaching page, and that the free academic plan gives private
+ones. Open the URL in the room when it's up; the first publish can take a minute
+or two. Tested 2 December (Codex, low effort, empty folder): two pages, a menu, a hover
+chart and a price slider, plain HTML, about two minutes. Build it locally first,
+look at it, then publish. Have a GitHub login ready.
+:::

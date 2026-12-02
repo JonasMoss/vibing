@@ -4,7 +4,7 @@ pagetitle: "Take it apart"
 
 # Take it apart {#paper background-color="#f0674d"}
 
-Your paper, with its data. The agent finds the biggest problem and tries to fix
+A paper, with its data. The agent looks for the biggest problem and tries to fix
 it, while we do something else.
 
 ## It worked for me
@@ -13,56 +13,86 @@ it, while we do something else.
 - It found a real problem, then a new estimator: valid under weaker assumptions,
   and better than the one in the paper.
 - My only input was pushing.
-- At Strategy in October, this was the exercise that landed. **The catch was
-  waiting for it.** So today, we don't wait.
 
-## Where your time goes
-
-```{=html}
-{{< include images/paper-time.svg >}}
-```
-
-You know the field. **The agent does the reading; you do the judging.**
+::: {.fragment style="text-align: center; font-size: 1.6em; font-weight: 800; color: #f0674d; margin-top: 1em;"}
+Let's do this!
+:::
 
 ## Before you leave it alone {#mode}
 
-It will want to run code. If it stops to ask, it waits for you while you're away.
+It will want to run code. If it stops to ask, it waits until you're back.
 
 - **Switch the mode** under the prompt box to *Accept edits* (it still asks before
   other commands) or *Auto* (it asks only when something looks risky).
-- **It works in this folder,** and you have a save point. Anything it does, you
-  can undo.
+- **A save point first:** *"set up git here and commit everything"*. Then anything
+  it does, you can undo.
 - Asked to install Python or R? Say yes before you go.
 
+## The drill and the hole {#drill}
+
+> People don't want a quarter-inch drill. They want a quarter-inch hole.
+
+[Theodore Levitt, Harvard Business School]{.small .muted}
+
+| The drill | The hole |
+|---|---|
+| *Is my writing clear?* | *I want this in the Journal of Marketing. What stands between this draft and acceptance? Start with what matters most.* |
+| *Is my code well formatted?* | *Does the analysis show what the paper claims?* |
+
+[Be precise about the goal. Be general about the question.]{.punch}
+
+::: {.notes}
+About 2 minutes. Tell the student story here, anonymously: an exam submission with
+a whole ChatGPT transcript attached. He asked whether his writing was clear and
+his code well formatted, and got good answers. He never asked whether his maths
+was right, or whether what he did made sense. It wasn't, and nobody told him.
+
+The marketing link: this is jobs-to-be-done. The customer asks for a faster horse;
+the researcher asks for clearer prose. A narrow question also steers the answer
+(the referee panel opens with it): you only hear about what you asked about.
+:::
+
+## What to take apart {#which}
+
+- **Best: a recent article from a top journal in your field,** one you know well.
+  You'll know a real problem from a false alarm. With its replication files, if
+  they're public: *"download [article] and its replication files into this
+  folder"*.
+- **Or ours:** `practice\ai-label-paper`.
+- **Not your own published papers.** Not today.
+
+One new session, in that paper's folder.
+
 ## Start it {#start .your-turn background-color="#f1c84b"}
+
+**An example of a prompt that works.** Use it, change it, or write your own.
 
 ::: {.prompt}
 Take this paper apart, like a tough methods referee who also has the data. Run the
 analysis yourself and check that the numbers in the draft match the code. If there
 is a preregistration, compare the paper with it. Find the single biggest problem,
 then propose a fix and show what changes. Write everything to take-apart.md. Work
-on your own; I'll be back in 20 minutes.
+on your own. I'll be back in 20 minutes.
 :::
 
-Then leave it. **Next: [It wants to please you](sycophancy.html).**
+Then leave it. **While it runs:** a break, then [What it knows about
+you](knows.html) and [Your paper](yourpaper.html), in a second session.
 
 ## When you're back {#back}
 
-Read `take-apart.md`. Then push:
+Read `take-apart.md`. Then push back, in your own words. Some examples:
 
 - *"Show me where in the paper, and where in the code."*
 - *"Rerun it the way the preregistration says."*
 - *"Is that really the biggest problem?"*
 - *"Show that the fix works."*
 
-**Interviews, not data?** *"Which claims rest on the fewest interviews?"* *"What
-else would explain the same quotes?"*
+**Interviews, not data?** For example: *"Which claims rest on the fewest
+interviews?"* *"What else would explain the same quotes?"*
 
 ## Round-up {#roundup}
 
 - Best problem found?
 - Did it find something **good** for the paper?
 - Worst false alarm?
-- **Keep the folder.** The referees get the paper next, but not the folder.
-
 **Next: [the blind referee panel](review.html).**

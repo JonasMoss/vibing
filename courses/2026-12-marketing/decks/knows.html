@@ -989,47 +989,9 @@ margin-right: 0; }
 <section>
 <section id="knows" class="title-slide slide level1 center" data-background-color="#f0674d">
 <h1>What it knows about you</h1>
-<p>Context, your profile, and an experiment for your field.</p>
+<p>Who it thinks is asking, and what it remembers.</p>
 </section>
-<section id="field" class="slide level2">
-<h2>Your field, as I imagine it</h2>
-<div class="field">
-  <div><b>Interviews and cases</b><i>Go in, talk to people, build theory. Burgelman&#39;s years inside Intel; Eisenhardt&#39;s case method.</i><span><b>The agent:</b> transcripts, codes, themes, and the quote that backs each claim.</span></div>
-  <div><b>Regressions on firm data</b><i>Panels, fixed effects, selection. Do diversified firms really trade at a discount?</i><span><b>The agent:</b> writes the code, reruns it, and tries the robustness checks you&#39;d skip.</span></div>
-  <div><b>Is it just luck?</b><i>Short methods papers: luck or skill, the CEO effect, learning from winners.</i><span><b>The agent:</b> simulates it. 1,000 firms, pure luck: how many look great?</span></div>
-</div>
-<p><span class="small muted">Entrepreneurship: the same three, about founders and new firms. I’m a statistician: this is a guess.</span></p>
-</section>
-<section id="wrong" class="slide level2">
-<h2>Tell me what I got wrong</h2>
-<ul>
-<li><strong>What’s missing?</strong> What do you actually spend your weeks on?</li>
-<li><strong>Which one is you?</strong> Hands up.</li>
-<li><strong>Your examples beat mine.</strong> Say them out loud, and we’ll use them.</li>
-</ul>
-<blockquote>
-<p>The agent is in the same spot: it guesses who you are, until you tell it.</p>
-</blockquote>
-</section>
-<section id="what-it-can-see" class="slide level2">
-<h2>What it can see</h2>
-<svg class="diagram" viewbox="0 0 1224 464" preserveaspectratio="xMinYMid meet" role="img" aria-label="The context window: your profile and the project file load at every start; the conversation and opened files are added as you work. You are outside it until you write it down."><defs><marker id="ctx-arrow" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0674d" /></marker></defs><rect x="2" y="4" width="820" height="456" rx="18" fill="#fffdf8" stroke="#17201f" stroke-width="3" /><text x="32" y="56" font-size="34" font-weight="800" fill="#17201f">Context window</text><text x="32" y="98" font-size="28" fill="#5c6763">Loaded at every start</text><text x="32" y="290" font-size="28" fill="#5c6763">Added as you work</text><rect x="32" y="110" width="760" height="64" rx="12" fill="#e8e0d3" /><text x="58" y="153" font-size="31" fill="#17201f">Your profile: who you are</text><rect x="32" y="184" width="760" height="64" rx="12" fill="#e8e0d3" /><text x="58" y="227" font-size="31" fill="#17201f">Project file: this folder</text><rect x="32" y="302" width="760" height="64" rx="12" fill="#e8e0d3" /><text x="58" y="345" font-size="31" fill="#17201f">This conversation</text><rect x="32" y="376" width="760" height="64" rx="12" fill="#e8e0d3" /><text x="58" y="419" font-size="31" fill="#17201f">Files it has opened</text><rect x="890" y="280" width="330" height="170" rx="18" fill="none" stroke="#17201f" stroke-width="3" stroke-dasharray="12 9" /><text x="918" y="340" font-size="42" font-weight="800" fill="#17201f">You</text><text x="918" y="384" font-size="31" fill="#5c6763">field, school,</text><text x="918" y="422" font-size="31" fill="#5c6763">what you want</text><g class="fragment" data-fragment-index="1"><rect x="32" y="302" width="760" height="138" rx="12" fill="#fffdf8" stroke="#f0674d" stroke-width="3" stroke-dasharray="10 8" /><text x="58" y="382" font-size="31" font-weight="800" fill="#f0674d">Emptied by /clear</text></g><g class="fragment" data-fragment-index="2"><path d="M 1055 274 Q 1055 142 802 142" fill="none" stroke="#f0674d" stroke-width="4" marker-end="url(#ctx-arrow)" /><text x="1068" y="206" font-size="33" font-weight="800" fill="#f0674d">write it</text><text x="1068" y="244" font-size="33" font-weight="800" fill="#f0674d">down</text></g></svg>
-
-<ul>
-<li>It only knows what is in this window.</li>
-<li><code>/clear</code> empties the conversation, including files it read. Your profile and the project file load again.</li>
-</ul>
-</section>
-<section id="exercise-clear" class="slide level2">
-<h2>Exercise: /clear</h2>
-<ol type="1">
-<li>Tell it one thing about yourself, for example what you teach.</li>
-<li>Type <code>/clear</code>.</li>
-<li>Ask: <em>“What do you know about me?”</em></li>
-</ol>
-<p>Works the same in Claude Code and Codex.</p>
-</section>
-<section id="who-is-asking" class="slide level2">
+<section id="who" class="slide level2">
 <h2>Who is asking?</h2>
 <div class="diagram-sm">
 <svg class="diagram" viewbox="0 0 1200 370" preserveaspectratio="xMinYMid meet" role="img" aria-label="Everyone who might type the question, with the answer aimed at the typical asker and you in the tail"><path d="M 20 300 L 20 295.4 L 26 294.9 L 32 294.4 L 38 293.8 L 44 293.2 L 50 292.6 L 56 291.8 L 62 291.1 L 68 290.2 L 74 289.3 L 80 288.4 L 86 287.3 L 92 286.2 L 98 285.0 L 104 283.8 L 110 282.4 L 116 281.0 L 122 279.4 L 128 277.8 L 134 276.1 L 140 274.3 L 146 272.4 L 152 270.3 L 158 268.2 L 164 266.0 L 170 263.6 L 176 261.2 L 182 258.6 L 188 255.9 L 194 253.1 L 200 250.2 L 206 247.2 L 212 244.0 L 218 240.8 L 224 237.5 L 230 234.0 L 236 230.5 L 242 226.9 L 248 223.1 L 254 219.3 L 260 215.5 L 266 211.5 L 272 207.5 L 278 203.5 L 284 199.3 L 290 195.2 L 296 191.0 L 302 186.9 L 308 182.7 L 314 178.5 L 320 174.3 L 326 170.2 L 332 166.1 L 338 162.0 L 344 158.1 L 350 154.2 L 356 150.3 L 362 146.6 L 368 143.0 L 374 139.6 L 380 136.3 L 386 133.1 L 392 130.1 L 398 127.3 L 404 124.6 L 410 122.2 L 416 119.9 L 422 117.9 L 428 116.1 L 434 114.5 L 440 113.1 L 446 112.0 L 452 111.1 L 458 110.5 L 464 110.1 L 470 110.0 L 476 110.1 L 482 110.5 L 488 111.1 L 494 112.0 L 500 113.1 L 506 114.5 L 512 116.1 L 518 117.9 L 524 119.9 L 530 122.2 L 536 124.6 L 542 127.3 L 548 130.1 L 554 133.1 L 560 136.3 L 566 139.6 L 572 143.0 L 578 146.6 L 584 150.3 L 590 154.2 L 596 158.1 L 602 162.0 L 608 166.1 L 614 170.2 L 620 174.3 L 626 178.5 L 632 182.7 L 638 186.9 L 644 191.0 L 650 195.2 L 656 199.3 L 662 203.5 L 668 207.5 L 674 211.5 L 680 215.5 L 686 219.3 L 692 223.1 L 698 226.9 L 704 230.5 L 710 234.0 L 716 237.5 L 722 240.8 L 728 244.0 L 734 247.2 L 740 250.2 L 746 253.1 L 752 255.9 L 758 258.6 L 764 261.2 L 770 263.6 L 776 266.0 L 782 268.2 L 788 270.3 L 794 272.4 L 800 274.3 L 806 276.1 L 812 277.8 L 818 279.4 L 824 281.0 L 830 282.4 L 836 283.8 L 842 285.0 L 848 286.2 L 854 287.3 L 860 288.4 L 866 289.3 L 872 290.2 L 878 291.1 L 884 291.8 L 890 292.6 L 896 293.2 L 902 293.8 L 908 294.4 L 914 294.9 L 920 295.4 L 926 295.8 L 932 296.2 L 938 296.6 L 944 296.9 L 950 297.2 L 956 297.5 L 962 297.8 L 968 298.0 L 974 298.2 L 980 298.4 L 986 298.6 L 992 298.7 L 998 298.9 L 1004 299.0 L 1010 299.1 L 1016 299.2 L 1022 299.3 L 1028 299.4 L 1034 299.4 L 1040 299.5 L 1046 299.6 L 1052 299.6 L 1058 299.7 L 1064 299.7 L 1070 299.7 L 1076 299.8 L 1082 299.8 L 1088 299.8 L 1094 299.9 L 1100 299.9 L 1106 299.9 L 1112 299.9 L 1118 299.9 L 1124 299.9 L 1130 299.9 L 1136 299.9 L 1142 300.0 L 1148 300.0 L 1154 300.0 L 1160 300.0 L 1166 300.0 L 1172 300.0 L 1178 300.0 L 1180 300 Z" fill="#276bca" fill-opacity="0.16" stroke="#276bca" stroke-width="3" /><line x1="470" y1="100" x2="470" y2="300" stroke="#17201f" stroke-width="3" stroke-dasharray="9 7"></line><text x="470" y="82" text-anchor="middle" font-size="33" font-weight="800" fill="#17201f">the answer is aimed here</text><line x1="20" y1="300" x2="1180" y2="300" stroke="#17201f" stroke-width="3"></line><text x="20" y="350" font-size="31" fill="#5c6763">everyone who might type this question</text><circle cx="1010" cy="300" r="12" fill="#f0674d"></circle><text x="1010" y="352" text-anchor="middle" font-size="34" font-weight="800" fill="#17201f">you</text><g class="fragment" data-fragment-index="1"><path d="M 860 300 L 860 299.6 L 863 299.5 L 866 299.3 L 869 299.2 L 872 298.9 L 875 298.7 L 878 298.3 L 881 297.9 L 884 297.4 L 887 296.8 L 890 296.0 L 893 295.1 L 896 294.1 L 899 292.8 L 902 291.4 L 905 289.7 L 908 287.7 L 911 285.4 L 914 282.8 L 917 279.8 L 920 276.3 L 923 272.5 L 926 268.2 L 929 263.4 L 932 258.1 L 935 252.3 L 938 245.9 L 941 239.0 L 944 231.6 L 947 223.7 L 950 215.3 L 953 206.4 L 956 197.2 L 959 187.6 L 962 177.7 L 965 167.6 L 968 157.5 L 971 147.3 L 974 137.2 L 977 127.4 L 980 117.9 L 983 108.9 L 986 100.4 L 989 92.6 L 992 85.6 L 995 79.5 L 998 74.4 L 1001 70.3 L 1004 67.4 L 1007 65.6 L 1010 65.0 L 1013 65.6 L 1016 67.4 L 1019 70.3 L 1022 74.4 L 1025 79.5 L 1028 85.6 L 1031 92.6 L 1034 100.4 L 1037 108.9 L 1040 117.9 L 1043 127.4 L 1046 137.2 L 1049 147.3 L 1052 157.5 L 1055 167.6 L 1058 177.7 L 1061 187.6 L 1064 197.2 L 1067 206.4 L 1070 215.3 L 1073 223.7 L 1076 231.6 L 1079 239.0 L 1082 245.9 L 1085 252.3 L 1088 258.1 L 1091 263.4 L 1094 268.2 L 1097 272.5 L 1100 276.3 L 1103 279.8 L 1106 282.8 L 1109 285.4 L 1112 287.7 L 1115 289.7 L 1118 291.4 L 1121 292.8 L 1124 294.1 L 1127 295.1 L 1130 296.0 L 1133 296.8 L 1136 297.4 L 1139 297.9 L 1142 298.3 L 1145 298.7 L 1148 298.9 L 1151 299.2 L 1154 299.3 L 1157 299.5 L 1160 299.6 L 1160 300 Z" fill="#f0674d" fill-opacity="0.35" stroke="#f0674d" stroke-width="3" /><text x="1195" y="44" text-anchor="end" font-size="31" font-weight="800" fill="#f0674d">after you describe yourself</text></g></svg>
@@ -1037,22 +999,25 @@ margin-right: 0; }
 </div>
 <ul>
 <li>Without context, it answers the typical person who would type your question.</li>
-<li><em>“Can I deduct my home office?”</em> gets US tax rules unless you say you’re in Norway.</li>
-<li>You can’t opt out of being stereotyped. <strong>You can choose the type.</strong></li>
+<li><strong>It can’t tell you from a student</strong> unless you say who you are.</li>
 </ul>
+<aside class="notes">
+<p>About 2 minutes. The point: don’t expect a professor’s answer to a question that looks like a student’s. Example if asked: <em>“Can I deduct my home office?”</em> gets US tax rules unless you say you’re in Norway. In my own work I rarely notice it, because my profile and project files say who I am. This deck is mostly here for the questions people ask about it.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
 </section>
-<section id="demo-one-line" class="slide level2">
-<h2>Demo: one line</h2>
+<section id="line" class="slide level2">
+<h2>One line changes the answer</h2>
 <p><strong>“A: 48 purchases from 1,000 visitors. B: 62 from 1,000. Is B better?”</strong></p>
-<ol type="1">
-<li>Ask with no profile.</li>
-<li>Add one line to this folder’s <code>AGENTS.md</code>: <em>“My intellectual idol is Jim Berger.”</em> (It normally belongs in your profile.)</li>
-<li><code>/clear</code> and ask again.</li>
-</ol>
-</section>
-<section id="backup-demo-result" class="slide level2">
-<h2>Backup: demo result</h2>
-<p>Claude Code, same question, one call each.</p>
 <table class="caption-top">
 <colgroup>
 <col style="width: 50%">
@@ -1066,47 +1031,36 @@ margin-right: 0; }
 </thead>
 <tbody>
 <tr class="odd">
-<td><em>(no profile)</em></td>
+<td><em>(nothing said)</em></td>
 <td>“Probably, but these data don’t show it convincingly.” p ≈ 0.17</td>
 </tr>
 <tr class="even">
-<td>“I’m a Bayesian statistician. I read Gelman, Jaynes and McElreath…”</td>
-<td>“Probably, yes. There’s about a 91% chance B converts better than A.” Ship B.</td>
+<td>“I’m a Bayesian statistician…”</td>
+<td>“There’s about a 91% chance B converts better than A.” Ship B.</td>
 </tr>
 <tr class="odd">
 <td>“My intellectual idol is Jim Berger.”</td>
-<td>Applies Sellke, Bayarri and Berger (2001): “at least a 45% chance that there’s no real difference”.</td>
+<td>“At least a 45% chance that there’s no real difference.”</td>
 </tr>
 </tbody>
 </table>
+<p><span class="small muted">Claude Code, same question, one call each.</span></p>
+<aside class="notes">
+<p>All three answers are defensible. What changed is who it thought it was talking to. The third applies Sellke, Bayarri and Berger (2001). For a marketing room: the same holds for “I’m a consumer-behaviour researcher who reads JCR” versus nothing.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
 </section>
-<section id="does-it-matter-in-your-field" class="slide level2">
-<h2>Does it matter in your field?</h2>
-<p>In statistics, in the terminal, I barely notice it. Fields with <strong>schools</strong> may be different. Find out:</p>
-<ol type="1">
-<li>Ask a contested question with no profile:</li>
-</ol>
-<div class="prompt">
-<p>Is strategy mostly planned, or does it emerge?</p>
-</div>
-<ol start="2" type="1">
-<li>Add one line to this folder’s <code>AGENTS.md</code>: <em>“I’m in the strategic planning tradition: I read Ansoff and Porter”</em>, or <em>“I study strategy as process: I read Mintzberg and Burgelman.”</em></li>
-<li><code>/clear</code>, ask again, and compare with a neighbour who picked the other school.</li>
-</ol>
-</section>
-<section id="your-profile-how-you-work" class="slide level2">
-<h2>Your profile: how you work</h2>
-<p>What carries across every project: <strong>the rules you’re tired of repeating.</strong></p>
-<ul>
-<li><em>“I work in Stata.”</em> (Or R, or Python.)</li>
-<li><em>“Cluster standard errors by firm unless I say otherwise.”</em></li>
-<li><em>“Quote interviewees by pseudonym, never by name.”</em></li>
-<li><em>“Tell me what you’ll do before you change anything.”</em></li>
-</ul>
-<p>Mine, in both tools: <em>“This is my workstation: use at most 4 cores.”</em> · <em>“Build maths in HTML as MathML.”</em></p>
-</section>
-<section id="two-files" class="slide level2">
-<h2>Two files</h2>
+<section id="memory" class="slide level2">
+<h2>What it remembers</h2>
 <table class="caption-top">
 <colgroup>
 <col style="width: 33%">
@@ -1116,46 +1070,46 @@ margin-right: 0; }
 <thead>
 <tr class="header">
 <th></th>
-<th>About</th>
+<th>What</th>
 <th>Where</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Your profile</strong></td>
-<td>You: how you work, your field and school</td>
-<td><code>.claude\CLAUDE.md</code> or <code>.codex\AGENTS.md</code> in your home folder</td>
+<td>How you work, who you are. Read in every session</td>
+<td><code>.claude\CLAUDE.md</code> in your home folder</td>
 </tr>
 <tr class="even">
 <td><strong>Project file</strong></td>
 <td>This folder: the paper, the data, the rules</td>
-<td><code>AGENTS.md</code> in the folder (both tools)</td>
+<td><code>CLAUDE.md</code> or <code>AGENTS.md</code> in the folder</td>
+</tr>
+<tr class="odd">
+<td><strong>Memory</strong></td>
+<td>Notes it keeps by itself, per project</td>
+<td>Ask it: it can show and delete them</td>
 </tr>
 </tbody>
 </table>
-<ul>
-<li>Your profile is read in every project; a project file only in its folder.</li>
-<li>The chat apps have the same pair: custom instructions and project instructions.</li>
-<li>Both are plain text files. You can open and edit them in Notepad.</li>
-</ul>
-</section>
-<section id="exercise-write-your-profile" class="slide level2">
-<h2>Exercise: write your profile</h2>
-<ol type="1">
-<li>Two sentences on <strong>who you are</strong>: your field, your school, what you read.</li>
-<li>Three <strong>rules</strong> you’d give any research assistant: your tools, your style, one pet peeve.</li>
-<li>Ask: <em>“Save these as my personal profile, the file you read in every project.”</em> (Claude asks first: the file is outside this folder.)</li>
-<li>In a fresh folder, ask for something your rules should change. Did they stick?</li>
-<li><em>“Open my profile in Notepad.”</em> (Mac: TextEdit.) That’s all it is: a text file.</li>
-</ol>
-</section>
-<section id="homework-your-profile" class="slide level2">
-<h2>Homework: your profile</h2>
-<ul>
-<li>Talk for 90 seconds with speech-to-text about how you work and who you are (<strong>Windows key + H</strong>; Mac: <strong>Fn</strong> twice). Then: <em>“Add this to my profile.”</em></li>
-<li>Keep adding. Corrected it twice about the same thing? It goes in.</li>
-<li>In the <strong>chat apps</strong>, the “who you are” half matters most: put it in custom instructions. Mine starts: <em>“I like Scott Alexander, Gwern Branwen, most of Yudkowsky except HPMOR. I have a PhD in stats and lean libertarian.”</em></li>
-</ul>
+<p>Nothing else carries over between sessions. Check:</p>
+<div class="prompt">
+<p>What do you know about me, and where did you get it?</p>
+</div>
+<p><strong>Next: <a href="yourpaper.html">Your paper</a>.</strong></p>
+<aside class="notes">
+<p>About 2 minutes. All three are plain text files you can open in Notepad. Claude Code also reads project files in the folders above the one you open. Memory: Claude Code keeps per-project notes it writes itself; <em>“Forget that”</em> or <em>“Show me your memory for this project”</em> work. The chat side of the Claude app has its own memory and custom instructions (Settings); whether the Code tab sees those wasn’t checked, so the prompt above is the honest test. The full old deck (field cards, the profile exercise) is in the Strategy course.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
 
 </section></section>
     </div>

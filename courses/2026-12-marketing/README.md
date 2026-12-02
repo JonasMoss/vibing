@@ -4,16 +4,21 @@
 dropped: this afternoon is research only). The course page is up as a work in
 progress.
 
+**2 December, the day before:** Claude app only (Codex and the ChatGPT app
+dropped; the terminal is plan B at the end of `setup` and handout section 1).
+No reminder email went out, so `ai-label-paper` is the default paper and "feel
+free to use your own" the invitation. The Claude app on Windows: fine (Jonas).
+
 ## Changes from Strategy (tentative plan)
 
 From the Strategy debrief (`courses/2026-10-strategy/debrief.md`). Nothing
 decided yet; the open questions are under each item.
 
-- [ ] **(a) The Claude app instead of the terminal:** Claude Code in the Claude
+- [x] **(a) The Claude app instead of the terminal:** Claude Code in the Claude
   desktop app (the Code tab); ChatGPT users get the Codex app. Test first on a
   BI-managed Windows laptop: install without admin rights, whether git is still
   needed for save points, whether it reads a Word draft.
-- [ ] **(b) Your own paper in progress as the organising thread.** Fallback for
+- [x] **(b) One paper as the organising thread** (ours by default, since no reminder went out). Fallback for
   anyone without one: a fictional marketing paper in progress with planted
   problems. Open: co-authors, confidential data, and the training switch.
 - [ ] **The cleanup exercise stays** as the first hands-on task.
@@ -55,7 +60,7 @@ Build list, from the plan:
   as the blind panel (what gives you away, the package, the brief, three
   referees in `review-room`, the editor, the comparison, pushing back); `setup`
   for the apps (install, a folder, git by asking, the row under the prompt box).
-- [ ] **To test on a Windows laptop** (the setup deck is written from the docs,
+- [x] **To test on a Windows laptop** (the app is fine, Jonas, 2 December; Codex dropped) (the setup deck is written from the docs,
   not tried): the Claude app's install without admin rights; *Local → Open
   folder…*; Ctrl+N for a new session; the mode names (*Manual*, *Accept edits*,
   *Auto*); "Help → Check for updates"; the agent installing Git for Windows in
@@ -71,7 +76,7 @@ Build list, from the plan:
   prompts are marked as such in the cards.
 - [ ] **Still Strategy's inside:** the `knows` deck opens with strategy's field
   cards; `more`, `own` and `power` have strategy examples here and there.
-- [ ] **Reminder email** a week before: bring a paper in progress, as a PDF plus
+- [x] ~~**Reminder email** a week before~~ (didn't happen): bring a paper in progress, as a PDF plus
   its source files.
 
 ## Facts

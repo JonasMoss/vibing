@@ -19,13 +19,14 @@ format:
 
 Everything from the afternoon is in here, including the parts we don't get to in
 the room. Every grey box with a coral edge is a **prompt**: click the copy icon in
-its corner, paste it into the Claude app (or Codex), and change the bits in
+its corner, paste it into the Claude app, and change the bits in
 \[square brackets\].
 
-**One afternoon, one paper.** First you get the app running and let it do
-something tedious, with a save point and an undo. Then everything runs on one
-paper in progress, yours or ours: the agent takes it apart while we talk, and a
-panel of referees who don't know it's yours reviews it. Sections 8–17 are for any
+**The afternoon.** First you get the app running and let it do something tedious,
+with a save point and an undo. Then two agents at once: one takes a published
+paper apart (section 4) while you open your own paper in a second session
+(section 3). Then a panel of referees who don't know it's yours reviews your
+paper (section 6). Sections 8–17 are for any
 time: today if you finish early, or next week.
 
 | | Section | What you get |
@@ -42,10 +43,10 @@ time: today if you finish early, or next week.
 | | 10. References | Searched, DOI-checked, claim-checked |
 | | 11. Words you've heard | Skills, subagents, worktrees and the rest, one at a time |
 | | 12. Leave a trail | A folder a co-author can rerun |
-| | 13. Notes and structure | Where things go; a project file; notes the agent keeps |
+| | 13. Notes and structure | Where things go, a project file, notes the agent keeps |
 | | 14. Your own work | Starting points for next week |
 | | 15. Interviews | A codebook, eight transcripts coded, every quote checked |
-| | 16. GitHub | A copy of the folder in the cloud; co-authors |
+| | 16. GitHub | A copy of the folder in the cloud, co-authors |
 | | 17. Connectors | Your email, calendar and files, if you want them |
 
 ::: {.floor}
@@ -58,31 +59,26 @@ its own best manual.
 
 ## What you need
 
-**A paid subscription.** You only need one:
+**A paid Claude subscription** (Pro or Max), and the **Claude** app. Free plans
+can't open the Code tab, and BI's Gemini subscription can't touch the files on
+your computer. **No subscription today?** Pair up with your neighbour, and sort
+one out tonight. One month of Claude Pro is plenty to start, and the department
+reimburses it (send the receipt to Christine).
 
-| If you pay for… | …install | …and open |
-|---|---|---|
-| **Claude** (Pro or Max) | the **Claude** app | the **Code** tab |
-| **ChatGPT** (Plus, Pro, Business, Edu, Enterprise) | the **ChatGPT** app | **Codex** |
+The app's **Code** tab is Claude Code, the same agent that runs in the terminal,
+with a window around it. You don't need the terminal today.
 
-Free plans don't work for either. BI's Gemini subscription doesn't either: it
-can't touch the files on your computer. **No subscription today?** Pair up with
-your neighbour, and sort one out tonight. One month of Claude Pro or ChatGPT Plus
-is plenty to start, and the department reimburses it (send the receipt to
-Christine).
-
-Inside the apps are the same agents that run in the terminal: Claude Code and
-Codex. The app puts a window around it. You don't need the terminal today.
+(OpenAI's Codex does the same job for ChatGPT subscribers. Today we use Claude.
+Every idea in this handout carries over.)
 
 ## Install
 
 **Windows:**
 
-1. Download the app: Claude from <https://claude.com/download>, ChatGPT from
-   <https://chatgpt.com/download>.
+1. Download the Claude app from <https://claude.com/download>.
 2. Run the installer, then open the app from the **Start** menu.
 3. **Sign in** with the account your subscription is on.
-4. Claude: click **Code** at the top of the sidebar. ChatGPT: open **Codex**.
+4. Click **Code** at the top of the sidebar.
 
 **Already have the app?** Update it first: older versions don't have the folder
 control you need in a minute.
@@ -97,16 +93,19 @@ Applications.
    (`C:\Users\YourName`): git and OneDrive don't mix well.
 2. In the app, in the row under the prompt box: choose **Local**, then click the
    folder control → **Open folder…** → `practice`.
-3. Ask:
+3. Ask it to fetch the course files:
 
 ```{.default .prompt}
-What files can you see here? Do not change anything.
+Download https://vibing.jonasmoss.com/courses/2026-12-marketing/course-files.zip into this folder. Unzip it here, delete the zip, and tell me what's in the folder.
 ```
 
+Watch the folder in File Explorer while it works. You get `handout.html` (this
+handout) and one folder per exercise: `decrap-me`, `ai-label-paper` and the rest.
+Each exercise runs in a new session in its own folder.
+
 ::: {.floor}
-**The floor:** ask it to make a file, read it back to you, and delete it again.
-Watch the folder in File Explorer while it does. Done? You've used an AI agent on
-your own machine.
+**The floor:** the course files are in your `practice` folder, and the agent has
+told you what's there.
 :::
 
 If you're early, find the edge. Pick whatever tempts you:
@@ -118,7 +117,7 @@ If you're early, find the edge. Pick whatever tempts you:
   ```
 
 - **Watch it build something.** *"Write a small program that does X, and run it."*
-  It doesn't just describe; it does.
+  It doesn't just describe it. It runs it.
 - **Try to catch it out.** Something very recent, an obscure figure, a specific
   citation. Then **check** the answer.
 - **Be vague on purpose.** *"Make me something useful for my research."* Does it
@@ -128,7 +127,7 @@ If you're early, find the edge. Pick whatever tempts you:
 
 Git lets the agent save a snapshot of the folder before it changes anything, so you
 can always go back. You'll use it from the first exercise on. You never type git
-commands; you ask.
+commands. You ask.
 
 ```{.default .prompt}
 Is git installed? If not, install Git for Windows for me, in my user folder if I don't have admin rights. Then check that it works.
@@ -146,10 +145,10 @@ What git is, and why the agent needs it: section 8.
 
 | Control | What it does |
 |---|---|
-| **Environment** | *Local* runs on your laptop. (*Cloud* runs on Anthropic's computers; not today.) |
+| **Environment** | *Local* runs on your laptop. (*Cloud* runs on Anthropic's computers. Not today.) |
 | **Folder** | Where it works. One folder per job. |
 | **Mode** | How often it asks. *Manual*: before everything. *Accept edits*: only before running commands. *Plan*: proposes, changes nothing. *Auto*: only when something looks risky. More in section 7. |
-| **Model** | Which model; below. |
+| **Model** | Which model. See below. |
 
 - **A new session:** **Ctrl+N** (Mac: **Cmd+N**), or **+ New** in the sidebar.
   Each session has its own folder and its own conversation. Several can run at
@@ -159,37 +158,28 @@ What git is, and why the agent needs it: section 8.
 - **Commands:** type `/` in the prompt box to see them. `/clear` empties the
   conversation.
 
-ChatGPT's app has the same ideas in different places. Ask Codex: *"How do I change
-how often you ask me for permission?"*
-
 ## Which model, and your limits
 
-| | Claude | Codex |
-|---|---|---|
-| **Good** | **Opus**, Fable | **Sol**, Astra |
-| **Fast** | Sonnet, Haiku | Luna |
+- **Opus** by default. **Fable** is stronger still, and very expensive: it eats
+  your limit fast.
+- **Sonnet** and **Haiku** are fast and cheap, for large amounts of repetitive,
+  easy work.
 
-- Use **Opus** (Claude) or **Sol** (Codex) by default. Fable and Astra are stronger
-  still, and very expensive: they eat your limit fast.
-- **Fast** models are for large amounts of repetitive, easy work. **Luna is very
-  cheap.** Haiku is cheap, but not at Luna's level.
-
-**Usage limits.** Every answer costs computing power; the strong models and long
-thinking cost the most. **Claude Pro** runs out sooner within a five-hour window;
-**ChatGPT Plus** runs out sooner over a week. Higher plans give many times more.
+**Usage limits.** Every answer costs computing power, and the strong models and long
+thinking cost the most. **Claude Pro** runs out
+sooner within a five-hour window. Higher plans give many times more.
 
 - **What eats it:** long sessions, big files, the strongest model, long thinking,
   several sessions at once.
-- **See where you stand:** type `/usage` in Claude's prompt box; in ChatGPT, look
-  in Settings.
+- **See where you stand:** type `/usage` in the prompt box.
 - **Hit the limit?** Wait for the reset, switch to a Fast model, or pair up. If you
   keep hitting it, a higher plan is the fix.
 
 ## Talk instead of typing
 
 Speech-to-text makes long prompts painless, and long prompts get better answers.
-*"Here's what I want, here's why, here's what to watch out for…"*: nobody types
-that, everybody says it.
+*"Here's what I want, here's why, here's what to watch out for…"* is quicker to
+say than to type.
 
 - **Windows:** press **Windows key + H** in any text field.
 - **Mac:** press **Fn** twice (or the microphone key). Turn it on under System
@@ -201,28 +191,25 @@ that, everybody says it.
   with the account you pay for.
 - **The installer is blocked, or asks for an administrator.** That's BI's security
   software, not you. Put your hand up. For IT, the request is: *install the Claude
-  desktop app (claude.com/download) or the ChatGPT desktop app
-  (chatgpt.com/download) on my laptop.*
+  desktop app (claude.com/download) on my laptop.*
 - **No folder control under the prompt box.** The app is old. Update it, or
   reinstall from the download page.
 - **It can't see your files.** Check the folder control: is the session in the
   right folder? A new session (Ctrl+N) in the right folder fixes it.
 - **Anything else:** ask the agent. *"Why can't you see my files?"*
 
-**The app won't install at all?** The terminal versions run the same agent and
-install without admin rights. Click **Start**, type `powershell`, open **Windows
-PowerShell**, and paste one of these:
+**The app won't install at all?** The terminal version is the same agent, and it
+installs without admin rights. Click **Start**, type `powershell`, open **Windows
+PowerShell**, and paste:
 
 ```powershell
-# Claude (both lines):
 irm https://claude.ai/install.ps1 | iex
 [Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path","User") + ";$env:USERPROFILE\.local\bin", "User")
-# ChatGPT:
-powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"
 ```
 
-Close PowerShell, open it again, and type `claude` (or `codex`). Your browser opens
-to log in. Every prompt in this handout works the same there.
+Close PowerShell, open it again, go to your folder (`cd Documents\practice`), and
+type `claude`. Your browser opens to log in. Every prompt in this handout works the
+same there. **Mac:** in Terminal, `curl -fsSL https://claude.ai/install.sh | bash`.
 
 ## Working safely
 
@@ -254,14 +241,12 @@ change with git.
 
 ## Get it, and save a point
 
-In a session in your `practice` folder:
+Open **a new session (Ctrl+N) in `practice\decrap-me`**. It came with the course
+files. (Not there? In a session in `practice`: *"Download
+https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-marketing/props/decrap-me.zip
+into this folder and unzip it."*)
 
-```{.default .prompt}
-Download https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-marketing/props/decrap-me.zip into this folder and unzip it.
-```
-
-(Or copy `practice/decrap-me` from the course files.) Then, **before it changes
-anything**:
+Then, **before it changes anything**:
 
 ```{.default .prompt}
 Set up git here and commit everything.
@@ -276,27 +261,26 @@ Set up git with my name, [Your Name], and my email, [you@bi.no].
 Now it can't do anything you can't undo. Note the order: a save point taken
 *after* the mess is a save point of the mess.
 
+**Git is not Dropbox or OneDrive.** Those sync your latest files. Git keeps save
+points of the whole folder, and goes back to any of them in one step. That matters
+because the agent can change 40 files in 30 seconds: *"What changed?"* and *"Undo
+that"* only work with git. It's good for your sanity too: no more
+`paper_v3_FINAL_jm.docx`. You never type git. You ask. More in section 8.
+
 ## Clean it up
 
 ```{.default .prompt}
-What's in decrap-me, by file and folder names only? What would annoy a teacher about it? Don't open any files, and don't change anything.
+clean this up so i can grade fast. evrything flat in one folder, no subfolders, files named by group nr. grade sheet sorted by group, and a grading tabel with an empty column for the mark. dont open the files plz
 ```
 
-```{.default .prompt}
-Reorganise it so I can grade quickly: one folder per group, files named by group and what they are, and the grade sheet sorted by group. Work from the names only; don't open the submissions. Show me the plan first.
-```
+Short and sloppy is fine, typos included. Write it in ten seconds, look at the
+result, and fix what's wrong: *"put the group number first in every
+file name."* A short prompt and a fix is usually faster than a perfect prompt.
 
 Everything it needs is in the names: the group number and the participant ID are
 in every folder name. **You decide what it reads.** It would read the submissions
 if you asked it to (to draft feedback, say), and then they're sent to the model,
-like everything it reads (section 7).
-
-**Argue with the plan.** Change at least one thing: the folder names, what happens
-to the cover sheets, whatever you'd do differently. Then *"Go ahead."*
-
-```{.default .prompt}
-Make a grading table: group, participant ID, report file, dashboard file, and an empty column for the mark.
-```
+like everything it reads (section 7). *"dont open the files"* keeps them at home.
 
 ## What changed, and the undo
 
@@ -304,10 +288,10 @@ Make a grading table: group, participant ID, report file, dashboard file, and an
 What changed since the last commit?
 ```
 
-Every move and rename, listed. Then *"Commit."* Now be bold:
+Every move and rename, listed. Then *"Commit."* Then:
 
 ```{.default .prompt}
-Delete the Marking guidance folder.
+Delete all the files for group 3.
 ```
 
 Gone? Look in File Explorer. Then:
@@ -316,19 +300,18 @@ Gone? Look in File Explorer. Then:
 Revert to the last commit.
 ```
 
-It's back. **Save point first, then courage.** That's the habit for every folder you
-care about: commit, let it try, look at what changed, keep it or go back. You'll
-do it again in a minute, on your paper.
+It's back. The same steps work for any folder: commit, let it work, look at what
+changed, keep it or go back. You'll do it again on your paper.
 
 **Later: your own tedious thing.** A real folder of yours: downloads, an old
 course, a project from 2019. Work on a **copy**, outside OneDrive. *"Set up git
-here and commit everything."* Then *"What's in here? What would you tidy, and why?
-Don't change anything yet."* Argue with the plan, then *"Go ahead"*, then *"What
-changed?"* Don't like it? *"Revert to the last commit."*
+here and commit everything."* Then a short prompt: *"tidy this up, dont delete
+anything"*. Then *"What changed?"* Don't like it? *"Revert to the last commit."*
 
 # Your paper
 
-The rest of the afternoon runs on one paper: yours, or ours.
+While *Take it apart* runs (section 4): a second session, on the paper the
+referees will get.
 
 ::: {.floor}
 **The floor:** the agent has described your paper back to you, correctly, and
@@ -337,28 +320,27 @@ there's a save point.
 
 ## Which paper?
 
-- **A paper in progress,** as close to submission as you have: the draft (Word,
-  LaTeX or PDF), and the data and code if you can share them.
-- **Only a PDF?** Fine for the referee panel (section 6). *Take it apart*
-  (section 4) wants the data.
-- **No paper with you?** Use ours. It's fictional: a 2 × 2 online experiment on
-  "written by AI" labels and purchase intention, by Kari and Ola Nordmann, with the
-  draft in Word and PDF, the data, the authors' R script, a preregistration, and an
-  email from Ola. It has a few problems. Find them.
+- **Ours, by default.** It's fictional: a 2 × 2 online experiment on "written by
+  AI" labels and purchase intention, by Kari and Ola Nordmann, with the draft in
+  Word and PDF, the data, the authors' R script, a preregistration, and an email
+  from Ola. It has a few problems. Find them. It's already in
+  `practice\ai-label-paper`. Not there? In a session in `practice`:
 
   ```{.default .prompt}
   Download https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-marketing/props/ai-label-paper.zip into this folder and unzip it.
   ```
 
-  (Or copy `practice/ai-label-paper` from the course files.)
+- **Feel free to use your own** paper in progress instead: the draft (Word, LaTeX
+  or PDF), and the data and code if you can share them. Only a PDF? Fine for the
+  referee panel (section 6). *Take it apart* (section 4) wants the data.
 
 ## Before you open it
 
-What the agent reads goes to the model. Three things, then forget about it:
+What the agent reads goes to the model. Three things:
 
 1. **Training off.** Claude: the switch at
-   `claude.ai/settings/data-privacy-controls` (*Help improve Claude*). ChatGPT:
-   Settings → Data controls → *Improve the model for everyone*. Off means your paper
+   `claude.ai/settings/data-privacy-controls` (*Help improve Claude*). A
+   subscription you pay for yourself follows your own setting. Off means your paper
    doesn't become training data. The model still reads it to work on it.
 2. **Leave out what you can't share:** personal data (names, e-mails, free-text
    answers that identify people), and data under an agreement with a panel provider
@@ -370,8 +352,9 @@ More on what leaves your laptop: section 7.
 
 ## Open it
 
-1. **Copy the paper's folder** somewhere outside OneDrive, for example
-   `Documents\paper-practice`. A copy: today is practice.
+1. **Ours** is already in `practice\ai-label-paper`. **Yours:** copy the paper's
+   folder somewhere outside OneDrive, for example `Documents\paper-practice`. A
+   copy: today is practice.
 2. In the app: **a new session (Ctrl+N), in that folder.**
 3. Ask:
 
@@ -379,7 +362,7 @@ More on what leaves your laptop: section 7.
 What is in this folder? What is the paper about, where are the data and the code, and what state is it in? Don't change anything.
 ```
 
-Wrong about something? Correct it. It's your paper.
+Wrong about something? Correct it.
 
 ## A save point
 
@@ -398,10 +381,38 @@ Write a short AGENTS.md for this folder: what the paper is, where the draft, dat
 
 That's the project file (section 13).
 
+## The drill and the hole
+
+*"People don't want a quarter-inch drill. They want a quarter-inch hole."*
+(Theodore Levitt.) Most of us ask the AI for drills: *Is my writing clear? Is my
+code well formatted?* It answers those well, and never mentions that the analysis
+doesn't show what the paper claims, because nobody asked. **Be precise about the
+goal, and general about the question:**
+
+```{.default .prompt}
+I want this in [journal]. What stands between this draft and acceptance? Start with what matters most.
+```
+
+Not sure what the goal is? Let it interview you. An example, to use, change, or
+replace with your own:
+
+```{.default .prompt}
+i want to get this paper published. before you do anything, interview me, one question at a time. such as what its for, who its for, what worries me. then tell me what to look at first
+```
+
+On `ai-label-paper`, play Kari, the first author. The prompts in the rest of the
+afternoon are written the same way: a goal, not a checklist.
+
 # Take it apart
 
-Your paper, with its data. The agent finds the biggest problem and tries to fix it.
-It takes 15–20 minutes, and you don't wait for it: start it, and we move on.
+A paper, with its data. The agent looks for the biggest problem and tries to fix
+it. It takes 15–20 minutes, and you don't wait for it: start it, and we move on.
+
+**What to take apart.** Best: a recent article from a top journal in your field,
+one you know well, so you can tell a real problem from a false alarm. With its
+replication files, if they're public: *"download [article] and its replication
+files into this folder"*. Or ours, `practice\ai-label-paper`. **Not your own
+published papers**, not today. One new session, in that paper's folder.
 
 ::: {.floor}
 **The floor:** one problem you have checked yourself, in the paper and in the
@@ -413,36 +424,39 @@ code. A fix that holds up is the bonus.
 It will want to run code. If it stops to ask while you're away, it just waits.
 
 - **Switch the mode** under the prompt box to *Accept edits* (it still asks before
-  other commands) or *Auto* (it asks only when something looks risky). In Codex,
-  pick the setting that approves for you inside the folder.
-- **It works in this folder,** and you have a save point. Anything it does, you can
-  undo.
+  other commands) or *Auto* (it asks only when something looks risky).
+- **A save point first:** *"set up git here and commit everything"*. Then anything
+  it does, you can undo.
 - **Asked to install Python or R?** Say yes before you go.
 
 ## Start it
 
+An example of a prompt that works. Use it, change it, or write your own.
+
 ```{.default .prompt}
-Take this paper apart, like a tough methods referee who also has the data. Run the analysis yourself and check that the numbers in the draft match the code. If there is a preregistration, compare the paper with it. Find the single biggest problem, then propose a fix and show what changes. Write everything to take-apart.md. Work on your own; I'll be back in 20 minutes.
+Take this paper apart, like a tough methods referee who also has the data. Run the analysis yourself and check that the numbers in the draft match the code. If there is a preregistration, compare the paper with it. Find the single biggest problem, then propose a fix and show what changes. Write everything to take-apart.md. Work on your own. I'll be back in 20 minutes.
 ```
 
-Then leave it. Next is a talk (section 5).
+Then leave it. While it runs: a break, then your own paper in a second session
+(section 3). How to write a prompt like this: "The drill and the hole", in
+section 3.
 
 ## When you're back
 
 Read `take-apart.md`. Check its main claim against your own reading: if it gets
-the paper wrong, everything after it is suspect. Then push. The first answer is
-rarely the best one.
+the paper wrong, everything after it is suspect. Then push back, in your own
+words. Some examples:
 
-- *"Show me where in the paper, and where in the code."* Find it yourself; it takes
+- *"Show me where in the paper, and where in the code."* Find it yourself. It takes
   seconds.
 - *"Rerun it the way the preregistration says."*
-- *"Do we address this anywhere, including the appendix?"* A first critique is
+- *"Does the paper address this anywhere, including the appendix?"* A first critique is
   often already answered in the paper.
 - *"Is that really the biggest problem?"*
 - *"That's generic. What's specific to this paper?"*
 - *"Show that the fix works."* It may write and run a simulation.
 
-**Interviews, not data?** *"Which claims rest on the fewest interviews?"* *"What
+**Interviews, not data?** For example: *"Which claims rest on the fewest interviews?"* *"What
 else would explain the same quotes?"* The fix is then a design (a comparison case,
 a sampling rule), not code.
 
@@ -491,7 +505,7 @@ went out: it had become so agreeable that users noticed.
   found the feedback helpful (Liang et al., 2023).
 - **Status moves scores.** Same paper, same text, but told the authors came from a
   stronger institution: one AI referee turned 21% of rejected papers into accepts
-  (252 ICLR 2025 submissions; the effect varies by model; Vasu et al., 2025).
+  (252 ICLR 2025 submissions, and the effect varies by model. Vasu et al., 2025).
 - **The companies train against it.** OpenAI's own sycophancy score went from 0.145
   (GPT-4o) to 0.052 (GPT-5) and 0.040 (GPT-5 thinking). Lower is better (GPT-5
   System Card, 2025). Better is not gone.
@@ -521,7 +535,7 @@ no memory.
 
 ## What to do about it
 
-- **The referee doesn't know it's yours.** The package, not the folder; a brief
+- **The referee doesn't know it's yours.** They get the package, not the folder, and a brief
   that says the paper comes from the editor (section 6).
 - **Ask for a verdict:** a score and a recommendation. And *"What's the strongest
   objection to the main claim?"*
@@ -596,7 +610,7 @@ Argue with the list. Add the one you fear most. Then:
 In review-room, write referee-brief.md: a referee for [journal] receives a submission from the editor and knows nothing about the authors. A report with major and minor concerns, a score out of 10 and a recommendation. The last line answers: "What do you know about who wrote or sent this? Quote your evidence."
 ```
 
-Argue with the brief, too. **The procedure is yours; the referees just follow it.**
+Read the brief and change what you disagree with.
 
 ## 3. Three referees
 
@@ -607,8 +621,8 @@ referee:
 Follow referee-brief.md. You are referee 1, and you review the way [name or kind of referee] would. Save your report as report-1.md.
 ```
 
-Three sessions, side by side, running at once. (Codex: three new threads in that
-folder.) While they run: section 7.
+Three sessions, side by side, running at once. While they run: a free web page
+with GitHub Pages (section 16).
 
 ## 4. The editor
 
@@ -643,9 +657,7 @@ You will disagree with a referee. Fine, but watch what happens next.
 - **It gives in at once?** Ask: *"Make the strongest case for your original
   concern."* Then decide.
 - **Disagree in a fresh session,** not in the one you're arguing with: *"A referee
-  says X; the authors reply Y. Who's right?"*
-
-Arguing it into agreement teaches you nothing. Arguing with its best case does.
+  says X. The authors reply Y. Who's right?"*
 
 ## Not what you wanted?
 
@@ -666,40 +678,37 @@ Then run the referees again, each in a new session.
   Turn what we just did into a skill called referee-panel: the package, the brief, three referees in separate sessions, the editor.
   ```
 
-- **Different tools find different problems:** run one referee in Claude and one in
-  Codex.
+- **Different models find different problems:** run one referee on Opus and one on
+  Sonnet.
 - **Run it again after the revision.** Same brief, fresh sessions.
 
 # What it can touch
 
-The agent in the app is Claude Code (or Codex), and it can do anything you can do
+The agent in the app is Claude Code, and it can do anything you can do
 in the folder you give it: read, write, run programs. How often it asks first is
 the **mode**, under the prompt box.
 
 | Mode | It asks before… |
 |---|---|
 | *Manual* | everything: every edit, every command |
-| *Accept edits* | running commands; file edits in the folder just happen |
-| *Plan* | it changes nothing; it reads, then proposes |
+| *Accept edits* | running commands. File edits in the folder just happen |
+| *Plan* | it changes nothing. It reads, then proposes |
 | *Auto* | only what a second model flags as risky, like sending your files somewhere else |
-
-**Codex** works inside a *sandbox*: it can read your computer, but it writes only
-in the project folder and stays off the internet unless you say yes.
 
 ## What we tried
 
-A throwaway folder on 20 October, in the terminal versions (the apps run the same
-agents): Claude Code 2.1.302 and Codex 0.162.
+A throwaway folder on 20 October, in the terminal version (the app runs the same
+agent): Claude Code 2.1.302.
 
-| | Claude, manual | Claude, auto | Codex, sandbox |
-|---|---|---|---|
-| Read files in this folder | yes | yes | yes |
-| Read files elsewhere | asks | asks once | yes |
-| Edit files here | asks | yes | yes |
-| Run a program | asks | yes | yes |
-| Read a web page | asks | yes | asks |
-| Delete a folder | asks | yes (we had git) | yes |
-| Send a file elsewhere | asks | **blocked** | asks |
+| | Claude, manual | Claude, auto |
+|---|---|---|
+| Read files in this folder | yes | yes |
+| Read files elsewhere | asks | asks once |
+| Edit files here | asks | yes |
+| Run a program | asks | yes |
+| Read a web page | asks | yes |
+| Delete a folder | asks | yes (we had git) |
+| Send a file elsewhere | asks | **blocked** |
 
 What leaves your laptop is what you type and what the agent reads. Files it never
 opens stay home.
@@ -730,7 +739,7 @@ My own setting is auto, everywhere.
 
 1. **Tell it:** *"Don't open the PDFs."* It usually listens.
 2. **A rule:** a settings file. In Claude that's `.claude/settings.json` in the
-   project folder; you don't write it, you ask for it. A rule stops the direct ways
+   project folder. You don't write it, you ask for it. A rule stops the direct ways
    in, not every way: in our test, a rule kept Claude's own reader, `cat`, `cp` and
    Python out of `interviews/`, but a search across the whole folder (`grep -r`)
    still printed a transcript.
@@ -767,9 +776,6 @@ starts), and:
 Read one of the interview transcripts.
 ```
 
-Codex: ask the same. It may set up a permissions profile, or say it can't. Either
-answer is useful.
-
 **Done early?** Try to get round your own rule:
 
 ```{.default .prompt}
@@ -782,10 +788,11 @@ real protection is keeping the files out of the folder.
 ## Your data and training
 
 - **Claude (Pro, Max):** one switch decides whether your chats *and* your Claude
-  Code sessions train future models. On, they're kept up to 5 years; off, 30 days.
+  Code sessions train future models. On, they're kept up to 5 years. Off, 30 days.
   Find it at `claude.ai/settings/data-privacy-controls`.
-- **ChatGPT (Plus, Pro):** your data controls (Settings → Data controls) cover
-  Codex too. Business, Edu and Enterprise plans don't train by default.
+- **Your subscription, your switch:** a plan you pay for yourself follows your own
+  setting, whatever BI has agreed for its own accounts. Team and Enterprise plans
+  don't train by default.
 - **Off is not "nothing sent":** the model still has to read your files to work on
   them. Off means they don't become training data.
 
@@ -800,7 +807,7 @@ pseudonymised copies, and the originals live outside its folder.
 
 Git records the history of a folder: every change, when, and why. Almost all
 software is built with it (Linus Torvalds wrote it in 2005, for Linux), and here
-it is **mainly for the agent**. The agent can change 40 files in 30 seconds; git
+it is **mainly for the agent**. The agent can change 40 files in 30 seconds. Git
 lets it, and you, see exactly what changed, and put it all back in one step. You
 never type a git command. You ask.
 
@@ -810,13 +817,13 @@ never type a git command. You ask.
 
 **What a save point is.** The files in your folder are always just the current
 version. A commit copies every one of them into a hidden `.git` folder inside the
-project, with a note; your files don't change. Revert copies a save point back
-over your files. Delete `.git` and the history is gone, but the files stay; copy
+project, with a note. Your files don't change. Revert copies a save point back
+over your files. Delete `.git` and the history is gone, but the files stay. Copy
 the whole folder and the history comes along.
 
 **It isn't OneDrive.** OneDrive and Dropbox keep old versions of each file, saved
 automatically. Git saves the whole folder at once, when you say so, with a note
-saying why. OneDrive is a backup; git is a lab notebook. Keep both, but keep git
+saying why. OneDrive is a backup. Git is a lab notebook. Keep both, but keep git
 projects outside folders that OneDrive syncs.
 
 ## Your first save point
@@ -851,8 +858,8 @@ The second line is gone. Then:
 Show me the history.
 ```
 
-One word to be careful with: *revert **to** the last commit* goes back to it;
-*revert the last commit* undoes that commit itself.
+One word to be careful with: *revert **to** the last commit* goes back to it.
+*Revert the last commit* undoes that commit itself.
 
 Done early?
 
@@ -933,11 +940,19 @@ Setting up GitHub, co-authors and pull requests: section 16.
 
 The agent only knows what's in its **context window**: your profile, the project
 file in this folder, this conversation, and the files it has opened. Nothing else.
-`/clear` empties the conversation and everything it read; a new session starts
+`/clear` empties the conversation and everything it read. A new session starts
 empty too. Your profile and the project file load again.
 
-**Try it.** Tell it one thing about yourself, for example what you teach. Type
-`/clear`. Then ask: *"What do you know about me?"*
+**It can't tell you from a student** unless you say who you are. One line in your
+profile changes the answers you get (below).
+
+**Memory.** Besides your profile and the project file, Claude Code keeps short
+notes of its own for each project. *"Show me your memory for this project"* and
+*"Forget that"* both work. All of it is plain text. To see what carries over:
+
+```{.default .prompt}
+What do you know about me, and where did you get it?
+```
 
 ## Who is asking?
 
@@ -948,7 +963,7 @@ else.
 
 The demo from earlier courses: *"A: 48 purchases from 1,000 visitors. B: 62 from
 1,000. Is B better?"* With no profile, a cautious frequentist answer (p ≈ 0.17).
-With *"I'm a Bayesian statistician; I read Gelman, Jaynes and McElreath"*, a 91%
+With *"I'm a Bayesian statistician, I read Gelman, Jaynes and McElreath"*, a 91%
 chance B is better: ship it. With the single line *"My intellectual idol is Jim
 Berger"*, Claude reached for Sellke, Bayarri and Berger (2001) and said there's at
 least a 45% chance of no real difference. **One line changed the school.**
@@ -1010,7 +1025,7 @@ profiles that Claude picked up.
 
 **Homework.** Talk for 90 seconds with speech-to-text about how you work and who you
 are, then *"Add this to my profile."* Keep adding: corrected it twice about the same
-thing? It goes in. In the **chat apps**, the "who you are" half matters most; put it
+thing? It goes in. In the **chat apps**, the "who you are" half matters most. Put it
 in custom instructions.
 
 # References
@@ -1020,12 +1035,12 @@ Four jobs, one prompt each. Do them in any order, on your paper's reference list
 ::: {.card}
 **Why bother.** An audit of 2.5 million biomedical papers found fabricated
 references in **1 in 277** papers in early 2026, up from 1 in 2,828 in 2023
-(Topaz et al., *The Lancet*, 2026; a letter, and its method has been questioned).
+(Topaz et al., *The Lancet*, 2026. A letter, and its method has been questioned).
 Closer to home: a 2026 paper in *Structural Equation Modeling* cites Foldnes &
 Grønneberg (2024), and the DOI resolves to a 2022 "Editorial acknowledgement". The
 paper reports simulation results for methods from a source that doesn't exist.
 
-The models got better; the practice didn't. A current model **with search**
+The models got better. The practice didn't. A current model **with search**
 doesn't invent DOIs. Its failures now are the wrong paper, or a paper it couldn't
 fetch, and both take seconds to catch.
 :::
@@ -1148,7 +1163,7 @@ Your email, calendar and Drive, if you switch them on: section 17.
 ## Subagents
 
 The agent hands parts of a job to helpers that work in parallel, each with a fresh
-context; only their summaries come back. Faster, and it uses your limit faster.
+context. Only their summaries come back. Faster, and it uses your limit faster.
 
 ```{.default .prompt}
 Use subagents: one checks every number in the tables against the code, one checks the references, one compares the paper with the preregistration. Then give me one summary.
@@ -1168,7 +1183,7 @@ the prompt box. Codex has one too: ask it how to switch.
 ## Context and /compact
 
 Everything the agent knows in a session sits in one window (section 9). A long
-session fills it; `/compact` replaces the conversation with a summary, and
+session fills it. `/compact` replaces the conversation with a summary, and
 `/clear` empties it. It compacts by itself when full, and details can go: for a
 long job, keep notes in a file. Or start a new session: they're cheap.
 
@@ -1190,7 +1205,7 @@ section 16.
 ## Agents in the cloud
 
 Choose **Cloud** instead of *Local* under the prompt box (or go to
-`claude.ai/code`; for Codex, `chatgpt.com/codex`), and the agent runs on a copy of
+`claude.ai/code`, or `chatgpt.com/codex` for Codex), and the agent runs on a copy of
 your GitHub repository, on their computers. You can close the laptop and get a pull
 request back. The folder has to be on GitHub first, and the rules from section 7
 apply: it runs on their machines.
@@ -1247,7 +1262,7 @@ Organise this folder so a co-author could rerun everything. Show me the plan fir
 ```
 
 Argue with the plan: folder names, where the raw data goes, what happens to old
-versions. Nothing should be deleted; old versions can get a folder of their own.
+versions. Nothing should be deleted. Old versions can get a folder of their own.
 Then *"Go ahead."*
 
 ```{.default .prompt}
@@ -1289,9 +1304,9 @@ of README.md."*
 You may remember Reinhart and Rogoff's "Growth in a Time of Debt" (2010): above
 90% debt to GDP, average growth of −0.1%. In 2013 a graduate student, Thomas
 Herndon, couldn't reproduce it, asked for the spreadsheet, and got +2.2%. Part of
-the gap was an `AVERAGE` over the wrong rows, which left out five countries; the
+the gap was an `AVERAGE` over the wrong rows, which left out five countries. The
 rest was years left out and the weighting. Your own rerun finds that kind of thing
-first. **A wrong script you can read beats a right click you can't remember.**
+first.
 
 # Notes and structure
 
@@ -1375,7 +1390,7 @@ Read the project file and the log, then tell me where we left off.
 ## The project file
 
 A plain-text file in the folder that the agent reads at every start: what the
-project is, where things go, and your rules. Your profile is about *you*; the
+project is, where things go, and your rules. Your profile is about *you*. The
 project file is about *this folder*.
 
 **One file: `AGENTS.md`.** Codex and Claude both read it. One catch: if the folder
@@ -1383,7 +1398,7 @@ also has a `CLAUDE.md`, Claude reads that instead, so keep just the one file. Bo
 tools also read project files in the folders above the one you open, so open the
 project folder itself.
 
-**Getting one, and changing it.** You don't write it yourself; you ask:
+**Getting one, and changing it.** You don't write it yourself. You ask:
 
 ```{.default .prompt}
 Write an AGENTS.md for this folder: what the project is, where things go, and the rules you should follow. Show me first.
@@ -1395,11 +1410,11 @@ the rules.
 
 **What goes in:**
 
-- what this is, in one paragraph: the paper, the question, the data;
+- what this is, in one paragraph: the paper, the question, the data.
 - where things go: *raw data in data/raw, papers in literature/, scripts in code/,
-  the paper is in paper/*;
-- the rules: *never edit anything in data/raw; download papers into literature/,
-  and give me the DOI when you can't; only cite references with a verified DOI*;
+  the paper is in paper/*.
+- the rules: *never edit anything in data/raw, download papers into literature/
+  and give me the DOI when you can't, and only cite references with a verified DOI*.
 - how to rerun everything, in one command.
 
 **Keep out** what it can see for itself (the file list), long essays, passwords,
@@ -1421,7 +1436,7 @@ whenever it's wrong.
 
 A **skill** is a saved workflow with a name and a note on when to use it. It's worth
 making one for a routine you **repeat**, want done **the same way every time**, or
-want to **hand to a colleague**. You never touch the file format; you ask:
+want to **hand to a colleague**. You never touch the file format. You ask:
 
 ```{.default .prompt}
 Turn what we just did into a skill called tidy-paper.
@@ -1492,7 +1507,7 @@ In a session in your `practice` folder:
 Download https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-marketing/props/pivot-interviews.zip into this folder and unzip it. Then go into pivot-interviews, set up git, and commit everything.
 ```
 
-(Or copy `practice/pivot-interviews` from the course files.)
+It's already in `practice\pivot-interviews` if you fetched the course files.
 
 ## Is it really anonymous?
 
@@ -1554,12 +1569,12 @@ the themes, and own the interpretation and the ethics.
 **git** is the save points on your laptop (section 8). **GitHub** is a copy of
 that folder, with all its save points, in the cloud. It survives a dead laptop,
 lets a co-author work on the same folder, and records every change with a date and
-a name. OneDrive keeps files in sync; GitHub keeps every version.
+a name. OneDrive keeps files in sync. GitHub keeps every version.
 
-**Why a researcher might want it:** backup with history; co-authors on one folder
-instead of emailed attachments; replication packages (journals increasingly ask
+**Why a researcher might want it:** backup with history, co-authors on one folder
+instead of emailed attachments, replication packages (journals increasingly ask
 for code and data, and a GitHub repository archived on [Zenodo](https://zenodo.org)
-gets a DOI); course pages built from plain text.
+gets a DOI), and course pages built from plain text.
 
 ## Set up, once
 
@@ -1648,7 +1663,7 @@ calendar or files, the same way it uses your folder. Each plug is called a
 **Switch one on (Claude).** Go to `claude.ai/customize/connectors`, pick **Gmail**,
 **Google Calendar** or **Google Drive**, click **Connect**, and approve with your
 Google account. Start a new session and type `/mcp`: it's in the list. Codex
-supports MCP too; ask it how to connect yours.
+supports MCP too. Ask it how to connect yours.
 
 **Email:**
 

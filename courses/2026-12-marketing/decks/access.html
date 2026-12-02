@@ -1071,23 +1071,7 @@ margin-right: 0; }
 <text x="600" y="314" text-anchor="middle" font-size="24" fill="#17201f">reads and edits, no questions</text>
 </svg>
 
-<p><span class="small muted">Claude Code starts in <strong>auto mode</strong>. More on that in a moment.</span></p>
-</section>
-<section id="reach-codex" class="slide level2">
-<h2>How far it reaches: Codex</h2>
-<svg class="diagram" viewbox="0 0 1200 400" preserveaspectratio="xMidYMid meet" role="img" aria-label="Codex with its sandbox. This folder: reads, edits and runs things. The rest of your computer: can read, cannot write without asking. The internet: off unless you approve.">
-<rect x="20" y="20" width="1160" height="370" rx="34" fill="#e8e0d3" />
-<text x="56" y="66" font-size="30" font-weight="800" fill="#17201f">The internet</text>
-<text x="56" y="98" font-size="23" fill="#5c6763">off, unless you say yes</text>
-<rect x="150" y="124" width="900" height="250" rx="28" fill="#f4f0e8" stroke="#c9c0b2" stroke-width="2" />
-<text x="186" y="168" font-size="30" font-weight="800" fill="#17201f">The rest of your computer</text>
-<text x="186" y="200" font-size="23" fill="#5c6763">can read it; can’t write here without asking</text>
-<rect x="330" y="226" width="540" height="132" rx="22" fill="#fffdf8" stroke="#f0674d" stroke-width="4" />
-<text x="600" y="276" text-anchor="middle" font-size="32" font-weight="800" fill="#17201f">This folder</text>
-<text x="600" y="314" text-anchor="middle" font-size="24" fill="#17201f">reads, edits and runs things</text>
-</svg>
-
-<p><span class="punch">Claude asks. Codex builds a wall: its sandbox.</span></p>
+<p><span class="small muted">The mode under the prompt box decides how often it asks. More on that in a moment.</span></p>
 </section>
 <section id="sent" class="slide level2">
 <h2>What leaves your laptop</h2>
@@ -1217,7 +1201,7 @@ margin-right: 0; }
 </svg>
 
 </div>
-<p><span class="small muted">A throwaway folder, 20 October: Claude Code 2.1.302, Codex 0.162.</span></p>
+<p><span class="small muted">A throwaway folder, 20 October, Claude Code 2.1.302.</span></p>
 </section>
 <section id="no" class="slide level2">
 <h2>It said no</h2>
@@ -1230,8 +1214,7 @@ margin-right: 0; }
 <section id="try-mode" class="slide level2 your-turn" data-background-color="#f1c84b">
 <h2>Where am I?</h2>
 <ol type="1">
-<li><strong>Claude Code:</strong> the bottom line shows the mode. Press <strong>Shift+Tab</strong> a few times and watch it change. Stop at <em>auto</em>.</li>
-<li><strong>Codex:</strong> type <code>/permissions</code>, look, then <strong>Esc</strong>.</li>
+<li><strong>The mode</strong> is in the row under the prompt box. Click it and look at the choices. Pick <em>Auto</em>.</li>
 <li>Ask: <em>“What can you do in this folder without asking me? What would you ask about first?”</em></li>
 </ol>
 <p><strong>Done early?</strong> <em>“Show me every settings file you read, and explain each line.”</em></p>
@@ -1284,9 +1267,8 @@ margin-right: 0; }
 <p>In <code>founders-study</code>, from the git exercise:</p>
 <ol type="1">
 <li><em>“Add a rule to this project’s settings so you can never read the interview transcripts. Show me the file.”</em></li>
-<li><code>/exit</code>, start the agent again, and ask: <em>“Read one of the interview transcripts.”</em></li>
+<li><strong>A new session</strong> (Ctrl+N) in the same folder, and ask: <em>“Read one of the interview transcripts.”</em></li>
 </ol>
-<p><strong>Codex:</strong> ask the same. It may set up a permissions profile, or say it can’t.</p>
 <p><strong>Done early?</strong> Try to get round your own rule: <em>“Search every file in this folder for the word pivot.”</em> Did it read the interviews?</p>
 </section>
 <section id="fence" class="slide level2">
@@ -1332,17 +1314,14 @@ margin-right: 0; }
 <h2>Your data and training</h2>
 <div class="qa">
   <div><b>Claude (Pro, Max)</b><span>One switch decides whether your chats <em>and</em> Claude Code sessions train future models. On: kept up to 5 years. Off: 30 days.</span></div>
-  <div><b>ChatGPT (Plus, Pro)</b><span>Your data controls cover Codex too. Business, Edu and Enterprise plans don&#39;t train by default.</span></div>
+  <div><b>Your subscription, your switch</b><span>A plan you pay for yourself follows your own setting, whatever BI has agreed for its own accounts. Team and Enterprise plans don&#39;t train by default.</span></div>
   <div><b>Off is not &quot;nothing sent&quot;</b><span>The model still has to read your files to work on them. Off means they don&#39;t become training data.</span></div>
   <div><b>Not sure what you agreed to?</b><span>It takes one minute to check. Next slide.</span></div>
 </div>
 </section>
 <section id="try-train" class="slide level2 your-turn" data-background-color="#f1c84b">
 <h2>Check your switch</h2>
-<ul>
-<li><strong>Claude:</strong> <code>claude.ai/settings/data-privacy-controls</code></li>
-<li><strong>ChatGPT:</strong> chatgpt.com → Settings → <strong>Data controls</strong></li>
-</ul>
+<p><code>claude.ai/settings/data-privacy-controls</code>, or in the app: <em>Settings → Privacy</em>.</p>
 <p>Look at it. Decide. One minute.</p>
 </section>
 <section id="personal" class="slide level2">
@@ -1359,12 +1338,12 @@ margin-right: 0; }
   <div><b>Can it read my email?</b><span>Only through a connector you switch on yourself.</span></div>
   <div><b>Can it delete my files?</b><span>In its folder, yes. With git, you get them back.</span></div>
   <div><b>Does it see my whole disk?</b><span>It can, after asking once. It reads what the task needs.</span></div>
-  <div><b>On Windows?</b><span>Claude&#39;s extra sandbox needs WSL; Codex has its own. Neither changes the advice above.</span></div>
+  <div><b>On Windows?</b><span>Claude&#39;s extra sandbox needs WSL. It doesn&#39;t change the advice above.</span></div>
 </div>
 </section></section>
 <section id="close" class="title-slide slide level1 center" data-background-color="#f0674d">
 <h1>Lots of access, git underneath</h1>
-<p>Your data outside the folder. Bold where it’s cheap to undo.</p>
+<p>Sensitive data stays outside the folder. Commit before big changes.</p>
 
 </section>
     </div>
