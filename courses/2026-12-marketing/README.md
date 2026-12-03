@@ -1,8 +1,7 @@
 # AI in the terminal — Department of Marketing
 
-**Status: in preparation.** Copied forward from Strategy on 24 October (Teaching
-dropped: this afternoon is research only). The course page is up as a work in
-progress.
+**Status: ready, 3 December.** Copied forward from Strategy on 24 October (Teaching
+dropped: this afternoon is research only). Final version pushed 3 December.
 
 **2 December, the day before:** Claude app only (Codex and the ChatGPT app
 dropped; the terminal is plan B at the end of `setup` and handout section 1).
@@ -21,15 +20,15 @@ decided yet; the open questions are under each item.
 - [x] **(b) One paper as the organising thread** (ours by default, since no reminder went out). Fallback for
   anyone without one: a fictional marketing paper in progress with planted
   problems. Open: co-authors, confidential data, and the training switch.
-- [ ] **The cleanup exercise stays** as the first hands-on task.
-- [ ] **(d) Sycophancy, with evidence, and a blind referee panel.** Referees get a
+- [x] **The cleanup exercise stays** as the first hands-on task.
+- [x] **(d) Sycophancy, with evidence, and a blind referee panel.** Referees get a
   submission-ready package (anonymised PDF), not the source files, in sessions
   that can't tell it's your paper. Open: what a fresh session in the app knows
   about you (profile, memory, folder path).
-- [ ] **Take a paper apart runs in the background:** start it, do something else,
+- [x] **Take a paper apart runs in the background:** start it, do something else,
   come back.
-- [ ] **Literature and DOI checks** move out of the main line.
-- [ ] **No parking lot.**
+- [x] **Literature and DOI checks** move out of the main line.
+- [x] **No parking lot.**
 
 Build list, from the plan:
 
@@ -41,8 +40,8 @@ Build list, from the plan:
   preregistration (with only the preregistered ones, p goes from .030 to .166),
   numbers from an older export, an unreversed item, anonymisation slips, a
   reference that doesn't exist.
-- [ ] **Leak test:** what a fresh session in a neutral folder knows about you.
-  Terminal version here; the app's claude.ai preferences on a Windows laptop.
+- [x] **Leak test:** the app has memory (Jonas, 3 December). The referees' check
+  line (*"What do you know about who wrote or sent this?"*) catches it.
 - [x] **Sycophancy, measured** (24 October; Claude Haiku and GPT-6-Luna, fresh
   sessions, no profile; scripts and aggregates in
   `scratch/examples/ai-label-paper/sycophancy/`, raw reports in
@@ -74,8 +73,7 @@ Build list, from the plan:
   terminal install kept as a fallback. The teacher notes: the shape, before the
   day, the run sheet, a card per module, and the questions you'll get. Untested
   prompts are marked as such in the cards.
-- [ ] **Still Strategy's inside:** the `knows` deck opens with strategy's field
-  cards; `more`, `own` and `power` have strategy examples here and there.
+- [x] **Strategy leftovers** (3 December): `knows` rewritten, `power` re-cut, `more` now says marketing.
 - [x] ~~**Reminder email** a week before~~ (didn't happen): bring a paper in progress, as a PDF plus
   its source files.
 

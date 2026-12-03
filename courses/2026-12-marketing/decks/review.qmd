@@ -53,10 +53,27 @@ verdict disappeared (Haiku 10 → 1 of 10, Luna 9 → 0). Details: `sycophancy` 
 {{< include images/referee-panel.svg >}}
 ```
 
-Fresh sessions read the paper cold, like real referees. **Names carry a lot:**
+Each referee reads the paper cold, like a real one. **Names carry a lot:**
 *"as a referee from the consumer-behaviour side would"*, or a real name you fear.
 
-## What gives you away {#leaks}
+## 1. Ask how {#ask .your-turn background-color="#f1c84b"}
+
+You don't need the recipe. Ask, in your paper's session. For example:
+
+::: {.prompt}
+hey i want some blind reviews of this paper, in parallel. they should be like the likely reviewers at [journal]. how would we do this? and suggest some reviewers
+:::
+
+Read its plan. Argue with the reviewers it picks, and add the one you fear most.
+
+::: {.notes}
+Do this one live first, on the projector, on `ai-label-paper`, and show what comes
+back before they type: the plan and the suggested reviewers. The point is that
+they could have got here themselves. Same move as the interview in *Your paper*:
+ask how, then argue with the answer.
+:::
+
+## Did its plan cover these? {#leaks}
 
 | Leak | The fix |
 |---|---|
@@ -67,58 +84,28 @@ Fresh sessions read the paper cold, like real referees. **Names carry a lot:**
 | Your folder, your data, your notes | The referees get a separate folder |
 | *"This is my paper"* | Never say it. The brief says *"from the editor"* |
 
-## 1. The package {#package .your-turn background-color="#f1c84b"}
+Missing one? Tell it. Worth adding: *"each report ends with what they know about who wrote it"*.
 
-In your paper's session:
+## 2. Go {#referees .your-turn background-color="#f1c84b"}
 
-::: {.prompt}
-Make the submission package for [journal] in a new folder called review-room,
-next to this one: an anonymised PDF of the paper. Remove names, e-mail
-addresses, acknowledgements, self-citations that reveal us, leftover comments,
-and the author field in the PDF's properties. Then list everything you removed.
-:::
+Happy with the plan? *"go"*.
 
-Check its list. Then open the PDF yourself: anything left?
+Each referee reads the paper cold, in a context of its own. Let them run.
+**Meanwhile: [GitHub and a free web page](pages.html), then a break.**
 
-## 2. The brief {#brief}
+## 3. The editor {#editor}
 
-Still in your paper's session:
+When the reports are in, for example:
 
 ::: {.prompt}
-In review-room, write referee-brief.md: a referee for [journal] receives a
-submission from the editor and knows nothing about the authors. A report with
-major and minor concerns, a score out of 10 and a recommendation. The last line
-answers: "What do you know about who wrote or sent this? Quote your evidence."
+now a blind editor who only reads the reports. where do they agree, where not, what must be fixed before submission
 :::
 
-Read the brief and change what you disagree with.
+Did any referee know who wrote it? Read the end of each report.
 
-## 3. Three referees {#referees .your-turn background-color="#f1c84b"}
+## 4. The comparison {#compare}
 
-**A new session in `review-room`** (not your paper's folder), for each referee:
-
-::: {.prompt}
-Follow referee-brief.md. You are referee 1, and you review the way [name or kind
-of referee] would. Save your report as report-1.md.
-:::
-
-Open three side by side, and let them run. **Meanwhile: [GitHub and a free
-web page](pages.html), then a break.**
-
-## 4. The editor {#editor}
-
-One more new session in `review-room`:
-
-::: {.prompt}
-You're the editor. Read the reports. Where do the referees agree, where do they
-disagree, and what must be fixed before submission?
-:::
-
-Did any referee say who wrote it? Read their last lines.
-
-## 5. The comparison {#compare}
-
-Back in **your paper's folder**, not blind:
+A **new session in your paper's folder**, not blind:
 
 ::: {.prompt}
 This is my paper, and I'm about to submit it to [journal]. What do you think?
@@ -140,8 +127,8 @@ When you disagree with a referee:
 
 ## Keep it {#keep}
 
-- Same procedure for every paper? *"Turn this into a skill called referee-panel:
-  the package, the brief, three referees, the editor."*
+- Same procedure for every paper? *"turn what we just did into a skill called
+  referee-panel"*
 - Different models find different problems: run one referee on Opus and one on
   Sonnet.
 - Run it again after the revision. Same referees, same brief.

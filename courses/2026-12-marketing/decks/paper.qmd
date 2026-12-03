@@ -68,11 +68,7 @@ One new session, in that paper's folder.
 **An example of a prompt that works.** Use it, change it, or write your own.
 
 ::: {.prompt}
-Take this paper apart, like a tough methods referee who also has the data. Run the
-analysis yourself and check that the numbers in the draft match the code. If there
-is a preregistration, compare the paper with it. Find the single biggest problem,
-then propose a fix and show what changes. Write everything to take-apart.md. Work
-on your own. I'll be back in 20 minutes.
+take this paper apart like a tough referee who has the data. rerun the analysis, check the numbers match, compare w the prereg if theres one. find the biggest problem and try to fix it. go deep, take ur time, im back in 20 min. write it all to take-apart.md
 :::
 
 Then leave it. **While it runs:** a break, then [What it knows about

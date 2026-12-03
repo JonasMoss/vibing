@@ -288,7 +288,7 @@ unformalized results could have issues." Three papers were withdrawn within two
 days, all from one sign error, all in the unchecked part (722 at release, 719 now).
 
 GPT-6.2 Astra is the released equivalent of the internal model behind
-Navier–Stokes and this dump (Jonas, 2 December; add a source). Claude users: Claude
+Navier–Stokes and this dump. Claude users: Claude
 Fable 5.1 was within two points of GPT-6 Astra on Epoch's capability index in
 September (164.5 against 166.3).
 

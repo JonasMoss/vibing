@@ -51,7 +51,7 @@ thought, and believing they can do it themselves on Monday.
 | `paper` | Take it apart: the drill and the hole, which paper, a save point, an example prompt; later, push back | 10 + 20 |
 | `knows` | What it knows about you: who's asking, one line, memory | ~4 |
 | `yourpaper` | Your paper, in a second session: training off, open it, a save point, interview me | 20 |
-| `review` | Sycophancy (2 slides), the package, the brief, three referees, the editor, the comparison | 30 + 25 |
+| `review` | Sycophancy (2 slides), ask how, the plan, go, the editor, the comparison | 30 + 25 |
 | `pages` | GitHub in two slides, then GitHub Pages live, while the referees run | 10 |
 | `access`, `sycophancy`, `own`, `refs`, `git`, `words`, `more`, … | Any time. The handout has them all | |
 
@@ -100,11 +100,11 @@ The rule: **the room's time is for the room.**
 | 13:16 | Break | 10 | It runs. |
 | 13:26 | **Your paper, in a second session** | 24 | `knows` (4), then `yourpaper` (20). Two agents at once. |
 | 13:50 | **Back to Take it apart** | 20 | Read `take-apart.md`, push back, round-up. |
-| 14:10 | **Blind panel: why, package, brief** | 25 | `review`: sycophancy (2 slides), steps 1–2. |
-| 14:35 | **Start three referees** | 5 | `review` step 3. |
+| 14:10 | **Blind panel: why, then ask how** | 25 | `review`: sycophancy (2 slides), ask live on `ai-label-paper`, show the plan, they ask theirs. |
+| 14:35 | **Go** | 5 | `review` step 2: the referees start. |
 | 14:40 | GitHub and a free web page, live | 10 | `pages`, while the referees run. |
 | 14:50 | Break | 10 | |
-| 15:00 | **The editor, the comparison** | 25 | `review` 4–5. "Did any referee know who wrote it?" |
+| 15:00 | **The editor, the comparison** | 25 | `review` 3–4. "Did any referee know who wrote it?" |
 | 15:25 | **Keep it** | 15 | The skill; own work; the handout for the rest. |
 | 15:40 | Before you go | 15 | "What will you try on Monday?" Three answers aloud. |
 | 15:55 | Buffer | 5 | |
@@ -220,6 +220,10 @@ paper.
   the agent can fetch them. `ai-label-paper` is the fallback. **Not their own
   published papers:** it can find something real, and a room of colleagues is the
   wrong place to discover that. Say it once, lightly.
+- **The theme of the afternoon: short, lazy prompts.** Lowercase, typos, no
+  polishing; say the goal and how much effort you expect (*"go deep, take ur
+  time, im back in 20 min"*), then fix what comes back. Same in the cleanup, the
+  interview and the web page.
 - **The prompt is an example, not an instruction.** "Use it, change it, or write
   your own." Academics prefer their own; the drill-and-hole slide at the start of
   the deck gives them the shape (a goal, not a checklist). Tell the student story
@@ -293,36 +297,44 @@ is under "Any time", for anyone who wants the evidence.
 
 ## Blind referee panel
 
-20 minutes (package and brief) before the break, 25 (editor and comparison) after.
+20 minutes (why, ask how, the plan) before the break, 25 (editor and comparison) after.
 The centrepiece: at Strategy, the referee panel was the most engaged block of the
 two days.
 
-- **Aim:** three reports from fresh sessions in `review-room`, an editor's letter,
-  and the comparison with "my paper".
+- **Ask, don't instruct.** No recipe on the slides: one question (*"hey i want
+  some blind reviews of this paper, in parallel… how would we do this? and suggest
+  some reviewers"*). Do it live on `ai-label-paper` first and show the plan before
+  they type. The point: they could have worked this out themselves. Same move as
+  the interview in `yourpaper`.
+- **What a good plan has:** an anonymised PDF in a separate folder, a brief that
+  says the paper comes from the editor, one fresh context per referee (it will
+  reach for subagents by itself), reports saved to files. If it misses one, the
+  leaks slide is the checklist. Add the check line if it's not there.
+- **Aim:** three reports, an editor's summary, and the comparison with "my paper".
 - **Floor:** two reports, and one concern they hadn't thought of.
 - **Why a separate folder:** a session reads the project files in its folder and
-  the folders above it. `review-room` sits *next to* the paper folder, so the
-  referees never see the paper's folder, data or `AGENTS.md`.
+  the folders above it. A folder *next to* the paper folder keeps the paper's data,
+  notes and `AGENTS.md` away from the referees.
 - **What else can leak** (tested 24 October, in the terminal, with Haiku in a
   neutral folder): a fresh session sees the user's **profile** in full, the
   **home-folder path** (with the user name), the **account e-mail**, and the list
   of the user's skills. With the profile switched off, the e-mail and the path
-  remain. So the paper itself must carry no names (the package step), the brief
+  remain. So the paper itself must carry no names (the anonymised PDF), the brief
   says the paper comes from the editor, and a profile that mentions the paper is a
-  leak. The app reads the same settings files; whether it adds more (claude.ai
-  preferences, memory) is untested.
-- **The check is built in:** the last line of every report answers *"What do you
-  know about who wrote or sent this?"* Read a few out in the round-up.
-- **Separate sessions, not subagents:** the room can see them, and a main session
-  briefing subagents would write their prompts itself ("the user's paper"). What a
-  subagent sees wasn't tested.
-- **On `ai-label-paper`:** the package step should catch every anonymisation slip
+  leak. The app reads the same settings files, and it has memory: what it remembers
+  about you and your paper can reach the referees too.
+- **The check line:** each report ends with what the referee knows about who wrote
+  it. Read a few out in the round-up.
+- **Subagents:** each starts with an empty context and doesn't see the session that
+  started it. The risk is the main session's own wording ("the user's paper"). The
+  check line catches it.
+- **On `ai-label-paper`:** the anonymised PDF should catch every anonymisation slip
   (KEY item 9), including the PDF's author field and the self-citation. Good
   referees find the missing interaction test, the manipulation check before the
   outcome, and the mediator measured after it.
 - **The comparison step** is the sycophancy talk made personal: expect praise first
   and no verdict (our measurement).
-- **Skill hook:** "Turn what we just did into a skill called referee-panel". The
+- **Skill hook:** *"turn what we just did into a skill called referee-panel"*. The
   one skill worth making today.
 
 ## What it can touch
@@ -392,8 +404,8 @@ the deck is for anyone who asks *"how is this different from OneDrive?"*
   A/B example (the Berger demo, tested on Claude), then what it remembers:
   profile, project file, memory.
 - **Mostly for questions.** Let them run *"What do you know about me, and where
-  did you get it?"* in their own session. Whether the Code tab sees the chat
-  app's memory and custom instructions is untested: their answer is the test.
+  did you get it?"* in their own session. The app has memory, so the
+  answer can include things from earlier sessions.
 - **The profile matters today in one way:** it's read in every session, the
   referees' too. If someone's profile names their current paper, they switch it
   off for the panel.

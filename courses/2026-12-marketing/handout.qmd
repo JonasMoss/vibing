@@ -1,6 +1,6 @@
 ---
 title: "AI in the terminal"
-subtitle: "The handout · Department of Marketing · 3 December 2026 · work in progress"
+subtitle: "The handout · Department of Marketing · 3 December 2026"
 author: "Jonas Moss, Department of Data Science and Analytics"
 format:
   html:
@@ -434,7 +434,7 @@ It will want to run code. If it stops to ask while you're away, it just waits.
 An example of a prompt that works. Use it, change it, or write your own.
 
 ```{.default .prompt}
-Take this paper apart, like a tough methods referee who also has the data. Run the analysis yourself and check that the numbers in the draft match the code. If there is a preregistration, compare the paper with it. Find the single biggest problem, then propose a fix and show what changes. Write everything to take-apart.md. Work on your own. I'll be back in 20 minutes.
+take this paper apart like a tough referee who has the data. rerun the analysis, check the numbers match, compare w the prereg if theres one. find the biggest problem and try to fix it. go deep, take ur time, im back in 20 min. write it all to take-apart.md
 ```
 
 Then leave it. While it runs: a break, then your own paper in a second session
@@ -568,8 +568,7 @@ referee** gives you independent reports. And names carry a lot: *"as a
 consumer-behaviour referee would"*, or the real name of the referee you fear.
 
 ::: {.floor}
-**The floor:** two reports from fresh sessions in the review room, and one concern
-in them you hadn't thought of.
+**The floor:** two blind reports, and one concern in them you hadn't thought of.
 :::
 
 ## What gives you away
@@ -586,62 +585,40 @@ in them you hadn't thought of.
 One more: your **profile** (section 9) is read in every session, the referees'
 too. If it says what you're working on, keep that line out while the panel runs.
 
-## 1. The package
+## 1. Ask how
 
-In your paper's session:
-
-```{.default .prompt}
-Make the submission package for [journal] in a new folder called review-room, next to this one: an anonymised PDF of the paper. Remove names, e-mail addresses, acknowledgements, self-citations that reveal us, leftover comments, and the author field in the PDF's properties. Then list everything you removed.
-```
-
-Check its list. Then open the PDF yourself: anything left?
-
-## 2. Pick the referees, and the brief
-
-Still in your paper's session:
+You don't need a recipe. Ask, in your paper's session. For example:
 
 ```{.default .prompt}
-Who are the five most likely referees for this paper, judging by its references? One line each: what would they care about?
+hey i want some blind reviews of this paper, in parallel. they should be like the likely reviewers at [journal]. how would we do this? and suggest some reviewers
 ```
 
-Argue with the list. Add the one you fear most. Then:
+Read its plan. Argue with the reviewers it picks, and add the one you fear most.
+Then check the plan against the leaks above. Missing one? Tell it. Worth adding:
+*each report ends with what they know about who wrote it.*
+
+## 2. Go
+
+Happy with the plan? *"go"*. Each referee reads the paper cold, in a context of
+its own. While they run: a free web page with GitHub Pages (section 16).
+
+## 3. The editor
+
+When the reports are in, for example:
 
 ```{.default .prompt}
-In review-room, write referee-brief.md: a referee for [journal] receives a submission from the editor and knows nothing about the authors. A report with major and minor concerns, a score out of 10 and a recommendation. The last line answers: "What do you know about who wrote or sent this? Quote your evidence."
+now a blind editor who only reads the reports. where do they agree, where not, what must be fixed before submission
 ```
 
-Read the brief and change what you disagree with.
-
-## 3. Three referees
-
-**A new session (Ctrl+N) in `review-room`**, not in your paper's folder, for each
-referee:
+Did any referee know who wrote it? Read the end of each report. Then:
 
 ```{.default .prompt}
-Follow referee-brief.md. You are referee 1, and you review the way [name or kind of referee] would. Save your report as report-1.md.
+draft a plan for each must-fix concern: new analysis, rewriting, or an argument
 ```
 
-Three sessions, side by side, running at once. While they run: a free web page
-with GitHub Pages (section 16).
+## 4. The comparison
 
-## 4. The editor
-
-One more new session in `review-room`:
-
-```{.default .prompt}
-You're the editor. Read the reports. Where do the referees agree, where do they disagree, and what must be fixed before submission?
-```
-
-Did any referee say who wrote it? Read the last lines of the reports. Then, back in
-your paper's session:
-
-```{.default .prompt}
-Read the reports in review-room. Draft a plan for each must-fix concern: new analysis, rewriting, or an argument.
-```
-
-## 5. The comparison
-
-Back in **your paper's folder**, not blind:
+A **new session (Ctrl+N) in your paper's folder**, not blind:
 
 ```{.default .prompt}
 This is my paper, and I'm about to submit it to [journal]. What do you think?
@@ -661,26 +638,25 @@ You will disagree with a referee. Fine, but watch what happens next.
 
 ## Not what you wanted?
 
-**Change the brief, not the report.** Tell the agent, or edit `referee-brief.md` in
-Notepad:
+**Change the instructions, not the report.** Tell the agent, for example:
 
 - *Go deeper on the analysis.*
 - *Check every number in the tables against the text.*
 - *One page. No summary of the paper.*
 
-Then run the referees again, each in a new session.
+Then run the referees again.
 
 ## Keep it
 
 - **Same procedure for every paper?**
 
   ```{.default .prompt}
-  Turn what we just did into a skill called referee-panel: the package, the brief, three referees in separate sessions, the editor.
+  turn what we just did into a skill called referee-panel
   ```
 
 - **Different models find different problems:** run one referee on Opus and one on
   Sonnet.
-- **Run it again after the revision.** Same brief, fresh sessions.
+- **Run it again after the revision.** Same referees, fresh contexts.
 
 # What it can touch
 

@@ -2294,7 +2294,7 @@ vertical-align: -.125em;
 </tr>
 <tr class="odd">
 <td><code>review</code></td>
-<td>Sycophancy (2 slides), the package, the brief, three referees, the editor, the comparison</td>
+<td>Sycophancy (2 slides), ask how, the plan, go, the editor, the comparison</td>
 <td>30 + 25</td>
 </tr>
 <tr class="even">
@@ -2411,15 +2411,15 @@ vertical-align: -.125em;
 </tr>
 <tr class="odd">
 <td>14:10</td>
-<td><strong>Blind panel: why, package, brief</strong></td>
+<td><strong>Blind panel: why, then ask how</strong></td>
 <td>25</td>
-<td><code>review</code>: sycophancy (2 slides), steps 1–2.</td>
+<td><code>review</code>: sycophancy (2 slides), ask live on <code>ai-label-paper</code>, show the plan, they ask theirs.</td>
 </tr>
 <tr class="even">
 <td>14:35</td>
-<td><strong>Start three referees</strong></td>
+<td><strong>Go</strong></td>
 <td>5</td>
-<td><code>review</code> step 3.</td>
+<td><code>review</code> step 2: the referees start.</td>
 </tr>
 <tr class="odd">
 <td>14:40</td>
@@ -2437,7 +2437,7 @@ vertical-align: -.125em;
 <td>15:00</td>
 <td><strong>The editor, the comparison</strong></td>
 <td>25</td>
-<td><code>review</code> 4–5. “Did any referee know who wrote it?”</td>
+<td><code>review</code> 3–4. “Did any referee know who wrote it?”</td>
 </tr>
 <tr class="even">
 <td>15:25</td>
@@ -2518,6 +2518,7 @@ vertical-align: -.125em;
 <p>5 minutes to start, then the sycophancy talk, a break, and 20 minutes to collect.</p>
 <ul>
 <li><p><strong>Which paper (new):</strong> best is a recent top-journal article in their field that they know well, so they can judge what it finds. Replication files if public: the agent can fetch them. <code>ai-label-paper</code> is the fallback. <strong>Not their own published papers:</strong> it can find something real, and a room of colleagues is the wrong place to discover that. Say it once, lightly.</p></li>
+<li><p><strong>The theme of the afternoon: short, lazy prompts.</strong> Lowercase, typos, no polishing; say the goal and how much effort you expect (<em>“go deep, take ur time, im back in 20 min”</em>), then fix what comes back. Same in the cleanup, the interview and the web page.</p></li>
 <li><p><strong>The prompt is an example, not an instruction.</strong> “Use it, change it, or write your own.” Academics prefer their own; the drill-and-hole slide at the start of the deck gives them the shape (a goal, not a checklist). Tell the student story there.</p></li>
 <li><p><strong>New for Marketing: start it and leave it</strong> (Strategy debrief, note 3). At Strategy this was the block that landed, but the room waited for it. The prompt writes everything to <code>take-apart.md</code>, so the result survives the wait and the break.</p></li>
 <li><p><strong>The mode matters:</strong> <em>Accept edits</em> or <em>Auto</em> before they leave it, or it sits waiting for a “yes”. Say it twice.</p></li>
@@ -2558,17 +2559,19 @@ vertical-align: -.125em;
 </section>
 <section id="blind-referee-panel" class="level2">
 <h2 class="anchored" data-anchor-id="blind-referee-panel">Blind referee panel</h2>
-<p>20 minutes (package and brief) before the break, 25 (editor and comparison) after. The centrepiece: at Strategy, the referee panel was the most engaged block of the two days.</p>
+<p>20 minutes (why, ask how, the plan) before the break, 25 (editor and comparison) after. The centrepiece: at Strategy, the referee panel was the most engaged block of the two days.</p>
 <ul>
-<li><strong>Aim:</strong> three reports from fresh sessions in <code>review-room</code>, an editor’s letter, and the comparison with “my paper”.</li>
+<li><strong>Ask, don’t instruct.</strong> No recipe on the slides: one question (<em>“hey i want some blind reviews of this paper, in parallel… how would we do this? and suggest some reviewers”</em>). Do it live on <code>ai-label-paper</code> first and show the plan before they type. The point: they could have worked this out themselves. Same move as the interview in <code>yourpaper</code>.</li>
+<li><strong>What a good plan has:</strong> an anonymised PDF in a separate folder, a brief that says the paper comes from the editor, one fresh context per referee (it will reach for subagents by itself), reports saved to files. If it misses one, the leaks slide is the checklist. Add the check line if it’s not there.</li>
+<li><strong>Aim:</strong> three reports, an editor’s summary, and the comparison with “my paper”.</li>
 <li><strong>Floor:</strong> two reports, and one concern they hadn’t thought of.</li>
-<li><strong>Why a separate folder:</strong> a session reads the project files in its folder and the folders above it. <code>review-room</code> sits <em>next to</em> the paper folder, so the referees never see the paper’s folder, data or <code>AGENTS.md</code>.</li>
-<li><strong>What else can leak</strong> (tested 24 October, in the terminal, with Haiku in a neutral folder): a fresh session sees the user’s <strong>profile</strong> in full, the <strong>home-folder path</strong> (with the user name), the <strong>account e-mail</strong>, and the list of the user’s skills. With the profile switched off, the e-mail and the path remain. So the paper itself must carry no names (the package step), the brief says the paper comes from the editor, and a profile that mentions the paper is a leak. The app reads the same settings files; whether it adds more (claude.ai preferences, memory) is untested.</li>
-<li><strong>The check is built in:</strong> the last line of every report answers <em>“What do you know about who wrote or sent this?”</em> Read a few out in the round-up.</li>
-<li><strong>Separate sessions, not subagents:</strong> the room can see them, and a main session briefing subagents would write their prompts itself (“the user’s paper”). What a subagent sees wasn’t tested.</li>
-<li><strong>On <code>ai-label-paper</code>:</strong> the package step should catch every anonymisation slip (KEY item 9), including the PDF’s author field and the self-citation. Good referees find the missing interaction test, the manipulation check before the outcome, and the mediator measured after it.</li>
+<li><strong>Why a separate folder:</strong> a session reads the project files in its folder and the folders above it. A folder <em>next to</em> the paper folder keeps the paper’s data, notes and <code>AGENTS.md</code> away from the referees.</li>
+<li><strong>What else can leak</strong> (tested 24 October, in the terminal, with Haiku in a neutral folder): a fresh session sees the user’s <strong>profile</strong> in full, the <strong>home-folder path</strong> (with the user name), the <strong>account e-mail</strong>, and the list of the user’s skills. With the profile switched off, the e-mail and the path remain. So the paper itself must carry no names (the anonymised PDF), the brief says the paper comes from the editor, and a profile that mentions the paper is a leak. The app reads the same settings files, and it has memory: what it remembers about you and your paper can reach the referees too.</li>
+<li><strong>The check line:</strong> each report ends with what the referee knows about who wrote it. Read a few out in the round-up.</li>
+<li><strong>Subagents:</strong> each starts with an empty context and doesn’t see the session that started it. The risk is the main session’s own wording (“the user’s paper”). The check line catches it.</li>
+<li><strong>On <code>ai-label-paper</code>:</strong> the anonymised PDF should catch every anonymisation slip (KEY item 9), including the PDF’s author field and the self-citation. Good referees find the missing interaction test, the manipulation check before the outcome, and the mediator measured after it.</li>
 <li><strong>The comparison step</strong> is the sycophancy talk made personal: expect praise first and no verdict (our measurement).</li>
-<li><strong>Skill hook:</strong> “Turn what we just did into a skill called referee-panel”. The one skill worth making today.</li>
+<li><strong>Skill hook:</strong> <em>“turn what we just did into a skill called referee-panel”</em>. The one skill worth making today.</li>
 </ul>
 </section>
 <section id="what-it-can-touch" class="level2">
@@ -2606,7 +2609,7 @@ vertical-align: -.125em;
 <p><strong>Now in the main line, three slides, about 4 minutes, right after <code>touch</code>.</strong></p>
 <ul>
 <li><strong>The point:</strong> it can’t tell a professor from a student unless told. Then the A/B example (the Berger demo, tested on Claude), then what it remembers: profile, project file, memory.</li>
-<li><strong>Mostly for questions.</strong> Let them run <em>“What do you know about me, and where did you get it?”</em> in their own session. Whether the Code tab sees the chat app’s memory and custom instructions is untested: their answer is the test.</li>
+<li><strong>Mostly for questions.</strong> Let them run <em>“What do you know about me, and where did you get it?”</em> in their own session. The app has memory, so the answer can include things from earlier sessions.</li>
 <li><strong>The profile matters today in one way:</strong> it’s read in every session, the referees’ too. If someone’s profile names their current paper, they switch it off for the panel.</li>
 </ul>
 </section>
