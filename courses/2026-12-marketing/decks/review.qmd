@@ -129,6 +129,8 @@ When you disagree with a referee:
 
 - Same procedure for every paper? *"turn what we just did into a skill called
   referee-panel"*
+- **A skill** is a file of instructions it reads when the job comes up. Next
+  paper: *"run the referee panel on this"*. Change the file, change the procedure.
 - Different models find different problems: run one referee on Opus and one on
   Sonnet.
 - Run it again after the revision. Same referees, same brief.
