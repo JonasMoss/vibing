@@ -1,0 +1,47 @@
+---
+pagetitle: "A free web page"
+---
+
+# A free web page {#pages background-color="#f0674d"}
+
+Everyone wants one. It's free, and it's one sentence away.
+
+## A folder becomes a web page {#web}
+
+:::: {.columns}
+::: {.column width="47%"}
+- **GitHub Pages:** free, no ads, no hosting bill.
+- **The address:** `yourname.github.io`, or
+  `yourname.github.io/econ101` for a course.
+- **This course's page is one.** Plain text in, a web page out.
+- **You need:** a free GitHub account. The agent does the rest.
+:::
+::: {.column width="53%" .shot}
+![](images/vibing-page.png)
+:::
+::::
+
+## How {#how}
+
+::: {.prompt}
+make me a simple academic web page. my name, photo, short bio, my papers with links (take them from my cv.pdf), teaching. clean, no frameworks. show me in the browser first
+:::
+
+Like it? *"publish it on github pages"*.
+
+**Updating it, forever after:**
+
+::: {.prompt}
+add my new working paper to the page and publish
+:::
+
+[That's it. No web editor, no IT ticket. Do it at home if your work laptop
+won't let it install git.]{.small .muted}
+
+::: {.notes}
+Two slides, no live demo (at Marketing the live demo took too long and some
+laptops hit admin-rights problems). The address is `<username>.github.io` for a
+personal page; a repository named `econ101` gives `<username>.github.io/econ101`.
+The first publish takes a minute or two. Custom domains (like vibing.jonasmoss.com)
+are possible for the price of the domain. More: the `github` deck.
+:::

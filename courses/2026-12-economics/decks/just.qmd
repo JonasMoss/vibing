@@ -1,0 +1,54 @@
+---
+pagetitle: "You can just do things"
+---
+
+# You can just do things {#just background-color="#f0674d"}
+
+The referee panel took one question and three minutes. Most things are like that.
+
+## How to ask {#ask}
+
+- **Sloppy is fine.** No grammar, typos, half sentences. Or just talk (Windows + H).
+- **Say the goal, not the steps.** *"I want this in the AER"*, not *"is my writing
+  clear?"*
+- **Short prompt, look, fix.** Faster than a perfect prompt.
+- **Don't save on it.** The best model, *"go deep, take ur time"*, three
+  attempts in parallel, throw two away. Your time is the expensive part.
+- **Don't know how?** Ask it how. That's what we did with the panel.
+
+## Reproducible, almost for free {#repro}
+
+What used to take a week before submission:
+
+::: {.prompt}
+make this project reproducible. one script that rebuilds every table and figure from the raw data, a readme like the AEA data editor wants, and check it runs from scratch in a clean folder
+:::
+
+- **Then test it:** *"delete all the outputs and rebuild. do the numbers match the paper?"*
+- Stata and no Stata licence for your co-author? *"translate it to R and show
+  the numbers are the same"*.
+
+## Things you can just do {#list}
+
+:::: {.columns style="font-size: 0.85em;"}
+::: {.column width="50%"}
+**Research**
+
+- Rerun a published paper from its replication package
+- Translate Stata to R or Python, and check every number
+- Check a derivation, then simulate it to see if it holds
+- Clean a messy Excel file from a statistics office
+- Check every reference and DOI in your bibliography
+:::
+::: {.column width="50%"}
+**Teaching and the rest**
+
+- A course web page, or your own (the slide before)
+- Ten versions of an exam problem, with solutions
+- Interactive figures for a lecture: a slider on a demand curve
+- Feedback drafts for a whole class, from your rubric
+- The tedious folder: renaming, sorting, merging spreadsheets
+:::
+::::
+
+[Pick one. Try it on Monday.]{.punch}

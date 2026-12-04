@@ -1,0 +1,79 @@
+---
+pagetitle: "Get it running"
+---
+
+# Get it running {#setup background-color="#f0674d"}
+
+An app, a sign-in, a folder. No terminal today.
+
+## Install the app {#install}
+
+You need a paid **Claude** plan (Pro or Max). Free accounts can't open the Code tab.
+
+1. Download the **Claude** app from [claude.com/download](https://claude.com/download),
+   run the installer, and open it from the Start menu.
+2. **Sign in** with the account you pay for, and click **Code** in the sidebar.
+3. Already have the app? **Update it** (Help → Check for updates).
+
+[No subscription today? Pair up with your neighbour, and sort one out tonight.
+Mac, and everything that can go wrong: **handout, section 1**.]{.small .muted}
+
+## Pick a folder {#folder}
+
+1. Make a folder called `practice` in **Documents** (not in OneDrive).
+2. In the app: under the prompt box, **Local**, then **Open folder…** → `practice`.
+3. Ask it to fetch the course files:
+
+::: {.prompt}
+Download vibing.jonasmoss.com/courses/2026-12-economics/course-files.zip into this folder.
+Unzip it here, delete the zip, and tell me what's in the folder.
+:::
+
+[Or right-click **Course files** on the course page → *Copy link*, and paste it in.]{.small .muted}
+
+Watch the folder in File Explorer. You get the handout and one folder per exercise.
+
+## The row under the prompt box {#row}
+
+| | |
+|---|---|
+| **Folder** | where it works. One folder per job |
+| **Mode** | how often it asks. *Manual* asks before everything, *Accept edits* only before commands, *Auto* only when something looks risky |
+| **Model** | *Opus*, the best one. Use it. Don't save on it |
+
+**A new session:** Ctrl+N (Mac: Cmd+N). **Stop it:** the stop button, or just type
+a correction and press Enter.
+
+## Stuck?
+
+- **The Code tab asks you to upgrade:** that account is on the free plan.
+- **The installer is blocked:** that's IT's security software. Hand up.
+- **Can't find the folder control:** the app is old. Update it.
+- **Anything else:** ask the agent. *"Why can't you see my files?"*
+
+## Talk instead of typing {#voice}
+
+**Windows key + H** (Mac: press **Fn** twice), then speak your prompt.
+
+Useful for long prompts: *"Here's what I want, here's why, here's what to watch
+out for…"*
+
+## Finished first?
+
+Help your neighbour get running.
+
+## Plan B: the terminal {#terminal}
+
+The app won't install? The same agent runs in the terminal, without admin rights.
+**Start** → type `powershell` → **Windows PowerShell**, and paste:
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+[Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path","User") + ";$env:USERPROFILE\.local\bin", "User")
+```
+
+Close PowerShell, open it again, `cd` to your folder, and type `claude`. Every
+prompt today works the same there.
+
+[Mac: `curl -fsSL https://claude.ai/install.sh | bash` in Terminal. Details:
+**handout, section 1**.]{.small .muted}

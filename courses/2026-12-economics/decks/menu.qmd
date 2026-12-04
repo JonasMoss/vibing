@@ -1,0 +1,53 @@
+---
+title: "AI in the terminal"
+subtitle: "Two hours for the Department of Economics"
+author: "Jonas Moss · Data Science and Analytics"
+date: 2026-12-04
+date-format: "[Friday 4 December 2026]"
+---
+
+## Two hours {#menu}
+
+```{=html}
+<div class="menu" style="grid-template-columns: 1fr 1fr;">
+  <div>
+    <p class="menu-head">Today</p>
+    <a class="card" href="setup.html"><b>Get it running</b><span>The app, sign in, a folder</span></a>
+    <a class="card" href="power.html"><b>What these things can do</b><span>The frontier, in five minutes</span></a>
+    <a class="card" href="touch.html"><b>What it can touch</b><span>Before it touches anything</span></a>
+    <a class="card" href="cleanup.html"><b>Do something tedious</b><span>Clean up a messy folder</span></a>
+  </div>
+  <div>
+    <p class="menu-head">&nbsp;</p>
+    <a class="card" href="paper.html"><b>Take it apart</b><span>Start it, and leave it running</span></a>
+    <a class="card" href="review.html"><b>Blind referee panel</b><span>Referees who don't know it's yours</span></a>
+    <a class="card" href="pages.html"><b>A free web page</b><span>While the referees work</span></a>
+    <a class="card" href="just.html"><b>You can just do things</b><span>How to ask, and what to try on Monday</span></a>
+  </div>
+  <div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 0.5em; align-items: flex-start; font-size: 0.78em;">
+    <p class="menu-head later" style="flex-basis: 100%;">In case</p>
+    <a class="card" href="knows.html"><b>What it knows about you</b></a>
+    <a class="card" href="yourpaper.html"><b>Your paper</b></a>
+    <a class="card" href="refs.html"><b>References</b></a>
+    <a class="card" href="github.html"><b>GitHub</b></a>
+    <a class="card" href="git.html"><b>Git: save points</b></a>
+    <a class="card" href="access.html"><b>Access, in depth</b></a>
+    <a class="card" href="sycophancy.html"><b>It wants to please you</b></a>
+    <a class="card" href="words.html"><b>Words you've heard</b></a>
+    <a class="card" href="own.html"><b>Your own work</b></a>
+    <a class="card" href="more.html"><b>More capability</b></a>
+  </div>
+</div>
+```
+
+## Get the course files {#files}
+
+[vibing.jonasmoss.com]{style="font-size: 1.4em; font-weight: 800; color: #f0674d;"}
+
+- Click **Economics**. The **handout** is there, and **Course files** is the
+  handout plus one folder per exercise, as one zip. Don't download it yet: the
+  agent fetches it for you in the next deck.
+- Every prompt from the afternoon is in the handout, with a copy button, including
+  what we don't get to. So are all the slides.
+- **No paper with you?** The course files have one: a fictional paper in progress,
+  with its data.

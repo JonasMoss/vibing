@@ -1,0 +1,96 @@
+---
+pagetitle: "Take it apart"
+---
+
+# Take it apart {#paper background-color="#f0674d"}
+
+A paper, with its data. The agent looks for the biggest problem and tries to fix
+it, while we do something else.
+
+## It worked for me
+
+- I did this with a recent paper in my own field.
+- It found a real problem, then a new estimator: valid under weaker assumptions,
+  and better than the one in the paper.
+- My only input was pushing.
+
+::: {.fragment style="text-align: center; font-size: 1.6em; font-weight: 800; color: #f0674d; margin-top: 1em;"}
+Let's do this!
+:::
+
+## Before you leave it alone {#mode}
+
+It will want to run code. If it stops to ask, it waits until you're back.
+
+- **Switch the mode** under the prompt box to *Accept edits* (it still asks before
+  other commands) or *Auto* (it asks only when something looks risky).
+- Asked to install Python or R? Say yes before you go.
+- **Stata files?** It reads and writes do-files, and runs them if Stata is on the
+  laptop. If not, it translates to R or Python and checks it gets the same numbers.
+
+## The drill and the hole {#drill}
+
+> People don't want a quarter-inch drill. They want a quarter-inch hole.
+
+[Theodore Levitt, Harvard Business School]{.small .muted}
+
+| The drill | The hole |
+|---|---|
+| *Is my writing clear?* | *I want this in the AER. What stands between this draft and acceptance? Start with what matters most.* |
+| *Is my code well formatted?* | *Does the analysis show what the paper claims?* |
+
+[Be precise about the goal. Be general about the question.]{.punch}
+
+::: {.notes}
+About 2 minutes. Tell the student story here, anonymously: an exam submission with
+a whole ChatGPT transcript attached. He asked whether his writing was clear and
+his code well formatted, and got good answers. He never asked whether his maths
+was right, or whether what he did made sense. It wasn't, and nobody told him.
+
+The customer asks for a faster horse; the researcher asks for clearer prose. A narrow question also steers the answer
+(the referee panel opens with it): you only hear about what you asked about.
+:::
+
+## What to take apart {#which}
+
+- **Best: a recent paper from a top journal in your field,** one you know well,
+  with its replication package. You'll know a real problem from a false alarm.
+  *"download [paper] and its replication package into this folder"*. Behind a
+  login (openICPSR)? Download it yourself and drop it in the folder.
+- **Or ours:** `practice\ai-label-paper`.
+- **Not your own published papers.** Not today.
+
+One new session, in that paper's folder.
+
+## Start it {#start .your-turn background-color="#f1c84b"}
+
+**An example of a prompt that works.** Use it, change it, or write your own.
+
+::: {.prompt}
+take this paper apart like a tough referee who has the data. rerun the analysis, check the numbers match, compare w the prereg if theres one. find the biggest problem and try to fix it. go deep, take ur time, im back in 20 min. write it all to take-apart.md
+:::
+
+Then leave it. **While it runs:** [it wants to please
+you](review.html#/please), the first two slides of the referee panel.
+
+## When you're back {#back}
+
+Read `take-apart.md`. Then push back, in your own words. Some examples:
+
+- *"Show me where in the paper, and where in the code."*
+- *"Rerun it the way the preregistration says."*
+- *"Is that really the biggest problem?"*
+- *"Show that the fix works."*
+
+**Interviews, not data?** For example: *"Which claims rest on the fewest
+interviews?"* *"What else would explain the same quotes?"*
+
+[Long job? When its memory fills up, it summarises and drops details
+(*compaction*). That's why the prompt says *write it to a file*.]{.small .muted}
+
+## Round-up {#roundup}
+
+- Best problem found?
+- Did it find something **good** for the paper?
+- Worst false alarm?
+**Next: [the blind referee panel](review.html).**

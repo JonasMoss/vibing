@@ -1,28 +1,35 @@
 # AI in the terminal — Department of Economics
 
-**Status: not started.** Copy forward from Marketing after Thursday 3 December,
-with Marketing's debrief applied.
+**Status: ready, 4 December.** Copied forward from Marketing on 4 December, with
+Marketing's debrief applied, and cut to two hours.
 
-## Facts so far
+## Facts
 
-- **When:** Friday 4 December 2026, 13:30–15:30 (Jonas, 2 December: "I think";
-  confirm the time). **Two hours**, half of Marketing.
+- **When:** Friday 4 December 2026, 13:30–15:30. **Two hours.**
 - **Room:** not known yet.
-- **Who:** Department of Economics.
-- **Focus:** not discussed yet.
+- **Who:** Department of Economics. Expect mostly applied economists (OLS, panel
+  data, some theory), many in Stata; few micro theorists.
 - **Contacts:** not known yet.
 
-The day after Marketing (Thu 3 December), so the Marketing material will be
-fresh: copy forward from it.
+## Changes from Marketing
 
-## Shape (stub)
+- **Two hours:** setup, power, touch (the dial), the cleanup, *Take it apart*
+  running while the sycophancy slides are shown, the blind panel, the web page,
+  and a new closing deck `just` ("You can just do things": how to ask,
+  reproducibility, a list to take home). Everything else is "In case" on the menu.
+- **No git:** the install step in `setup` and the commit-and-undo in `cleanup` are
+  gone. The app sets up save points by itself.
+- **The web page as two slides,** not a live demo (Marketing: too slow, admin
+  rights). Free, `name.github.io`, one prompt to make, one sentence to update.
+- **"Your paper" is in reserve** (dropped on the day at Marketing).
+- **Econ wording:** AER instead of the Journal of Marketing, replication packages
+  (openICPSR, the AEA Data Editor), Stata do-files, an applied-econometrician
+  referee. The fallback paper is still `ai-label-paper`.
+- **Emphasis:** sloppy prompts, the goal not the steps, don't penny-pinch.
 
-Two hours is Marketing minus the second half: the Claude app, the cleanup, and
-one paper (`ai-label-paper` or their own) through *Take it apart* with the
-sycophancy talk while it runs. The blind referee panel probably doesn't fit;
-decide after Marketing whether it replaces *Take it apart*.
+## Render
 
-## Open
-
-- Room, contacts, number of participants.
-- Economists may want something closer to their work than a marketing experiment.
+```
+quarto render courses/2026-12-economics
+python3 courses/2026-12-economics/make-course-files.py
+```

@@ -1,0 +1,56 @@
+---
+pagetitle: "Clean up a messy folder"
+---
+
+# Do something tedious {#cleanup background-color="#f0674d"}
+
+A messy folder, on your own machine. The job a chat window can't do.
+
+## The folder
+
+An exam export, the way it comes out of WISEflow:
+
+- 15 group submissions, each in a folder named like `[3-2048892] - Group 1`.
+- Inside: a cover sheet, and an "Appendix material" folder with files called
+  `EKSAMEN.pdf`, `final.pbix`, `dashboard_v3_FINAL.pbix`…
+- An empty grade sheet, in a different order from everything else.
+
+Synthetic, so safe. You'd normally spend half an hour clicking through it.
+
+## Get it
+
+**A new session** (Ctrl+N) in `practice\decrap-me`. It came with the course files.
+
+## Clean it up
+
+::: {.prompt}
+clean this up so i can grade fast. evrything flat in one folder, no subfolders, files named by group nr. grade sheet sorted by group, and a grading tabel with an empty column for the mark. dont open the files plz
+:::
+
+- **Short and sloppy is fine.** Typos too. It takes ten seconds to write.
+- **Then look at the result.** Something wrong? Say so: *"put the group number
+  first in every file name."*
+- **Shorter prompt, then fix** is usually faster than a perfect prompt.
+
+## What changed?
+
+- *"what did u change"*: every move and rename, listed.
+- Don't like something? Say so. *"undo that"* works too.
+- **Save points:** for anything bigger, it sets them up by itself (that's *git*).
+  Want one for sure? *"make a save point first"*.
+
+## You decide what it reads {#reads}
+
+- **Here, the names were enough:** group and ID are in every folder name.
+- **What it opens goes to the model.** *"dont open the files"* was enough to keep
+  the submissions at home.
+
+## Your own tedious thing {#own-tedious .your-turn background-color="#f1c84b"}
+
+A real folder of yours: downloads, an old course, a project from 2019.
+
+1. **Work on a copy,** outside OneDrive.
+2. A short prompt: *"tidy this up, dont delete anything"*.
+3. *"What changed?"* Fix what you don't like.
+
+[Don't like it? *"undo that"*.]{.small}

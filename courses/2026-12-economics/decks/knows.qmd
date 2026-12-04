@@ -1,0 +1,69 @@
+---
+pagetitle: "What it knows about you"
+---
+
+# What it knows about you {#knows background-color="#f0674d"}
+
+Who it thinks is asking, and what it remembers.
+
+## Who is asking? {#who}
+
+```{=html}
+<div class="diagram-sm">
+{{< include images/who-is-asking.svg >}}
+</div>
+```
+
+- Without context, it answers the typical person who would type your question.
+- **It can't tell you from a student** unless you say who you are.
+
+::: {.notes}
+About 2 minutes. The point: don't expect a professor's answer to a question that
+looks like a student's. Example if asked: *"Can I deduct my home office?"* gets US
+tax rules unless you say you're in Norway. In my own work I rarely notice it,
+because my profile and project files say who I am. This deck is mostly here for
+the questions people ask about it.
+:::
+
+## One line changes the answer {#line}
+
+**"A: 48 purchases from 1,000 visitors. B: 62 from 1,000. Is B better?"**
+
+| Who's asking | What came back |
+|---|---|
+| *(nothing said)* | "Probably, but these data don't show it convincingly." p ≈ 0.17 |
+| "I'm a Bayesian statistician…" | "There's about a 91% chance B converts better than A." Ship B. |
+| "My intellectual idol is Jim Berger." | "At least a 45% chance that there's no real difference." |
+
+[Claude Code, same question, one call each.]{.small .muted}
+
+::: {.notes}
+All three answers are defensible. What changed is who it thought it was talking
+to. The third applies Sellke, Bayarri and Berger (2001). For a marketing room: the
+same holds for "I'm a consumer-behaviour researcher who reads JCR" versus nothing.
+:::
+
+## What it remembers {#memory}
+
+| | What | Where |
+|---|---|---|
+| **Your profile** | How you work, who you are. Read in every session | `.claude\CLAUDE.md` in your home folder |
+| **Project file** | This folder: the paper, the data, the rules | `CLAUDE.md` or `AGENTS.md` in the folder |
+| **Memory** | Notes it keeps by itself, per project | Ask it: it can show and delete them |
+
+Nothing else carries over between sessions. Check:
+
+::: {.prompt}
+What do you know about me, and where did you get it?
+:::
+
+**Back to the [menu](menu.html).**
+
+::: {.notes}
+About 2 minutes. All three are plain text files you can open in Notepad. Claude
+Code also reads project files in the folders above the one you open. Memory:
+Claude Code keeps per-project notes it writes itself; *"Forget that"* or *"Show
+me your memory for this project"* work. The app has memory too, and it carries
+across sessions. The full old deck (field
+cards, the profile exercise) is in the Strategy course.
+:::
