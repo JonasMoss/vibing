@@ -22,8 +22,7 @@ authors came from a stronger institution. Vasu et al., 2025.]{.small .muted}
 
 ::: {.notes}
 About 2 minutes. Sycophancy: the answer bends toward what you seem to want. Models
-are trained on human ratings, and people like being agreed with. The full talk, with
-sources, is the `sycophancy` deck under "Any time". The 21% is one of nine models
+are trained on human ratings, and people like being agreed with. The 21% is one of nine models
 (QwQ-32B), 252 ICLR 2025 submissions.
 :::
 
@@ -44,7 +43,7 @@ Asked blind, as a referee: *"Reject in its current form."*
 Our run on ai-label-paper, 24 October: Claude Haiku and GPT-6-Luna, fresh sessions.
 Asked for a score as a referee, framing made no difference, and 20 of 20 kept their
 concern when the author pushed back wrongly. Asked for feedback on "my paper", the
-verdict disappeared (Haiku 10 → 1 of 10, Luna 9 → 0). Details: `sycophancy` deck.
+verdict disappeared (Haiku 10 → 1 of 10, Luna 9 → 0).
 :::
 
 ## The panel

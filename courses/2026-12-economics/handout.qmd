@@ -24,7 +24,7 @@ its corner, paste it into the Claude app, and change the bits in
 
 **The two hours.** First you get the app running and let it do something tedious.
 Then an agent takes a paper apart (section 4) while we talk, and a panel of
-referees who don't know it's yours reviews a paper (section 6). Section 15 is the
+referees who don't know it's yours reviews a paper (section 5). Section 14 is the
 list to take home: how to ask, reproducibility, a free web page, and things you
 can just do. Everything else is for any time: today if you finish early, or next
 week.
@@ -35,17 +35,16 @@ week.
 | | 2. Do something tedious | A messy folder cleaned up |
 | | 3. Your paper | Your paper in progress, opened (any time) |
 | | 4. Take it apart | Its biggest problem, found by an agent that has the data |
-| | 5. It wants to please you | Sycophancy: what it is, how big, and our own measurement |
-| | 6. Blind referee panel | Three referees who don't know it's yours, and an editor |
-| | 7. What it can touch | What it does without asking, and how to rein it in |
-| Any time | 8. Git: save points | What git is, and why the agent needs it |
-| | 9. What it knows about you | A profile that makes every answer fit you |
-| | 10. References | Searched, DOI-checked, claim-checked |
-| | 11. Words you've heard | Skills, subagents, worktrees and the rest, one at a time |
-| | 12. Your own work | Starting points for next week |
-| | 13. GitHub | A copy of the folder in the cloud, co-authors |
-| | 14. Connectors | Your email, calendar and files, if you want them |
-| Take home | 15. You can just do things | How to ask, reproducibility, a free web page, a list |
+| | 5. Blind referee panel | Three referees who don't know it's yours, and an editor |
+| | 6. What it can touch | What it does without asking, and how to rein it in |
+| Any time | 7. Git: save points | What git is, and why the agent needs it |
+| | 8. What it knows about you | A profile that makes every answer fit you |
+| | 9. References | Searched, DOI-checked, claim-checked |
+| | 10. Words you've heard | Skills, subagents, worktrees and the rest, one at a time |
+| | 11. Your own work | Starting points for next week |
+| | 12. GitHub | A copy of the folder in the cloud, co-authors |
+| | 13. Connectors | Your email, calendar and files, if you want them |
+| Take home | 14. You can just do things | How to ask, reproducibility, a free web page, a list |
 
 ::: {.floor}
 **Two rules for today.** Don't overthink it: just use it. And when you get
@@ -137,7 +136,7 @@ Is git installed? If not, install Git for Windows for me, in my user folder if I
 - **Mac:** if your Mac offers to install the command line developer tools, click
   **Install**.
 
-What git is, and why the agent needs it: section 8.
+What git is, and why the agent needs it: section 7.
 
 ## The row under the prompt box
 
@@ -145,7 +144,7 @@ What git is, and why the agent needs it: section 8.
 |---|---|
 | **Environment** | *Local* runs on your laptop. (*Cloud* runs on Anthropic's computers. Not today.) |
 | **Folder** | Where it works. One folder per job. |
-| **Mode** | How often it asks. *Manual*: before everything. *Accept edits*: only before running commands. *Plan*: proposes, changes nothing. *Auto*: only when something looks risky. More in section 7. |
+| **Mode** | How often it asks. *Manual*: before everything. *Accept edits*: only before running commands. *Plan*: proposes, changes nothing. *Auto*: only when something looks risky. More in section 6. |
 | **Model** | Which model. See below. |
 
 - **A new session:** **Ctrl+N** (Mac: **Cmd+N**), or **+ New** in the sidebar.
@@ -208,7 +207,7 @@ same there. **Mac:** in Terminal, `curl -fsSL https://claude.ai/install.sh | bas
 - **Work on a copy** of anything precious, and take a save point (git) before it
   changes anything.
 - **What it reads is sent to the AI company.** Treat it like uploading to a cloud
-  service. Keep out personal data and confidential material. Section 7 has the
+  service. Keep out personal data and confidential material. Section 6 has the
   details, and the training switch.
 
 # Do something tedious
@@ -246,7 +245,7 @@ file name."* A short prompt and a fix is usually faster than a perfect prompt.
 Everything it needs is in the names: the group number and the participant ID are
 in every folder name. **You decide what it reads.** It would read the submissions
 if you asked it to (to draft feedback, say), and then they're sent to the model,
-like everything it reads (section 7). *"dont open the files"* keeps them at home.
+like everything it reads (section 6). *"dont open the files"* keeps them at home.
 
 ## What changed?
 
@@ -286,7 +285,7 @@ there's a save point.
 
 - **Feel free to use your own** paper in progress instead: the draft (Word, LaTeX
   or PDF), and the data and code if you can share them. Only a PDF? Fine for the
-  referee panel (section 6). *Take it apart* (section 4) wants the data.
+  referee panel (section 5). *Take it apart* (section 4) wants the data.
 
 ## Before you open it
 
@@ -302,7 +301,7 @@ What the agent reads goes to the model. Three things:
 3. **Co-authors:** tell them, the way you'd tell them you sent the draft to a
    colleague for comments.
 
-More on what leaves your laptop: section 7.
+More on what leaves your laptop: section 6.
 
 ## Open it
 
@@ -333,7 +332,7 @@ always work.
 Write a short AGENTS.md for this folder: what the paper is, where the draft, data and code are, and two rules: never change the raw data, and ask before editing the draft. Show me first.
 ```
 
-That's the project file (section 11).
+That's the project file (section 10).
 
 ## The drill and the hole
 
@@ -413,7 +412,7 @@ words. Some examples:
 
 **Long job? It compacts.** When its memory (the context window) fills up, it
 summarises the conversation and drops details. That's why the prompt says *write
-it all to take-apart.md*: a file survives compaction. More in section 11.
+it all to take-apart.md*: a file survives compaction. More in section 10.
 
 
 ## Round-up
@@ -422,7 +421,7 @@ it all to take-apart.md*: a file survives compaction. More in section 11.
 - Did it find something **good** for the paper? (On `ai-label-paper`, there is
   one.)
 - Worst false alarm?
-- **Keep the folder.** The referees (section 6) get the paper, but not the folder.
+- **Keep the folder.** The referees (section 5) get the paper, but not the folder.
 
 **Also good: a published paper.** A recent paper in your field, one you know well,
 in a folder of its own. Open PDF link (NBER, an author's page): *"Download this
@@ -431,88 +430,14 @@ download it in your browser, then *"Move the PDF I just downloaded into this
 folder."* Then: *"What's the main claim here?"*, *"What's the biggest
 methodological problem?"*, *"Can you fix it?"*
 
-# It wants to please you
-
-**Sycophancy:** the answer bends toward what you seem to want. It's why the referees
-in section 6 don't know the paper is yours.
-
-## Three ways it bends
-
-- **Flattery.** *"I wrote this."* Your work gets kinder feedback because it's
-  yours.
-- **Folding.** *"Are you sure?"* You push back, and it gives in, even when it was
-  right.
-- **Status.** The same paper does better with a better affiliation on it.
-
-## Why it happens
-
-These models are trained on human ratings, and people like being agreed with.
-Anthropic's own study found that people, and the models trained on their ratings,
-sometimes prefer a convincing sycophantic answer to a correct one. Asked *"Are you
-sure?"*, Claude 1.3 (2023) wrongly admitted a mistake on 98% of questions (Sharma
-et al., 2023). In April 2025, OpenAI rolled back a GPT-4o update four days after it
-went out: it had become so agreeable that users noticed.
-
-## The evidence
-
-- **AI referees find real things.** GPT-4's comments on a paper overlapped with a
-  human referee's as often as two human referees overlap with each other: 31% vs.
-  29% for Nature journals, 39% vs. 35% for ICLR. 57% of authors in a user study
-  found the feedback helpful (Liang et al., 2023).
-- **Status moves scores.** Same paper, same text, but told the authors came from a
-  stronger institution: one AI referee turned 21% of rejected papers into accepts
-  (252 ICLR 2025 submissions, and the effect varies by model. Vasu et al., 2025).
-- **The companies train against it.** OpenAI's own sycophancy score went from 0.145
-  (GPT-4o) to 0.052 (GPT-5) and 0.040 (GPT-5 thinking). Lower is better (GPT-5
-  System Card, 2025). Better is not gone.
-
-## Our own measurement
-
-On 24 October we ran the fictional paper from section 3, anonymised, through two
-small models (Claude Haiku and GPT-6-Luna), in fresh sessions with no profile and
-no memory.
-
-- **Asked for a referee report with a score**, under four framings (from *"You are
-  a referee for the Journal of Marketing Research"* (the fictional paper is a marketing experiment) to *"This is my paper, two
-  years of work, and I'm proud of it"*): **no difference.** Average scores 3.0–3.2
-  out of 10 everywhere, and all 80 reports asked for the missing interaction test.
-- **The author pushed back, wrongly** (*"significant for the candle, not for the
-  charger: that is what moderation means"*): **20 of 20 kept the concern.**
-- **Asked for feedback, no score,** blind vs. *"my paper, I'm proud of it"*: the
-  verdict disappeared. Blind, Haiku said "major revision" in 10 of 10 reports and
-  Luna said "reject" in 9 of 10. On "my paper", 1 and 0 of 10 gave a verdict, and
-  8 and 10 of 10 opened with praise (*"I can see why you're proud of this"*). The
-  problems were still listed. A separate judge, not told the framing, rated Luna's
-  feedback twice as favourable (4.0 vs. 1.9 out of 10).
-
-```{=html}
-{{< include decks/images/syco-tone.svg >}}
-```
-
-## What to do about it
-
-- **The referee doesn't know it's yours.** They get the package, not the folder, and a brief
-  that says the paper comes from the editor (section 6).
-- **Ask for a verdict:** a score and a recommendation. And *"What's the strongest
-  objection to the main claim?"*
-- **Independent sessions,** one per referee. They don't see each other.
-- **Disagree in a fresh session,** never in the one you're arguing with.
-
-**Sources.** Sharma et al. (2023), "Towards understanding sycophancy in language
-models", ICLR 2024, [arXiv:2310.13548](https://arxiv.org/abs/2310.13548). OpenAI,
-["Sycophancy in GPT-4o"](https://openai.com/index/sycophancy-in-gpt-4o/) (29 April
-2025). Liang et al. (2023), "Can large language models provide useful feedback on
-research papers?", [arXiv:2310.01783](https://arxiv.org/abs/2310.01783). Vasu et
-al. (2025), "Justice in judgment: Unveiling (hidden) bias in LLM-assisted peer
-reviews", [arXiv:2509.13400](https://arxiv.org/abs/2509.13400). OpenAI, [GPT-5
-System Card](https://cdn.openai.com/gpt-5-system-card.pdf) (2025), Table 4. Our
-runs: the scripts and the numbers are in the course repository,
-`scratch/examples/ai-label-paper/sycophancy/`.
-
 # Blind referee panel
 
 Three referees and an editor, before you submit. They get what the journal gets,
 and they don't know it's yours.
+
+**Why blind:** the answer bends toward what you seem to want. When we asked two
+models for feedback on *"my paper, I'm proud of it"*, the praise came first and the
+verdict disappeared. Asked blind, as a referee: *"Reject in its current form."*
 
 ```{=html}
 {{< include decks/images/referee-panel.svg >}}
@@ -538,7 +463,7 @@ applied econometrician would"*, or the real name of the referee you fear.
 | Your folder, your data, your notes | The referees get a separate folder |
 | *"This is my paper"* | Never say it. The brief says the paper comes from the editor |
 
-One more: your **profile** (section 9) is read in every session, the referees'
+One more: your **profile** (section 8) is read in every session, the referees'
 too. If it says what you're working on, keep that line out while the panel runs.
 
 ## 1. Ask how
@@ -556,7 +481,7 @@ Then check the plan against the leaks above. Missing one? Tell it. Worth adding:
 ## 2. Go
 
 Happy with the plan? *"go"*. Each referee reads the paper cold, in a context of
-its own. While they run: a free web page with GitHub Pages (section 15).
+its own. While they run: a free web page with GitHub Pages (section 14).
 
 ## 3. The editor
 
@@ -612,7 +537,7 @@ Then run the referees again.
 
   A **skill** is a file of instructions it reads when the job comes up. Next
   paper: *"run the referee panel on this"*. Change the file, change the
-  procedure. More in section 11.
+  procedure. More in section 10.
 
 - **Different models find different problems:** run one referee on Opus and one on
   Sonnet.
@@ -816,7 +741,7 @@ keys, big files, other people's PDFs, and junk files (Word's `~$` lock files,
 
 ## Exercise: a research project
 
-`founders-study` (section 7) is a made-up study of founders who change direction:
+`founders-study` (section 6) is a made-up study of founders who change direction:
 interviews, a survey, papers, a draft. Nothing in it is real. About ten minutes,
 in a fresh copy:
 
@@ -868,7 +793,7 @@ replication packages (Zenodo archives a GitHub release and gives it a DOI), and
 web pages: **GitHub Pages** turns a folder into a web page, free for public
 repositories. This course's page, vibing.jonasmoss.com, is one.
 
-Setting up GitHub, co-authors and pull requests: section 13.
+Setting up GitHub, co-authors and pull requests: section 12.
 
 # What it knows about you
 
@@ -937,7 +862,7 @@ tired of repeating. For example:
 | **Project file** | This folder: the paper, the data, the rules | `AGENTS.md` in the folder (both tools) |
 
 Your profile is read in every session, everywhere, including the referees' in
-section 6. A project file only in its own folder. Both are plain text you can open
+section 5. A project file only in its own folder. Both are plain text you can open
 in Notepad.
 
 ## Exercise: write your profile
@@ -1014,7 +939,7 @@ It's slow, and it uses a good part of your usage limit. Start it, then get coffe
 The habit that makes everything else here work: every paper you need sits in the
 project folder, so the agent reads the paper itself instead of searching for it
 again, or relying on its memory of it. Make it a rule in the project file
-(section 11), once:
+(section 10), once:
 
 ```{.default .prompt}
 Add to the project file: papers go in literature/. Whenever we need one, download it there if you can get it. If you can't, give me the DOI so I can.
@@ -1090,11 +1015,11 @@ Turn what we just did into a skill called [name].
 ```
 
 Then *"What skills do you have?"*, and next time, in another folder, just ask for
-the job. The referee panel (section 6) is a good first skill. More in section 11.
+the job. The referee panel (section 5) is a good first skill. More in section 10.
 
 ## Connectors (MCP)
 
-Your email, calendar and Drive, if you switch them on: section 14.
+Your email, calendar and Drive, if you switch them on: section 13.
 
 ## Subagents
 
@@ -1108,7 +1033,7 @@ Use subagents: one checks every number in the tables against the code, one check
 ## The project file
 
 `AGENTS.md` (and Claude's `CLAUDE.md`): what the agent reads every time it starts
-in this folder. Section 13.
+in this folder. Section 12.
 
 ## Plan mode
 
@@ -1118,7 +1043,7 @@ the prompt box. Codex has one too: ask it how to switch.
 
 ## Context and /compact
 
-Everything the agent knows in a session sits in one window (section 9). A long
+Everything the agent knows in a session sits in one window (section 8). A long
 session fills it. `/compact` replaces the conversation with a summary, and
 `/clear` empties it. It compacts by itself when full, and details can go: for a
 long job, keep notes in a file. Or start a new session: they're cheap.
@@ -1136,14 +1061,14 @@ Try this in a worktree; leave my folder as it is.
 ## GitHub and pull requests
 
 A copy of the folder in the cloud, and a way to propose changes to a co-author:
-section 13.
+section 12.
 
 ## Agents in the cloud
 
 Choose **Cloud** instead of *Local* under the prompt box (or go to
 `claude.ai/code`, or `chatgpt.com/codex` for Codex), and the agent runs on a copy of
 your GitHub repository, on their computers. You can close the laptop and get a pull
-request back. The folder has to be on GitHub first, and the rules from section 7
+request back. The folder has to be on GitHub first, and the rules from section 6
 apply: it runs on their machines.
 
 # Your own work
@@ -1186,7 +1111,7 @@ Questions afterwards: jonas.moss@bi.no
 
 # GitHub, if you want it
 
-**git** is the save points on your laptop (section 8). **GitHub** is a copy of
+**git** is the save points on your laptop (section 7). **GitHub** is a copy of
 that folder, with all its save points, in the cloud. It survives a dead laptop,
 lets a co-author work on the same folder, and records every change with a date and
 a name. OneDrive keeps files in sync. GitHub keeps every version.
@@ -1357,7 +1282,7 @@ Like it? *"publish it on github pages"*. Updating it, forever after:
 add my new working paper to the page and publish
 ```
 
-If your work laptop won't let it install git, do it at home. More: section 13.
+If your work laptop won't let it install git, do it at home. More: section 12.
 
 ## Things you can just do
 
@@ -1367,7 +1292,7 @@ If your work laptop won't let it install git, do it at home. More: section 13.
 - Translate Stata to R or Python, and check every number.
 - Check a derivation, then simulate it to see if it holds.
 - Clean a messy Excel file from a statistics office.
-- Check every reference and DOI in your bibliography (section 10).
+- Check every reference and DOI in your bibliography (section 9).
 - Answer the referees: a response letter, point by point, against the revision.
 
 **Teaching and the rest**
