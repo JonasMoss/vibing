@@ -1,7 +1,10 @@
 # AI in the terminal — Department of Economics
 
-**Status: ready, 4 December.** Copied forward from Marketing on 4 December, with
-Marketing's debrief applied, and cut to two hours.
+**Status: held 4 December 2026, frozen.** Tagged `held/2026-12-economics`.
+Change nothing here except `debrief.md`; fixes go forward into the next course.
+
+Copied forward from Marketing on 4 December, with Marketing's debrief applied, and
+cut to two hours.
 
 ## Facts
 
