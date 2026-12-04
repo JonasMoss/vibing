@@ -24,7 +24,7 @@ its corner, paste it into the Claude app, and change the bits in
 
 **The two hours.** First you get the app running and let it do something tedious.
 Then an agent takes a paper apart (section 4) while we talk, and a panel of
-referees who don't know it's yours reviews a paper (section 6). Section 18 is the
+referees who don't know it's yours reviews a paper (section 6). Section 15 is the
 list to take home: how to ask, reproducibility, a free web page, and things you
 can just do. Everything else is for any time: today if you finish early, or next
 week.
@@ -42,13 +42,10 @@ week.
 | | 9. What it knows about you | A profile that makes every answer fit you |
 | | 10. References | Searched, DOI-checked, claim-checked |
 | | 11. Words you've heard | Skills, subagents, worktrees and the rest, one at a time |
-| | 12. Leave a trail | A folder a co-author can rerun |
-| | 13. Notes and structure | Where things go, a project file, notes the agent keeps |
-| | 14. Your own work | Starting points for next week |
-| | 15. Interviews | A codebook, eight transcripts coded, every quote checked |
-| | 16. GitHub | A copy of the folder in the cloud, co-authors |
-| | 17. Connectors | Your email, calendar and files, if you want them |
-| Take home | 18. You can just do things | How to ask, reproducibility, a free web page, a list |
+| | 12. Your own work | Starting points for next week |
+| | 13. GitHub | A copy of the folder in the cloud, co-authors |
+| | 14. Connectors | Your email, calendar and files, if you want them |
+| Take home | 15. You can just do things | How to ask, reproducibility, a free web page, a list |
 
 ::: {.floor}
 **Two rules for today.** Don't overthink it: just use it. And when you get
@@ -161,20 +158,10 @@ What git is, and why the agent needs it: section 8.
 
 ## Which model, and your limits
 
-- **Opus** by default. **Fable** is stronger still, and very expensive: it eats
-  your limit fast.
-- **Sonnet** and **Haiku** are fast and cheap, for large amounts of repetitive,
-  easy work.
-
-**Usage limits.** Every answer costs computing power, and the strong models and long
-thinking cost the most. **Claude Pro** runs out
-sooner within a five-hour window. Higher plans give many times more.
-
-- **What eats it:** long sessions, big files, the strongest model, long thinking,
-  several sessions at once.
-- **See where you stand:** type `/usage` in the prompt box.
-- **Hit the limit?** Wait for the reset, switch to a Fast model, or pair up. If you
-  keep hitting it, a higher plan is the fix.
+- **Opus, the best model, and don't save on it.** Your time is the expensive part.
+  *Haiku* is for large amounts of easy, repetitive work.
+- **Usage limits:** *Pro* runs out within a five-hour window if you push it. Type
+  `/usage` to see where you stand. Hit the limit every day? *Max* is worth it.
 
 ## Talk instead of typing
 
@@ -346,7 +333,7 @@ always work.
 Write a short AGENTS.md for this folder: what the paper is, where the draft, data and code are, and two rules: never change the raw data, and ask before editing the draft. Show me first.
 ```
 
-That's the project file (section 13).
+That's the project file (section 11).
 
 ## The drill and the hole
 
@@ -428,9 +415,6 @@ words. Some examples:
 summarises the conversation and drops details. That's why the prompt says *write
 it all to take-apart.md*: a file survives compaction. More in section 11.
 
-**Interviews, not data?** For example: *"Which claims rest on the fewest interviews?"* *"What
-else would explain the same quotes?"* The fix is then a design (a comparison case,
-a sampling rule), not code.
 
 ## Round-up
 
@@ -572,7 +556,7 @@ Then check the plan against the leaks above. Missing one? Tell it. Worth adding:
 ## 2. Go
 
 Happy with the plan? *"go"*. Each referee reads the paper cold, in a context of
-its own. While they run: a free web page with GitHub Pages (section 16).
+its own. While they run: a free web page with GitHub Pages (section 15).
 
 ## 3. The editor
 
@@ -884,7 +868,7 @@ replication packages (Zenodo archives a GitHub release and gives it a DOI), and
 web pages: **GitHub Pages** turns a folder into a web page, free for public
 repositories. This course's page, vibing.jonasmoss.com, is one.
 
-Setting up GitHub, co-authors and pull requests: section 16.
+Setting up GitHub, co-authors and pull requests: section 13.
 
 # What it knows about you
 
@@ -1030,7 +1014,7 @@ It's slow, and it uses a good part of your usage limit. Start it, then get coffe
 The habit that makes everything else here work: every paper you need sits in the
 project folder, so the agent reads the paper itself instead of searching for it
 again, or relying on its memory of it. Make it a rule in the project file
-(section 13), once:
+(section 11), once:
 
 ```{.default .prompt}
 Add to the project file: papers go in literature/. Whenever we need one, download it there if you can get it. If you can't, give me the DOI so I can.
@@ -1106,11 +1090,11 @@ Turn what we just did into a skill called [name].
 ```
 
 Then *"What skills do you have?"*, and next time, in another folder, just ask for
-the job. The referee panel (section 6) is a good first skill. More in section 13.
+the job. The referee panel (section 6) is a good first skill. More in section 11.
 
 ## Connectors (MCP)
 
-Your email, calendar and Drive, if you switch them on: section 17.
+Your email, calendar and Drive, if you switch them on: section 14.
 
 ## Subagents
 
@@ -1152,7 +1136,7 @@ Try this in a worktree; leave my folder as it is.
 ## GitHub and pull requests
 
 A copy of the folder in the cloud, and a way to propose changes to a co-author:
-section 16.
+section 13.
 
 ## Agents in the cloud
 
@@ -1161,241 +1145,6 @@ Choose **Cloud** instead of *Local* under the prompt box (or go to
 your GitHub repository, on their computers. You can close the laptop and get a pull
 request back. The folder has to be on GitHub first, and the rules from section 7
 apply: it runs on their machines.
-
-# Leave a trail
-
-Turn a messy project into something a co-author could rerun, and check that they
-could. Practice on a messy one first, then do the same with a copy of one of your
-own folders.
-
-::: {.floor}
-**The floor: the rerun test passes.** In a new session, the agent reruns your
-folder from scratch and gets the same numbers.
-:::
-
-## The folder
-
-A paper you're writing with Kari Nordmann (fictional): *Monthly or yearly? Price
-framing and willingness to pay.* A survey experiment, cleaned by hand in Excel,
-analysed twice and written up in Word. In a session in an empty folder:
-
-```{.default .prompt}
-Download https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-economics/props/messy-project.zip into this folder and unzip it.
-```
-
-What you get:
-
-```
-messy-project/
-├── survey_export_2026-03-14.csv    the raw survey, 240 rows
-├── data_clean_FINAL.csv            cleaned by hand in Excel
-├── analysis.py                     first try
-├── analysis_v2.py                  the analysis
-├── table1.txt                      results
-├── table1 (copy).txt               results?
-├── notes.txt                       "the crazy WTP ones?? ask Kari"
-└── draft_v3.docx                   the Word draft
-```
-
-Could Kari rerun this? Could you, next spring?
-
-## Organise
-
-First a save point:
-
-```{.default .prompt}
-Set up git here and commit everything.
-```
-
-Then:
-
-```{.default .prompt}
-Organise this folder so a co-author could rerun everything. Show me the plan first. Don't move anything yet.
-```
-
-Argue with the plan: folder names, where the raw data goes, what happens to old
-versions. Nothing should be deleted. Old versions can get a folder of their own.
-Then *"Go ahead."*
-
-```{.default .prompt}
-Write a README for a co-author, and a project file for you. Then commit.
-```
-
-The **README** is for people: what this is, and how to rerun it. The **project
-file** (`AGENTS.md`) is for the agent, which reads it every time it starts here.
-
-## The test
-
-Start a **new session** in the same folder. It now knows nothing about this
-folder, like a new co-author.
-
-```{.default .prompt}
-Rerun everything from scratch. Do you get the same numbers?
-```
-
-Not the same, or it can't? That's the useful part:
-
-```{.default .prompt}
-What's missing? Fix it, so the next rerun works.
-```
-
-Using the practice folder? Compare the rerun with the numbers in the Word draft.
-They don't match, and finding out why is the point of the exercise.
-
-## Why text
-
-| | Invisible | Visible |
-|---|---|---|
-| **Writing** | Word: you can't see what changed | Text: every change shows |
-| **Data** | Clicking in Excel: no record | A script: the steps are the record |
-
-Writing in LaTeX? That's text already. Writing in Word? Keep Word for the paper,
-keep the rest in text, and ask for a Word copy when you need one: *"Make a Word copy
-of README.md."*
-
-You may remember Reinhart and Rogoff's "Growth in a Time of Debt" (2010): above
-90% debt to GDP, average growth of −0.1%. In 2013 a graduate student, Thomas
-Herndon, couldn't reproduce it, asked for the spreadsheet, and got +2.2%. Part of
-the gap was an `AVERAGE` over the wrong rows, which left out five countries. The
-rest was years left out and the weighting. Your own rerun finds that kind of thing
-first.
-
-# Notes and structure
-
-Where things go, and how the agent keeps track of a project for you.
-
-## Four questions
-
-Answer these about a real project, in your own words:
-
-1. What do you re-explain **every single time**? → that goes in the project file.
-2. Where does **undone work** live? (If the honest answer is "my head" or "my
-   inbox", that's the finding.) → a to-do file.
-3. Where are you **allowed to be wrong**? → notes, drafts, scratch.
-4. What could you **never rebuild**? → raw data, the manuscript. Protect it.
-
-Everyone already has a filing system. It just isn't written down, so it can't be
-delegated to a co-author or an agent.
-
-## An example: my paper folder
-
-Every paper of mine starts like this (a skill sets it up):
-
-```
-my-paper/
-├── AGENTS.md       the rules, for the agent
-├── README.md       for people: what this is, how to rerun it
-├── STATUS.md       where we are, what's next
-├── manuscript/     everything that ends up in the PDF
-├── code/           everything that computes
-├── results/        the numbers the paper relies on
-├── dev/            notes, drafts, talks: in git, not published
-└── local/          downloaded papers, raw runs: not in git
-```
-
-My four answers: the project file (`AGENTS.md`), `STATUS.md`, `dev/`, and
-`manuscript/` with `results/`. Yours will look different, and that's the point of
-the next step.
-
-**`dev/` or `local/`?** Both hold things that aren't the paper. The difference is
-git:
-
-| | In git and on GitHub | Published with the paper |
-|---|---|---|
-| `manuscript/`, `code/`, `results/` | yes | yes |
-| `dev/` | yes | no |
-| `local/` | no | no |
-
-- **`dev/`** is work in progress: notes, drafts, talks. It's committed, so it's
-  backed up on GitHub and your co-authors see it, but it never goes out with the
-  paper.
-- **`local/`** is listed in `.gitignore` (section 8). Git never sees it, so it
-  never reaches GitHub: downloaded PDFs you may not redistribute, big raw files,
-  anything else that stays on your machine. To set it up: *"Keep local/ out of
-  git."*
-
-## Ask for a structure, not a template
-
-```{.default .prompt}
-Here is how I work: [your four answers]. Propose a folder structure for this paper and a project file that says where things go. Show me first; don't move anything.
-```
-
-Argue with it. Then *"Go ahead"*, and *"Commit"* if you use git. Check nothing got
-lost: *"How many files were there before, and how many now?"*
-
-## Notes the agent keeps for you
-
-```{.default .prompt}
-At the end of each session, add what we did and what's next to notes/log.md. Put this rule in the project file.
-```
-
-```{.default .prompt}
-Keep literature/notes.md: one paragraph per paper we read, with the pages that matter.
-```
-
-Next time you sit down:
-
-```{.default .prompt}
-Read the project file and the log, then tell me where we left off.
-```
-
-## The project file
-
-A plain-text file in the folder that the agent reads at every start: what the
-project is, where things go, and your rules. Your profile is about *you*. The
-project file is about *this folder*.
-
-**One file: `AGENTS.md`.** Codex and Claude both read it. One catch: if the folder
-also has a `CLAUDE.md`, Claude reads that instead, so keep just the one file. Both
-tools also read project files in the folders above the one you open, so open the
-project folder itself.
-
-**Getting one, and changing it.** You don't write it yourself. You ask:
-
-```{.default .prompt}
-Write an AGENTS.md for this folder: what the project is, where things go, and the rules you should follow. Show me first.
-```
-
-Changes go the same way: *"Add to AGENTS.md: never edit anything in data/raw."*
-Then read what it wrote: the first draft describes the folder, but only you know
-the rules.
-
-**What goes in:**
-
-- what this is, in one paragraph: the paper, the question, the data.
-- where things go: *raw data in data/raw, papers in literature/, scripts in code/,
-  the paper is in paper/*.
-- the rules: *never edit anything in data/raw, download papers into literature/
-  and give me the DOI when you can't, and only cite references with a verified DOI*.
-- how to rerun everything, in one command.
-
-**Keep out** what it can see for itself (the file list), long essays, passwords,
-and anything about you (that's your profile).
-
-**The habit that pays off.** Corrected it twice about the same thing? Then:
-
-```{.default .prompt}
-Add that to the project file.
-```
-
-Every correction you write down is one you never make again. Keep it short: it's
-read at every start. It's plain text, so open it in Notepad and fix it yourself
-whenever it's wrong.
-
-## Skills, if you're curious
-
-> Memory is the AI remembering you. A skill is you writing it down.
-
-A **skill** is a saved workflow with a name and a note on when to use it. It's worth
-making one for a routine you **repeat**, want done **the same way every time**, or
-want to **hand to a colleague**. You never touch the file format. You ask:
-
-```{.default .prompt}
-Turn what we just did into a skill called tidy-paper.
-```
-
-From then on, *"tidy this paper"* runs the whole routine. Most things work fine
-without skills. Only bother for the ones you catch yourself repeating.
 
 # Your own work
 
@@ -1434,87 +1183,6 @@ your calendar. And don't overthink it: just use it.
   EuSpRIG. Real incidents with price tags.
 
 Questions afterwards: jonas.moss@bi.no
-
-# Interviews
-
-Eight interviews with founders who changed direction early, a codebook, and every
-quote checked. The transcripts are fictional and pseudonymised (F01 to F08), with
-an interview guide of six questions. The same steps work for consumer interviews
-or focus groups.
-
-::: {.floor}
-**The floor:** a codebook you argued with, and one theme whose quotes a script has
-checked word for word.
-:::
-
-Your own transcripts work the same way, **if your data plan allows a model to read
-them**: what the agent reads is sent (section 7). Work on pseudonymised copies, in
-a folder of their own.
-
-## Get it, and a save point
-
-In a session in your `practice` folder:
-
-```{.default .prompt}
-Download https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-economics/props/pivot-interviews.zip into this folder and unzip it. Then go into pivot-interviews, set up git, and commit everything.
-```
-
-It's already in `practice\pivot-interviews` if you fetched the course files.
-
-## Is it really anonymous?
-
-```{.default .prompt}
-Read the transcripts. Is anything still identifying, even without the names? List it, with the file and line.
-```
-
-Pseudonymising by hand misses things: a first name in passing, a firm you can
-recognise from its description. Here, three things slipped through.
-
-## A codebook first
-
-```{.default .prompt}
-Read the interview guide and three transcripts. Propose a codebook: six to eight codes, each with a definition and an example. Don't code anything yet.
-```
-
-**Argue with it.** Merge two codes, split one, add the one you care about. Then
-*"Save it as coding/codebook.md and commit."*
-
-## Code all eight
-
-```{.default .prompt}
-Code all eight transcripts with the codebook. Save every coded excerpt in coding/excerpts.csv: founder, line number, code, and the exact quote.
-```
-
-```{.default .prompt}
-What are the three main themes? For each: which founders, and the two best quotes. Save it as themes.md.
-```
-
-## Every quote, checked
-
-```{.default .prompt}
-Check every quote in themes.md and excerpts.csv against the transcripts, word for word, with a script. List any that don't match exactly.
-```
-
-A script that compares text can't be charmed by a confident paraphrase. This is
-the qualitative version of "rerun the code": cheap, mechanical, and it lets you
-trust the rest.
-
-## Then push
-
-- *"Which founder doesn't fit the themes? What does that do to theme 1?"*
-- *"Does anyone contradict themselves?"*
-- *"Did they plan the change, or does it only look planned afterwards?"*
-- *"What would a sceptical quantitative reviewer say about theme 2?"*
-
-Done early?
-
-```{.default .prompt}
-Make a table: founder by code, with counts. Which codes always come together?
-```
-
-**Who does what.** The agent reads eight interviews in a minute, proposes codes,
-finds every instance and checks every quote. You decide what a code means, judge
-the themes, and own the interpretation and the ethics.
 
 # GitHub, if you want it
 
@@ -1670,7 +1338,7 @@ delete all the outputs and rebuild. do the numbers match the paper?
 ```
 
 Stata, and a co-author without a licence? *"translate it to R and show the numbers
-are the same"*. More on folders a co-author can rerun: section 12.
+are the same"*.
 
 ## A free web page
 
@@ -1689,7 +1357,7 @@ Like it? *"publish it on github pages"*. Updating it, forever after:
 add my new working paper to the page and publish
 ```
 
-If your work laptop won't let it install git, do it at home. More: section 16.
+If your work laptop won't let it install git, do it at home. More: section 13.
 
 ## Things you can just do
 

@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 FILES = {
     "handout.html": HERE / "handout.html",
 }
-PROPS = ["ai-label-paper", "decrap-me", "founders-study", "pivot-interviews", "messy-project", "references-practice"]
+PROPS = ["ai-label-paper", "decrap-me", "founders-study", "references-practice"]
 README = """AI in the terminal. BI, Department of Economics, 4 December 2026.
 
 Open handout.html in your browser: every prompt from the day, with a copy button.

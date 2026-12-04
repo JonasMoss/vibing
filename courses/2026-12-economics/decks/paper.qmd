@@ -82,9 +82,6 @@ Read `take-apart.md`. Then push back, in your own words. Some examples:
 - *"Is that really the biggest problem?"*
 - *"Show that the fix works."*
 
-**Interviews, not data?** For example: *"Which claims rest on the fewest
-interviews?"* *"What else would explain the same quotes?"*
-
 [Long job? When its memory fills up, it summarises and drops details
 (*compaction*). That's why the prompt says *write it to a file*.]{.small .muted}
 

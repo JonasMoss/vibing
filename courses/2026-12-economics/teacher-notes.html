@@ -2179,24 +2179,11 @@ vertical-align: -.125em;
   <ul class="collapse">
   <li><a href="#get-it-running" id="toc-get-it-running" class="nav-link" data-scroll-target="#get-it-running">Get it running</a></li>
   <li><a href="#do-something-tedious" id="toc-do-something-tedious" class="nav-link" data-scroll-target="#do-something-tedious">Do something tedious</a></li>
-  <li><a href="#take-it-apart" id="toc-take-it-apart" class="nav-link" data-scroll-target="#take-it-apart">Take it apart</a></li>
   <li><a href="#it-wants-to-please-you" id="toc-it-wants-to-please-you" class="nav-link" data-scroll-target="#it-wants-to-please-you">It wants to please you</a></li>
   <li><a href="#blind-referee-panel" id="toc-blind-referee-panel" class="nav-link" data-scroll-target="#blind-referee-panel">Blind referee panel</a></li>
   <li><a href="#what-it-can-touch" id="toc-what-it-can-touch" class="nav-link" data-scroll-target="#what-it-can-touch">What it can touch</a></li>
   <li><a href="#a-free-web-page" id="toc-a-free-web-page" class="nav-link" data-scroll-target="#a-free-web-page">A free web page</a></li>
   <li><a href="#you-can-just-do-things" id="toc-you-can-just-do-things" class="nav-link" data-scroll-target="#you-can-just-do-things">You can just do things</a></li>
-  </ul></li>
-  <li><a href="#any-time" id="toc-any-time" class="nav-link" data-scroll-target="#any-time">Any time</a>
-  <ul class="collapse">
-  <li><a href="#git-save-points" id="toc-git-save-points" class="nav-link" data-scroll-target="#git-save-points">Git: save points</a></li>
-  <li><a href="#what-it-knows-about-you" id="toc-what-it-knows-about-you" class="nav-link" data-scroll-target="#what-it-knows-about-you">What it knows about you</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
-  <li><a href="#words-youve-heard" id="toc-words-youve-heard" class="nav-link" data-scroll-target="#words-youve-heard">Words you’ve heard</a></li>
-  <li><a href="#leave-a-trail" id="toc-leave-a-trail" class="nav-link" data-scroll-target="#leave-a-trail">Leave a trail</a></li>
-  <li><a href="#notes-and-structure" id="toc-notes-and-structure" class="nav-link" data-scroll-target="#notes-and-structure">Notes and structure</a></li>
-  <li><a href="#your-own-work" id="toc-your-own-work" class="nav-link" data-scroll-target="#your-own-work">Your own work</a></li>
-  <li><a href="#interviews" id="toc-interviews" class="nav-link" data-scroll-target="#interviews">Interviews</a></li>
-  <li><a href="#github-the-project-file-connectors" id="toc-github-the-project-file-connectors" class="nav-link" data-scroll-target="#github-the-project-file-connectors">GitHub, the project file, connectors</a></li>
   </ul></li>
   <li><a href="#questions-youll-get" id="toc-questions-youll-get" class="nav-link" data-scroll-target="#questions-youll-get">Questions you’ll get</a></li>
   </ul>
@@ -2424,22 +2411,13 @@ vertical-align: -.125em;
 <h1>Module cards</h1>
 <section id="get-it-running" class="level2">
 <h2 class="anchored" data-anchor-id="get-it-running">Get it running</h2>
-<p>About 25 minutes, first thing.</p>
+<p>About 20 minutes, first thing.</p>
 <ul>
-<li><strong>Aim:</strong> by 12:25, every laptop has the app open in a folder, answering, and git installed.</li>
-<li><strong>Floor:</strong> the agent has fetched and unzipped the course files into <code>practice</code>, with File Explorer open so they watch it happen. The prompt has the zip’s address (<code>vibing.jonasmoss.com/courses/2026-12-economics/course-files.zip</code>). Typos? The <strong>Course files</strong> button on the course page pulses: right-click → <em>Copy link</em>. From then on, each exercise is a new session in its own folder, so git repositories never nest.</li>
-<li><strong>New for Marketing: the app, not the terminal</strong> (Strategy debrief, note 1). It’s the same agent: the Code tab <em>is</em> Claude Code. No PowerShell, no PATH, no “close and reopen”. ChatGPT-only people pair up with a Claude user.</li>
-<li><strong>The app works on Windows</strong> (Jonas, 2 December). The deck and handout are written from Anthropic’s desktop docs (code.claude.com/docs/en/desktop-quickstart, checked 24 October): the Code tab needs Pro, Max, Team or Enterprise; <em>Local</em> → <strong>Open folder…</strong>; Ctrl+N for a new session; modes <em>Manual</em>, <em>Accept edits</em>, <em>Plan</em>, <em>Auto</em>. On native Windows, git is optional for the agent itself (it uses PowerShell without it), but we need it for save points.</li>
-<li><strong>Fallback, if the app won’t install:</strong> the terminal route at the end of handout section 1. The Claude Code install was tested on a BI PC on 14 October: no admin rights needed, and the second line puts it on the PATH.</li>
-<li><strong>Watch for:</strong>
-<ul>
-<li>a free-plan account (the Code tab asks them to upgrade);</li>
-<li>Documents synced to OneDrive (use the home folder instead);</li>
-<li>a session in the wrong folder (the folder control under the prompt box);</li>
-<li>an old app without the folder control (update it);</li>
-</ul></li>
-<li><strong>People with no subscription</strong> pair up. The department reimburses one (receipt to Christine); say so.</li>
-<li><strong>Finished first?</strong> They’re the help desk. Or the handout’s customer-journey web page (untested).</li>
+<li><strong>Aim:</strong> by 13:53, every laptop has the app open in <code>practice</code>, answering, with the course files fetched (File Explorer open, so they watch it happen). Typos in the address? Right-click <strong>Course files</strong> on the course page → <em>Copy link</em>.</li>
+<li><strong>One folder per exercise,</strong> each a new session (Ctrl+N).</li>
+<li><strong>Watch for:</strong> a free-plan account (the Code tab asks to upgrade); Documents synced to OneDrive (use the home folder); a session in the wrong folder; an old app without the folder control (update it).</li>
+<li><strong>Fallback, if the app won’t install:</strong> the terminal, last slide of <code>setup</code>. No admin rights needed (tested on a BI PC, 14 October).</li>
+<li><strong>No subscription:</strong> pair up. <strong>Finished first:</strong> they’re the help desk.</li>
 </ul>
 </section>
 <section id="do-something-tedious" class="level2">
@@ -2449,32 +2427,15 @@ vertical-align: -.125em;
 <li><strong>Aim:</strong> a reorganised folder, a grading table, and “what did u change”.</li>
 <li><strong>The framing:</strong> a job the chat window can’t do, because it can’t touch your files. Tedious, local, easy to judge. Kept as the first hands-on task (Strategy debrief).</li>
 <li><strong>Names only.</strong> Group and participant ID are in every folder name, so the job needs no reading. In Finance the agent opened the PDFs anyway and the room got worked up. The prompt ends <em>“dont open the files plz”</em>, and the slide “You decide what it reads” makes it the point.</li>
-<li><strong>One short, sloppy prompt</strong> (new for Marketing): lowercase, typos, ten seconds to write. The point: write a short prompt, look at the result, and fix what’s wrong, instead of polishing the prompt. No plan step. Untested in this exact wording: if a run ignores the grading table or the sorting, that’s the demo of “fix it”. Show it on the projector first.</li>
-<li><strong>No git today.</strong> The app sets up save points by itself when it needs them. If asked: <em>“make a save point first”</em> works, and the <code>git</code> deck is “in case”. ## Your paper (in case)</li>
+<li><strong>One short, sloppy prompt:</strong> lowercase, typos, ten seconds to write. The point: write a short prompt, look at the result, and fix what’s wrong, instead of polishing the prompt. No plan step. Untested in this exact wording: if a run ignores the grading table or the sorting, that’s the demo of “fix it”. Show it on the projector first.</li>
+<li><strong>No git today.</strong> The app sets up save points by itself when it needs them. If asked: <em>“make a save point first”</em> works, and the <code>git</code> deck is “in case”. ## Take it apart</li>
 </ul>
-<p>About 15 minutes. The pivot of the afternoon: from here on, everything runs on one paper.</p>
-<ul>
-<li><strong>Aim:</strong> everyone has a paper open in a session, described back correctly, with a save point.</li>
-<li><strong>The privacy slide comes first, and fast:</strong> check your training switch, leave out what you can’t share, tell co-authors. Then move on. They pay for their own subscriptions, so BI’s agreements don’t decide their switch: their own setting does. Check the label (<em>Help improve Claude</em>) on your own account before the day.</li>
-<li><strong><code>ai-label-paper</code> is the default</strong> (no reminder email went out). “Feel free to use your own.” A good hybrid: <strong>their own PDF for the panel, our folder for <em>Take it apart</em></strong>. Say it out loud; it removes the excuse to sit idle.</li>
-<li><strong>Watch for:</strong>
-<ul>
-<li>a Word-only draft: Claude Code has no built-in <code>.docx</code> reader. It gets there by unzipping the XML with PowerShell or installing a converter, which is slow and asks permission. Faster: <em>“save it as PDF”</em> from Word first;</li>
-<li>the paper folder inside OneDrive (copy it out);</li>
-<li>huge data folders (copy only what the paper needs).</li>
-</ul></li>
-<li><strong>The drill and the hole</strong> (new: the slide is now at the start of <code>paper</code>; the interview turn stays here). Tell the student story aloud on the slide: the exam with a ChatGPT transcript that asked whether the writing was clear and the code tidy, never whether the maths was right. Levitt’s drill is the marketing hook (jobs-to-be-done). On <code>ai-label-paper</code> they play Kari. Stop the interview at five minutes; the point is the move, not the answers. Callbacks: <em>Take it apart</em> (“notice what it doesn’t ask”) and the referee brief (“did we tell the referees what to look for?”).</li>
-<li><strong>Done early:</strong> the <code>AGENTS.md</code> prompt. It pays off in every later session.</li>
-</ul>
-</section>
-<section id="take-it-apart" class="level2">
-<h2 class="anchored" data-anchor-id="take-it-apart">Take it apart</h2>
-<p>5 minutes to start, then the sycophancy talk, a break, and 20 minutes to collect.</p>
+<p>8 minutes to start, the sycophancy slides while it runs, 15 minutes to collect.</p>
 <ul>
 <li><p><strong>Which paper (new):</strong> best is a recent top-journal article in their field that they know well, so they can judge what it finds. Replication files if public: the agent can fetch them. <code>ai-label-paper</code> is the fallback. <strong>Not their own published papers:</strong> it can find something real, and a room of colleagues is the wrong place to discover that. Say it once, lightly.</p></li>
 <li><p><strong>The theme of the afternoon: short, lazy prompts.</strong> Lowercase, typos, no polishing; say the goal and how much effort you expect (<em>“go deep, take ur time, im back in 20 min”</em>), then fix what comes back. Same in the cleanup, the interview and the web page.</p></li>
 <li><p><strong>The prompt is an example, not an instruction.</strong> “Use it, change it, or write your own.” Academics prefer their own; the drill-and-hole slide at the start of the deck gives them the shape (a goal, not a checklist). Tell the student story there.</p></li>
-<li><p><strong>New for Marketing: start it and leave it</strong> (Strategy debrief, note 3). At Strategy this was the block that landed, but the room waited for it. The prompt writes everything to <code>take-apart.md</code>, so the result survives the wait and the break.</p></li>
+<li><p><strong>Start it and leave it.</strong> The prompt writes everything to <code>take-apart.md</code>, so the result survives the wait.</p></li>
 <li><p><strong>The mode matters:</strong> <em>Accept edits</em> or <em>Auto</em> before they leave it, or it sits waiting for a “yes”. Say it twice.</p></li>
 <li><p><strong>On <code>ai-label-paper</code></strong> (the key: <code>scratch/examples/ai-label-paper/KEY.md</code>), a good run finds:</p>
 <ul>
@@ -2513,9 +2474,9 @@ vertical-align: -.125em;
 </section>
 <section id="blind-referee-panel" class="level2">
 <h2 class="anchored" data-anchor-id="blind-referee-panel">Blind referee panel</h2>
-<p>20 minutes (why, ask how, the plan) before the break, 25 (editor and comparison) after. The centrepiece: at Strategy, the referee panel was the most engaged block of the two days.</p>
+<p>10 minutes to ask how and go, the web page while they run, 12 for the editor and comparison. The centrepiece, and the demonstration of “you can just do things”.</p>
 <ul>
-<li><strong>Ask, don’t instruct.</strong> No recipe on the slides: one question (<em>“hey i want some blind reviews of this paper, in parallel… how would we do this? and suggest some reviewers”</em>). Do it live on <code>ai-label-paper</code> first and show the plan before they type. The point: they could have worked this out themselves. Same move as the interview in <code>yourpaper</code>.</li>
+<li><strong>Ask, don’t instruct.</strong> No recipe on the slides: one question (<em>“hey i want some blind reviews of this paper, in parallel… how would we do this? and suggest some reviewers”</em>). Do it live on <code>ai-label-paper</code> first and show the plan before they type. The point: they could have worked this out themselves.</li>
 <li><strong>What a good plan has:</strong> an anonymised PDF in a separate folder, a brief that says the paper comes from the editor, one fresh context per referee (it will reach for subagents by itself), reports saved to files. If it misses one, the leaks slide is the checklist. Add the check line if it’s not there.</li>
 <li><strong>Aim:</strong> three reports, an editor’s summary, and the comparison with “my paper”.</li>
 <li><strong>Floor:</strong> two reports, and one concern they hadn’t thought of.</li>
@@ -2564,83 +2525,19 @@ vertical-align: -.125em;
 </ul>
 </section>
 </section>
-<section id="any-time" class="level1">
-<h1>Any time</h1>
-<p>The handout has all of these (sections 8–17), and each has a deck. Use them for fast people, for questions, or not at all.</p>
-<section id="git-save-points" class="level2">
-<h2 class="anchored" data-anchor-id="git-save-points">Git: save points</h2>
-<p>The full deck (<code>git</code>, 25 slides, four exercises) was Strategy’s mandatory block. Today git is one prompt in setup, one slide in the cleanup, and a habit after that; the deck is for anyone who asks <em>“how is this different from OneDrive?”</em></p>
-<ul>
-<li><strong>The answer, in one line:</strong> OneDrive is a backup, git is a lab notebook. Keep both, but not git inside OneDrive.</li>
-<li><strong>What a save point is</strong> is the slide people missed in Finance: the files you see are always the current version; a commit copies them into <code>.git</code>; a revert copies a save point back.</li>
-<li><strong>Sources</strong> (checked 20 October 2026): Torvalds wrote git in April 2005 (<em>Pro Git</em>, §1.2); Stack Overflow Developer Survey 2022, professional developers: Git 96.65%; Windows on git, about 300 GB (Brian Harry, Microsoft DevBlogs, May 2017); Claude Code checkpoints <em>“do not track files modified by Bash commands”</em> (code.claude.com, Checkpointing). That last one is why git, not the app’s own undo, protects the cleanup.</li>
-</ul>
-</section>
-<section id="what-it-knows-about-you" class="level2">
-<h2 class="anchored" data-anchor-id="what-it-knows-about-you">What it knows about you</h2>
-<p><strong>Now in the main line, three slides, about 4 minutes, right after <code>touch</code>.</strong></p>
-<ul>
-<li><strong>The point:</strong> it can’t tell a professor from a student unless told. Then the A/B example (the Berger demo, tested on Claude), then what it remembers: profile, project file, memory.</li>
-<li><strong>Mostly for questions.</strong> Let them run <em>“What do you know about me, and where did you get it?”</em> in their own session. The app has memory, so the answer can include things from earlier sessions.</li>
-<li><strong>The profile matters today in one way:</strong> it’s read in every session, the referees’ too. If someone’s profile names their current paper, they switch it off for the panel.</li>
-</ul>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
-<ul>
-<li>Search: be specific. Deep searches are slow and expensive on usage; show, don’t run.</li>
-<li>DOI check: the practice <code>.bib</code> has six traps (key: <code>scratch/examples/references/README.md</code>). On <code>ai-label-paper</code>, the fake reference is Bergstrøm &amp; Lind (2023): its DOI belongs to an unrelated 2024 paper.</li>
-<li>Claim check: the centrepiece, on their own draft.</li>
-<li>At Strategy, people were lukewarm about this block (debrief, note 4), so it’s here, not in the afternoon.</li>
-</ul>
-</section>
-<section id="words-youve-heard" class="level2">
-<h2 class="anchored" data-anchor-id="words-youve-heard">Words you’ve heard</h2>
-<p>Nine tiles: skills, connectors, subagents, the project file, plan mode, context and /compact, worktrees, GitHub, agents in the cloud. The handout now says where each lives in the app (plan mode in the mode control, Worktree before a session, Cloud under the prompt box), from the desktop docs; untested.</p>
-</section>
-<section id="leave-a-trail" class="level2">
-<h2 class="anchored" data-anchor-id="leave-a-trail">Leave a trail</h2>
-<p>About 50 minutes; the key is <code>scratch/examples/leave-a-trail/README.md</code>.</p>
-<ul>
-<li><strong>The practice folder</strong> (<code>props/messy-project.zip</code>): three willingness-to-pay outliers deleted by hand in Excel, no record. With them, the effect flips sign and stops being significant (N = 223, −292 NOK, p = 0.26; without, N = 220, +53 NOK, p = 0.02). Only the rerun test finds it.</li>
-<li><strong>Reinhart and Rogoff, accurately:</strong> −0.1% reported above 90% debt to GDP; Herndon, Ash and Pollin got +2.2%. The Excel range error accounts for only about 0.3 points; the rest is excluded years and the weighting. Don’t say the Excel error alone flipped it.</li>
-<li><strong>The test</strong> is now a new session, not <code>/clear</code>; the same thing in the app.</li>
-</ul>
-</section>
-<section id="notes-and-structure" class="level2">
-<h2 class="anchored" data-anchor-id="notes-and-structure">Notes and structure</h2>
-<p>The four questions (from the <code>tidy-project</code> skill), the paper folder, <code>dev/</code> vs. <code>local/</code>, the log habit. Lighter than the rest.</p>
-</section>
-<section id="your-own-work" class="level2">
-<h2 class="anchored" data-anchor-id="your-own-work">Your own work</h2>
-<ul>
-<li><strong>The power-check card</strong> (2 × 2, d = 0.3 vs. 0.1, power for the interaction) is the one for this room: it’s the <code>ai-label-paper</code> problem, in their own design. Untested; expect a few hundred per cell, which is the point.</li>
-<li><strong>Close:</strong> <em>“What will you try on Monday?”</em> Three answers out loud.</li>
-</ul>
-</section>
-<section id="interviews" class="level2">
-<h2 class="anchored" data-anchor-id="interviews">Interviews</h2>
-<p>Strategy’s qualitative block: eight fictional founder interviews (<code>props/pivot-interviews.zip</code>; key: <code>scratch/examples/pivot-interviews/KEY.md</code>). Three pseudonymisation slips, a contradiction, a planned-or-emergent story, a case that doesn’t fit. Tested 21 October with Codex: all found, every one of 187 quotes matched. For the qualitative people, if they ask.</p>
-</section>
-<section id="github-the-project-file-connectors" class="level2">
-<h2 class="anchored" data-anchor-id="github-the-project-file-connectors">GitHub, the project file, connectors</h2>
-<p><strong>A free web page, live, if there’s time (about 5 minutes).</strong> People want this for course and personal pages, and it needs a GitHub account, so it’s a demo, not an exercise. On your laptop: a folder with a short Markdown page, then <em>“Publish this folder as a web page with GitHub Pages”</em>, and talk while it works (the <code>github</code> deck’s Pages slide: this course’s page is one). Open the URL in the room.</p>
-<p>If asked. Decks <code>github</code>, <code>agents</code>, <code>mcp</code>; handout sections 13, 16 and 17. One project file, <code>AGENTS.md</code>, for both tools (Claude reads it when there’s no <code>CLAUDE.md</code>). GitHub setup is one prompt once they have an account.</p>
-</section>
-</section>
 <section id="questions-youll-get" class="level1">
 <h1>Questions you’ll get</h1>
 <p>The longer prepared answers are in <code>scratch/august-course/grievance-answers.md</code>. The short versions:</p>
 <ul>
-<li><strong>“Is it OK to upload my unpublished paper?”</strong> It’s your paper: training off, co-authors told, and data you can’t share left out. That’s the privacy slide in <em>Your paper</em>.</li>
+<li><strong>“Is it OK to upload my unpublished paper?”</strong> It’s your paper: training off, co-authors told, and data you can’t share left out. Training switch: <em>Settings → Privacy</em>.</li>
 <li><strong>“Can I use this when I referee someone else’s paper?”</strong> A different question. Many publishers ask referees not to upload manuscripts they review into AI tools. Check the journal’s policy. Your own paper is yours.</li>
 <li><strong>“Is my data safe?”</strong> What it reads is sent to the company, like any cloud upload. Keep out personal data and confidential material.</li>
 <li><strong>“Can it read my email?”</strong> Yes, through connectors (MCP): Gmail, Google Calendar and Drive connect in a few clicks at <code>claude.ai/customize/connectors</code>. BI mail is Outlook: a Microsoft 365 connector exists, but BI IT would likely have to approve it (not checked). Don’t demo on your own work mail.</li>
 <li><strong>“Does it train on my data?”</strong> It depends on the plan and changes over time, so check your plan’s terms. When unsure, assume it could be retained.</li>
 <li><strong>“Claude or ChatGPT?”</strong> Both are excellent; today is Claude so the room moves together. Codex in the ChatGPT app does the same job, and everything carries over. Trying both on the same paper is instructive: they find different problems.</li>
 <li><strong>“Will it steal my research idea?”</strong> With training off, your paper isn’t training data. With it on, it becomes one drop in trillions of words, months later, with no memory of who wrote it. Being scooped by a colleague you emailed is the bigger risk. Short answer, then move on.</li>
-<li><strong>“Will the department pay?”</strong> Yes: Marketing reimburses a paid Claude or ChatGPT subscription. Receipt to Christine.</li>
-<li><strong>“Can I get the slides?”</strong> Yes: everything is on vibing.jonasmoss.com → Marketing, and the handout has every prompt.</li>
+<li><strong>“Will the department pay?”</strong> Ask the department; Marketing and Finance did.</li>
+<li><strong>“Can I get the slides?”</strong> Yes: everything is on vibing.jonasmoss.com → Economics, and the handout has every prompt.</li>
 </ul>
 </section>
 

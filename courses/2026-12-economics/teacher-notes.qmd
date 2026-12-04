@@ -90,37 +90,18 @@ Riemann. Never cut hands-on time, and never cut `just`: it's the take-home.
 
 ## Get it running
 
-About 25 minutes, first thing.
+About 20 minutes, first thing.
 
-- **Aim:** by 12:25, every laptop has the app open in a folder, answering, and git
-  installed.
-- **Floor:** the agent has fetched and unzipped the course files into `practice`,
-  with File Explorer open so they watch it happen. The prompt has the zip's
-  address (`vibing.jonasmoss.com/courses/2026-12-economics/course-files.zip`).
-  Typos? The **Course files** button on the course page pulses: right-click →
-  *Copy link*. From then on, each exercise is a new session in its own folder,
-  so git repositories never nest.
-- **New for Marketing: the app, not the terminal** (Strategy debrief, note 1). It's
-  the same agent: the Code tab *is* Claude Code. No PowerShell, no PATH, no
-  "close and reopen". ChatGPT-only people pair up with a Claude user.
-- **The app works on Windows** (Jonas, 2 December). The deck and handout are written from Anthropic's desktop docs
-  (code.claude.com/docs/en/desktop-quickstart, checked 24 October): the Code tab
-  needs Pro, Max, Team or Enterprise; *Local* → **Open folder…**; Ctrl+N for a new
-  session; modes *Manual*, *Accept edits*, *Plan*, *Auto*. On native Windows, git
-  is optional for the agent itself (it uses PowerShell without it), but we need it
-  for save points.
-- **Fallback, if the app won't install:** the terminal route at the end of handout
-  section 1. The Claude Code install was tested on a BI PC on 14 October: no admin
-  rights needed, and the second line puts it on the PATH.
-- **Watch for:**
-  - a free-plan account (the Code tab asks them to upgrade);
-  - Documents synced to OneDrive (use the home folder instead);
-  - a session in the wrong folder (the folder control under the prompt box);
-  - an old app without the folder control (update it);
-- **People with no subscription** pair up. The department reimburses one (receipt
-  to Christine); say so.
-- **Finished first?** They're the help desk. Or the handout's customer-journey web
-  page (untested).
+- **Aim:** by 13:53, every laptop has the app open in `practice`, answering, with
+  the course files fetched (File Explorer open, so they watch it happen). Typos in
+  the address? Right-click **Course files** on the course page → *Copy link*.
+- **One folder per exercise,** each a new session (Ctrl+N).
+- **Watch for:** a free-plan account (the Code tab asks to upgrade); Documents
+  synced to OneDrive (use the home folder); a session in the wrong folder; an old
+  app without the folder control (update it).
+- **Fallback, if the app won't install:** the terminal, last slide of `setup`. No
+  admin rights needed (tested on a BI PC, 14 October).
+- **No subscription:** pair up. **Finished first:** they're the help desk.
 
 ## Do something tedious
 
@@ -136,47 +117,16 @@ in submission order.
   needs no reading. In Finance the agent opened the PDFs anyway and the room got
   worked up. The prompt ends *"dont open the files plz"*, and the slide "You
   decide what it reads" makes it the point.
-- **One short, sloppy prompt** (new for Marketing): lowercase, typos, ten seconds
+- **One short, sloppy prompt:** lowercase, typos, ten seconds
   to write. The point: write a short prompt, look at the result, and fix what's
   wrong, instead of polishing the prompt. No plan step. Untested in this exact
   wording: if a run ignores the grading table or the sorting, that's the demo
   of "fix it". Show it on the projector first.
 - **No git today.** The app sets up save points by itself when it needs them. If
   asked: *"make a save point first"* works, and the `git` deck is "in case".
-## Your paper (in case)
-
-About 15 minutes. The pivot of the afternoon: from here on, everything runs on one
-paper.
-
-- **Aim:** everyone has a paper open in a session, described back correctly, with
-  a save point.
-- **The privacy slide comes first, and fast:** check your training switch, leave out
-  what you can't share, tell co-authors. Then move on. They pay for their own
-  subscriptions, so BI's agreements don't decide their switch: their own setting
-  does. Check the label (*Help improve Claude*) on your own account before the day.
-- **`ai-label-paper` is the default** (no reminder email went out). "Feel free to
-  use your own." A good hybrid: **their own PDF for the panel, our folder for *Take
-  it apart***. Say it out loud; it removes the excuse to sit idle.
-- **Watch for:**
-  - a Word-only draft: Claude Code has no built-in `.docx` reader. It gets there
-    by unzipping the XML with PowerShell or installing a converter, which is slow
-    and asks permission. Faster: *"save it as PDF"* from Word first;
-  - the paper folder inside OneDrive (copy it out);
-  - huge data folders (copy only what the paper needs).
-- **The drill and the hole** (new: the slide is now at the start of `paper`; the
-  interview turn stays here).
-  Tell the student story aloud on the slide: the exam with a ChatGPT transcript
-  that asked whether the writing was clear and the code tidy, never whether the
-  maths was right. Levitt's drill is the marketing hook (jobs-to-be-done). On
-  `ai-label-paper` they play Kari. Stop the interview at five minutes; the point
-  is the move, not the answers. Callbacks: *Take it apart* ("notice what it
-  doesn't ask") and the referee brief ("did we tell the referees what to look
-  for?").
-- **Done early:** the `AGENTS.md` prompt. It pays off in every later session.
-
 ## Take it apart
 
-5 minutes to start, then the sycophancy talk, a break, and 20 minutes to collect.
+8 minutes to start, the sycophancy slides while it runs, 15 minutes to collect.
 
 - **Which paper (new):** best is a recent top-journal article in their field that
   they know well, so they can judge what it finds. Replication files if public:
@@ -192,10 +142,8 @@ paper.
   the deck gives them the shape (a goal, not a checklist). Tell the student story
   there.
 
-- **New for Marketing: start it and leave it** (Strategy debrief, note 3). At
-  Strategy this was the block that landed, but the room waited for it. The prompt
-  writes everything to `take-apart.md`, so the result survives the wait and the
-  break.
+- **Start it and leave it.** The prompt writes everything to `take-apart.md`,
+  so the result survives the wait.
 - **The mode matters:** *Accept edits* or *Auto* before they leave it, or it sits
   waiting for a "yes". Say it twice.
 - **On `ai-label-paper`** (the key: `scratch/examples/ai-label-paper/KEY.md`), a
@@ -260,15 +208,13 @@ is under "Any time", for anyone who wants the evidence.
 
 ## Blind referee panel
 
-20 minutes (why, ask how, the plan) before the break, 25 (editor and comparison) after.
-The centrepiece: at Strategy, the referee panel was the most engaged block of the
-two days.
+10 minutes to ask how and go, the web page while they run, 12 for the editor and
+comparison. The centrepiece, and the demonstration of "you can just do things".
 
 - **Ask, don't instruct.** No recipe on the slides: one question (*"hey i want
   some blind reviews of this paper, in parallel… how would we do this? and suggest
   some reviewers"*). Do it live on `ai-label-paper` first and show the plan before
-  they type. The point: they could have worked this out themselves. Same move as
-  the interview in `yourpaper`.
+  they type. The point: they could have worked this out themselves.
 - **What a good plan has:** an anonymised PDF in a separate folder, a brief that
   says the paper comes from the editor, one fresh context per referee (it will
   reach for subagents by itself), reports saved to files. If it misses one, the
@@ -360,115 +306,13 @@ About 10 minutes, the last block, and the one never to cut.
 - **The list** is for throwing out ideas, not teaching each one. End with
   "What will you try on Monday?" and three answers aloud.
 
-# Any time
-
-The handout has all of these (sections 8–17), and each has a deck. Use them for
-fast people, for questions, or not at all.
-
-## Git: save points
-
-The full deck (`git`, 25 slides, four exercises) was Strategy's mandatory block.
-Today git is one prompt in setup, one slide in the cleanup, and a habit after that;
-the deck is for anyone who asks *"how is this different from OneDrive?"*
-
-- **The answer, in one line:** OneDrive is a backup, git is a lab notebook. Keep
-  both, but not git inside OneDrive.
-- **What a save point is** is the slide people missed in Finance: the files you see
-  are always the current version; a commit copies them into `.git`; a revert copies
-  a save point back.
-- **Sources** (checked 20 October 2026): Torvalds wrote git in April 2005 (*Pro
-  Git*, §1.2); Stack Overflow Developer Survey 2022, professional developers: Git
-  96.65%; Windows on git, about 300 GB (Brian Harry, Microsoft DevBlogs, May 2017);
-  Claude Code checkpoints *"do not track files modified by Bash commands"*
-  (code.claude.com, Checkpointing). That last one is why git, not the app's own
-  undo, protects the cleanup.
-
-## What it knows about you
-
-**Now in the main line, three slides, about 4 minutes, right after `touch`.**
-
-- **The point:** it can't tell a professor from a student unless told. Then the
-  A/B example (the Berger demo, tested on Claude), then what it remembers:
-  profile, project file, memory.
-- **Mostly for questions.** Let them run *"What do you know about me, and where
-  did you get it?"* in their own session. The app has memory, so the
-  answer can include things from earlier sessions.
-- **The profile matters today in one way:** it's read in every session, the
-  referees' too. If someone's profile names their current paper, they switch it
-  off for the panel.
-
-## References
-
-- Search: be specific. Deep searches are slow and expensive on usage; show, don't
-  run.
-- DOI check: the practice `.bib` has six traps (key:
-  `scratch/examples/references/README.md`). On `ai-label-paper`, the fake reference
-  is Bergstrøm & Lind (2023): its DOI belongs to an unrelated 2024 paper.
-- Claim check: the centrepiece, on their own draft.
-- At Strategy, people were lukewarm about this block (debrief, note 4), so it's
-  here, not in the afternoon.
-
-## Words you've heard
-
-Nine tiles: skills, connectors, subagents, the project file, plan mode, context and
-/compact, worktrees, GitHub, agents in the cloud. The handout now says where each
-lives in the app (plan mode in the mode control, Worktree before a session, Cloud
-under the prompt box), from the desktop docs; untested.
-
-## Leave a trail
-
-About 50 minutes; the key is `scratch/examples/leave-a-trail/README.md`.
-
-- **The practice folder** (`props/messy-project.zip`): three willingness-to-pay
-  outliers deleted by hand in Excel, no record. With them, the effect flips sign
-  and stops being significant (N = 223, −292 NOK, p = 0.26; without, N = 220, +53
-  NOK, p = 0.02). Only the rerun test finds it.
-- **Reinhart and Rogoff, accurately:** −0.1% reported above 90% debt to GDP;
-  Herndon, Ash and Pollin got +2.2%. The Excel range error accounts for only about
-  0.3 points; the rest is excluded years and the weighting. Don't say the Excel
-  error alone flipped it.
-- **The test** is now a new session, not `/clear`; the same thing in the app.
-
-## Notes and structure
-
-The four questions (from the `tidy-project` skill), the paper folder, `dev/` vs.
-`local/`, the log habit. Lighter than the rest.
-
-## Your own work
-
-- **The power-check card** (2 × 2, d = 0.3 vs. 0.1, power for the interaction) is
-  the one for this room: it's the `ai-label-paper` problem, in their own design.
-  Untested; expect a few hundred per cell, which is the point.
-- **Close:** *"What will you try on Monday?"* Three answers out loud.
-
-## Interviews
-
-Strategy's qualitative block: eight fictional founder interviews
-(`props/pivot-interviews.zip`; key: `scratch/examples/pivot-interviews/KEY.md`).
-Three pseudonymisation slips, a contradiction, a planned-or-emergent story, a case
-that doesn't fit. Tested 21 October with Codex: all found, every one of 187 quotes
-matched. For the qualitative people, if they ask.
-
-## GitHub, the project file, connectors
-
-**A free web page, live, if there's time (about 5 minutes).** People want this for
-course and personal pages, and it needs a GitHub account, so it's a demo, not an
-exercise. On your laptop: a folder with a short Markdown page, then *"Publish this
-folder as a web page with GitHub Pages"*, and talk while it works (the `github`
-deck's Pages slide: this course's page is one). Open the URL in the room.
-
-If asked. Decks `github`, `agents`, `mcp`; handout sections 13, 16 and 17. One
-project file, `AGENTS.md`, for both tools (Claude reads it when there's no
-`CLAUDE.md`). GitHub setup is one prompt once they have an account.
-
 # Questions you'll get
 
 The longer prepared answers are in `scratch/august-course/grievance-answers.md`.
 The short versions:
 
 - **"Is it OK to upload my unpublished paper?"** It's your paper: training off,
-  co-authors told, and data you can't share left out. That's the privacy slide in
-  *Your paper*.
+  co-authors told, and data you can't share left out. Training switch: *Settings → Privacy*.
 - **"Can I use this when I referee someone else's paper?"** A different question.
   Many publishers ask referees not to upload manuscripts they review into AI tools.
   Check the journal's policy. Your own paper is yours.
@@ -487,7 +331,6 @@ The short versions:
   training data. With it on, it becomes one drop in trillions of words, months
   later, with no memory of who wrote it. Being scooped by a colleague you emailed
   is the bigger risk. Short answer, then move on.
-- **"Will the department pay?"** Yes: Marketing reimburses a paid Claude or ChatGPT
-  subscription. Receipt to Christine.
+- **"Will the department pay?"** Ask the department; Marketing and Finance did.
 - **"Can I get the slides?"** Yes: everything is on vibing.jonasmoss.com →
-  Marketing, and the handout has every prompt.
+  Economics, and the handout has every prompt.
