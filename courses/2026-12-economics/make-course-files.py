@@ -1,8 +1,8 @@
 """Build course-files.zip: what participants download on the day.
 
-Contents: the handout (open it in a browser) and the practice folders, unpacked
+Contents: the practice folders, unpacked
 from props/*.zip so nobody has to unzip a zip inside a zip. Flat: unzipped into
-the practice folder, it gives practice/handout.html, practice/decrap-me, and so on.
+the practice folder, it gives practice/decrap-me, practice/ai-label-paper, and so on.
 Rebuild after re-rendering the handout or changing a prop:
 
     quarto render courses/2026-12-economics/handout.qmd
@@ -13,26 +13,11 @@ import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FILES = {
-    "handout.html": HERE / "handout.html",
-}
-PROPS = ["ai-label-paper", "decrap-me", "founders-study", "references-practice"]
-README = """AI in the terminal. BI, Department of Economics, 4 December 2026.
-
-Open handout.html in your browser: every prompt from the day, with a copy button.
-Each folder here is one exercise. Open a session in that folder to work on it.
-
-Questions: jonas.moss@bi.no
-"""
+PROPS = ["ai-label-paper", "decrap-me", "references-practice"]
 
 out = HERE / "course-files.zip"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     stamp = (2026, 12, 4, 13, 0, 0)
-    info = zipfile.ZipInfo("README.txt", stamp)
-    z.writestr(info, README, zipfile.ZIP_DEFLATED)
-    for name, path in FILES.items():
-        info = zipfile.ZipInfo(name, stamp)
-        z.writestr(info, path.read_bytes(), zipfile.ZIP_DEFLATED)
     for prop in PROPS:
         with zipfile.ZipFile(HERE / "props" / f"{prop}.zip") as src:
             names = src.namelist()

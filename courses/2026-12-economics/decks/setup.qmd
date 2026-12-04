@@ -31,7 +31,7 @@ Unzip it here, delete the zip, and tell me what's in the folder.
 
 [Or right-click **Course files** on the course page → *Copy link*, and paste it in.]{.small .muted}
 
-Watch the folder in File Explorer. You get the handout and one folder per exercise.
+Watch the folder in File Explorer. You get one folder per exercise.
 
 ## The row under the prompt box {#row}
 

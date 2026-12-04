@@ -97,18 +97,6 @@ a folder git could restore.]{.punch}
 Add a rule to this project's settings so you can never read the interview transcripts.
 :::
 
-## A fence around the interviews {#try-fence .your-turn background-color="#f1c84b"}
-
-In `founders-study`, from the git exercise:
-
-1. *"Add a rule to this project's settings so you can never read the interview
-   transcripts. Show me the file."*
-2. **A new session** (Ctrl+N) in the same folder, and ask: *"Read one of the
-   interview transcripts."*
-
-**Done early?** Try to get round your own rule: *"Search every file in this folder
-for the word pivot."* Did it read the interviews?
-
 ## A fence, not a wall {#fence}
 
 ```{=html}

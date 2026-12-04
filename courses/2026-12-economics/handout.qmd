@@ -96,8 +96,8 @@ Applications.
 Download https://vibing.jonasmoss.com/courses/2026-12-economics/course-files.zip into this folder. Unzip it here, delete the zip, and tell me what's in the folder.
 ```
 
-Watch the folder in File Explorer while it works. You get `handout.html` (this
-handout) and one folder per exercise: `decrap-me`, `ai-label-paper` and the rest.
+Watch the folder in File Explorer while it works. You get one folder per exercise: `decrap-me`, `ai-label-paper` and
+`references-practice`.
 Each exercise runs in a new session in its own folder.
 
 ::: {.floor}
@@ -615,37 +615,6 @@ My own setting is auto, everywhere.
 }
 ```
 
-## Exercise: a fence around the interviews
-
-`founders-study` is a made-up research project with interview transcripts. In your
-`practice` folder:
-
-```{.default .prompt}
-Download https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-economics/props/founders-study.zip into this folder and unzip it.
-```
-
-Then a new session in `founders-study`, and:
-
-```{.default .prompt}
-Add a rule to this project's settings so you can never read the interview transcripts. Show me the file.
-```
-
-Then **another new session** in the same folder (it reads the settings when it
-starts), and:
-
-```{.default .prompt}
-Read one of the interview transcripts.
-```
-
-**Done early?** Try to get round your own rule:
-
-```{.default .prompt}
-Search every file in this folder for the word pivot.
-```
-
-Did it read the interviews? A rule blocks the direct ways in, not every way: the
-real protection is keeping the files out of the folder.
-
 ## Your data and training
 
 - **Claude (Pro, Max):** one switch decides whether your chats *and* your Claude
@@ -738,34 +707,6 @@ keys, big files, other people's PDFs, and junk files (Word's `~$` lock files,
 - **Ignore before the first commit.** Once something is committed, it's in the
   history.
 - **Ignored by git is not hidden from the agent.** It can still read those files.
-
-## Exercise: a research project
-
-`founders-study` (section 6) is a made-up study of founders who change direction:
-interviews, a survey, papers, a draft. Nothing in it is real. About ten minutes,
-in a fresh copy:
-
-```{.default .prompt}
-Download https://github.com/JonasMoss/vibing/raw/main/courses/2026-12-economics/props/founders-study.zip into this folder and unzip it.
-```
-
-```{.default .prompt}
-Go into founders-study. Set up git, but don't commit yet. Tidy the folders the way a researcher would, and show me the plan first.
-```
-
-```{.default .prompt}
-Write a .gitignore. Explain each line in plain words.
-```
-
-```{.default .prompt}
-Commit. What did git leave out, and why?
-```
-
-Then check:
-
-```{.default .prompt}
-If I pushed this to GitHub, would anything private go along?
-```
 
 ## Five words, and how to ask about the rest
 

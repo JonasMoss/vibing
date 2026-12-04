@@ -149,18 +149,6 @@ back to main. Where did the line go?"*
 - **Ignore before the first commit.** After that, it's in the history.
 - **Ignored by git is not hidden from the agent.** That's the next deck.
 
-## A research project {#try3 .your-turn background-color="#f1c84b"}
-
-A made-up study of founders: interviews, a survey, papers, a draft.
-
-1. **Get it:** the download prompt is in the handout, section 8.
-2. *"Go into founders-study. Set up git, but don't commit yet. Tidy the folders,
-   and show me the plan first."*
-3. *"Write a .gitignore. Explain each line in plain words."*
-4. *"Commit. What did git leave out, and why?"*
-
-**Check:** *"If I pushed this to GitHub, would anything private go along?"*
-
 ## The cloud: remote, push, pull {#cloud}
 
 ```{=html}
