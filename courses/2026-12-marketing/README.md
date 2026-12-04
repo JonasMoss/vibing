@@ -1,7 +1,10 @@
 # AI in the terminal — Department of Marketing
 
-**Status: ready, 3 December.** Copied forward from Strategy on 24 October (Teaching
-dropped: this afternoon is research only). Final version pushed 3 December.
+**Status: held 3 December 2026, frozen.** Tagged `held/2026-12-marketing`.
+Change nothing here except `debrief.md`; fixes go forward into the next course.
+
+Copied forward from Strategy on 24 October (Teaching dropped: this afternoon is
+research only). Final version pushed 3 December.
 
 **2 December, the day before:** Claude app only (Codex and the ChatGPT app
 dropped; the terminal is plan B at the end of `setup` and handout section 1).
